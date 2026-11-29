@@ -356,6 +356,8 @@ The Monospace Dark and Monospace Light themes were created and added by [convent
 
 The theme moonfly was created by [bluz71](https://github.com/bluz71/vim-moonfly-colors)
 
+The Moss Rose and Moss Rose Light themes were created by [nlebedevinc](https://github.com/nlebedevinc/moss-rose).
+
 The theme Neopolitan was created by [daytonn](https://github.com/daytonn/iTerm2-Color-Schemes)
 
 The theme Neon was created by [phosphorcube](https://github.com/phosphorcube/iTerm2-Color-Schemes)
