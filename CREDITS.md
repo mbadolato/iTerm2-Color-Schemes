@@ -396,6 +396,8 @@ The Oceanic Next theme was created by [mhartington](https://github.com/mhartingt
 
 The Moonwalk theme was created by [Jian](https://github.com/thejian)
 
+The One Dark Classic, One Darker, One Dark Cool, One Dark Deep, One Dark Warm, One Dark Warmer, One Light Classic, One Light Darker, One Light Cool, One Light Deep, One Light Warm and One Light Warmer themes were created by [navarasu](https://github.com/navarasu/onedark.nvim).
+
 The One Dark Two theme was created by [beatreichenbach](https://github.com/beatreichenbach/one-dark-two), based on Atom's One Dark with brighter text.
 
 The One Double Dark and One Double Light themes were created by [pamburus](https://github.com/pamburus/one-double), based on One Half and Atom's One, with a visibility fix for the bright black color in the dark variant and altered bright colors in both variants.
