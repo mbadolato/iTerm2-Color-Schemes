@@ -48,3 +48,5 @@ with the optional extra keys:
 * `selection` (defaults to `foreground`)
 * `tab`
 * `underline`
+
+`cursor` is optional too, and defaults to `foreground`.
