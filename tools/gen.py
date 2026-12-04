@@ -423,6 +423,7 @@ yaml_to_iterm_color_name_map = {
 }
 
 fallback_color_map = {
+    "Cursor Color": "Foreground Color",  # before Cursor Guide Color, which falls back to it
     "Cursor Guide Color": "Cursor Color",
     "Cursor Text Color": "Background Color",
     "Selected Text Color": "Background Color",
@@ -469,9 +470,7 @@ def read_yaml_file(yaml_file_path: pathlib.Path) -> Theme:
         else:
             print(f"{yaml_file_path}: Unknown key {key!r} with value {value!r}", file=sys.stderr)
 
-    for dest_key, src_key in fallback_color_map.items():
-        if dest_key not in colors_dict:
-            colors_dict[dest_key] = colors_dict[src_key]
+    apply_fallback_colors(colors_dict)
 
     if wcag_adjust:
         adjust_colors_for_wcag(colors_dict, name)
