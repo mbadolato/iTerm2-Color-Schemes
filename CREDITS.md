@@ -1403,3 +1403,31 @@ The Umoja Afterglow theme was created by Mark Badolato.
 The Velvet Noel theme was created by Mark Badolato.
 
 The Yule Log On theme was created by Mark Badolato.
+
+The Agent Smith theme was created by Mark Badolato.
+
+The Apoc theme was created by Mark Badolato.
+
+The Blue Pill theme was created by Mark Badolato.
+
+The Bobby B theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Cypher theme was created by Mark Badolato.
+
+The Dozer theme was created by Mark Badolato.
+
+The Morpheus theme was created by Mark Badolato.
+
+The Mouse theme was created by Mark Badolato.
+
+The Nebuchadnezzar theme was created by Mark Badolato.
+
+The Red Pill theme was created by Mark Badolato.
+
+The Switch theme was created by Mark Badolato.
+
+The The Construct theme was created by Mark Badolato.
+
+The The Oracle theme was created by Mark Badolato.
+
+The Trinity theme was created by Mark Badolato.
