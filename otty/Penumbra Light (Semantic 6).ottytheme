@@ -1,0 +1,18 @@
+[meta]
+name = "Penumbra Light (Semantic 6)"
+mode = "light"
+author = "Neal McKee (https://github.com/nealmckee/penumbra)"
+
+[terminal]
+foreground = "#8b8b8b"
+background = "#efe8dd"
+palette = [
+    "#dfd9d0", "#bb626b", "#509259", "#958a1c",
+    "#0082b5", "#9d68a2", "#008a87", "#2c2e31",
+    "#b4b1ad", "#bb626b", "#509259", "#958a1c",
+    "#0082b5", "#9d68a2", "#008a87", "#202225",
+]
+cursor = "#2c2e31"
+cursor-text = "#efe8dd"
+selection-background = "#dfd9d0"
+selection-foreground = "#8b8b8b"

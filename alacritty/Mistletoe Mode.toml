@@ -1,0 +1,33 @@
+# Colors (Mistletoe Mode)
+
+[colors.bright]
+black = '#313434'
+blue = '#243e5b'
+cyan = '#1d4d51'
+green = '#2f4a2e'
+magenta = '#513553'
+red = '#5d262a'
+white = '#403d3a'
+yellow = '#543a18'
+
+[colors.cursor]
+cursor = '#6e4c20'
+text = '#dde7d1'
+
+[colors.normal]
+black = '#414444'
+blue = '#2f5178'
+cyan = '#26656b'
+green = '#3e623c'
+magenta = '#6a466d'
+red = '#7a3237'
+white = '#54504c'
+yellow = '#6e4c20'
+
+[colors.primary]
+background = '#dde7d1'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2f5178'
+text = '#ffffff'

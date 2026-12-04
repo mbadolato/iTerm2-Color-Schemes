@@ -1,0 +1,41 @@
+(
+    name: "Porcelain Field",
+    foreground: "#34383a",
+    background: "#faf9f2",
+    cursor: "#6e4e1f",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#853e45",
+        green: "#3e5b39",
+        yellow: "#6e4e1f",
+        blue: "#3c547e",
+        magenta: "#6f456d",
+        cyan: "#265c5f",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#652f34",
+        green: "#2f452b",
+        yellow: "#543b18",
+        blue: "#2e4060",
+        magenta: "#543453",
+        cyan: "#1d4648",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#853e45",
+        green: "#3e5b39",
+        yellow: "#6e4e1f",
+        blue: "#3c547e",
+        magenta: "#6f456d",
+        cyan: "#265c5f",
+        white: "#54504c"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Latke Break",
+    foreground: "#34383a",
+    background: "#d6b786",
+    cursor: "#62431c",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#7b3237",
+        green: "#335031",
+        yellow: "#62431c",
+        blue: "#2c4b70",
+        magenta: "#5e3e62",
+        cyan: "#1e5055",
+        white: "#4d4946"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#5d262a",
+        green: "#273d25",
+        yellow: "#4a3315",
+        blue: "#213955",
+        magenta: "#472f4a",
+        cyan: "#173d41",
+        white: "#3b3735"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#7b3237",
+        green: "#335031",
+        yellow: "#62431c",
+        blue: "#2c4b70",
+        magenta: "#5e3e62",
+        cyan: "#1e5055",
+        white: "#4d4946"
+    ),
+)

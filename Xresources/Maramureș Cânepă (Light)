@@ -1,0 +1,43 @@
+!
+! Maramureș Cânepă (Light)
+!
+*.foreground:  #2e2a26
+*.background:  #f2eee4
+*.cursorColor: #b0261e
+!
+! Black
+*.color0:      #aca598
+*.color8:      #615b53
+!
+! Red
+*.color1:      #a3201e
+*.color9:      #a3201e
+!
+! Green
+*.color2:      #2d6b26
+*.color10:     #2d6b26
+!
+! Yellow
+*.color3:      #7a5800
+*.color11:     #7a5800
+!
+! Blue
+*.color4:      #1f55a8
+*.color12:     #1f55a8
+!
+! Magenta
+*.color5:      #8e2a90
+*.color13:     #8e2a90
+!
+! Cyan
+*.color6:      #0a6a78
+*.color14:     #0a6a78
+!
+! White
+*.color7:      #605a52
+*.color15:     #2e2a26
+!
+! Bold, Italic, Underline
+*.colorBD:     #2e2a26
+!*.colorIT:
+*.colorUL:     #1f55a8

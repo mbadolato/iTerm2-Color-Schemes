@@ -1,0 +1,41 @@
+(
+    name: "De Amaral — Alquimia Plata",
+    foreground: "#d8d4c6",
+    background: "#1e1b06",
+    cursor: "#b38c15",
+    bright_foreground: "#d8d4c6",
+    dim_foreground: "#6d6a53",
+
+    normal: (
+        black: "#131103",
+        red: "#a67e44",
+        green: "#93a958",
+        yellow: "#d9ba70",
+        blue: "#748c67",
+        magenta: "#94928a",
+        cyan: "#afb18d",
+        white: "#c3beab"
+    ),
+
+    bright: (
+        black: "#6d6a53",
+        red: "#c48e3c",
+        green: "#a3c050",
+        yellow: "#f6cd66",
+        blue: "#82a271",
+        magenta: "#a9a69b",
+        cyan: "#c4c796",
+        white: "#f1efe6"
+    ),
+
+    dim: (
+        black: "#131103",
+        red: "#a67e44",
+        green: "#93a958",
+        yellow: "#d9ba70",
+        blue: "#748c67",
+        magenta: "#94928a",
+        cyan: "#afb18d",
+        white: "#c3beab"
+    ),
+)

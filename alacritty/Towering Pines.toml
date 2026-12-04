@@ -1,0 +1,33 @@
+# Colors (Towering Pines)
+
+[colors.bright]
+black = '#b7bfbc'
+blue = '#c8dbe6'
+cyan = '#bfe4dd'
+green = '#d2e0b6'
+magenta = '#e0cbdb'
+red = '#ecc6ba'
+white = '#ebefe5'
+yellow = '#eedebd'
+
+[colors.cursor]
+cursor = '#e8d2a5'
+text = '#0c553e'
+
+[colors.normal]
+black = '#112b23'
+blue = '#b4cddd'
+cyan = '#a8dad0'
+green = '#c1d59b'
+magenta = '#d4b8ce'
+red = '#e5b1a1'
+white = '#e3e9db'
+yellow = '#e8d2a5'
+
+[colors.primary]
+background = '#0c553e'
+foreground = '#efeadd'
+
+[colors.selection]
+background = '#39735e'
+text = '#efeadd'

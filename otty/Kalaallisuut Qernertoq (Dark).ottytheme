@@ -1,0 +1,18 @@
+[meta]
+name = "Kalaallisuut Qernertoq (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#a3aab3"
+background = "#13171c"
+palette = [
+    "#4c545e", "#f07e7e", "#8cc878", "#eecc5a",
+    "#82aef0", "#de8ad0", "#6cccd0", "#959da7",
+    "#8c939c", "#f07e7e", "#8cc878", "#eecc5a",
+    "#82aef0", "#de8ad0", "#6cccd0", "#a3aab3",
+]
+cursor = "#f2f3f5"
+cursor-text = "#13171c"
+selection-background = "#2c3646"
+selection-foreground = "#a3aab3"

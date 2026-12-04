@@ -1,0 +1,41 @@
+(
+    name: "Nightjar",
+    foreground: "#dedcd3",
+    background: "#221d35",
+    cursor: "#dfc58f",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#bcc1c2",
+
+    normal: (
+        black: "#a7aeaf",
+        red: "#dea1aa",
+        green: "#b7cba6",
+        yellow: "#dfc58f",
+        blue: "#a5bde0",
+        magenta: "#ccaddc",
+        cyan: "#9fcec9",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#bcc1c2",
+        red: "#e6b8be",
+        green: "#c8d7bb",
+        yellow: "#e7d3aa",
+        blue: "#bbcde7",
+        magenta: "#d8c1e4",
+        cyan: "#b6dad6",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#a7aeaf",
+        red: "#dea1aa",
+        green: "#b7cba6",
+        yellow: "#dfc58f",
+        blue: "#a5bde0",
+        magenta: "#ccaddc",
+        cyan: "#9fcec9",
+        white: "#c5c9c0"
+    ),
+)

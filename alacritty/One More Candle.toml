@@ -1,0 +1,33 @@
+# Colors (One More Candle)
+
+[colors.bright]
+black = '#313434'
+blue = '#294668'
+cyan = '#1d4e52'
+green = '#2f4a2e'
+magenta = '#5a3c5d'
+red = '#672a2e'
+white = '#403d3a'
+yellow = '#5d401b'
+
+[colors.cursor]
+cursor = '#7a5423'
+text = '#edf4fc'
+
+[colors.normal]
+black = '#414444'
+blue = '#365c89'
+cyan = '#26666c'
+green = '#3e623c'
+magenta = '#774f7b'
+red = '#87373d'
+white = '#54504c'
+yellow = '#7a5423'
+
+[colors.primary]
+background = '#edf4fc'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#365c89'
+text = '#ffffff'

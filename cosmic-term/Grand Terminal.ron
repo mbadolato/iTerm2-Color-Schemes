@@ -1,0 +1,41 @@
+(
+    name: "Grand Terminal",
+    foreground: "#e9dfcf",
+    background: "#291d2d",
+    cursor: "#dcb67a",
+    bright_foreground: "#e9dfcf",
+    dim_foreground: "#a28e9f",
+
+    normal: (
+        black: "#3d2c40",
+        red: "#d58d91",
+        green: "#a6ba90",
+        yellow: "#dcb67a",
+        blue: "#9eafcb",
+        magenta: "#c89dba",
+        cyan: "#8dbdb6",
+        white: "#cdbfaf"
+    ),
+
+    bright: (
+        black: "#a28e9f",
+        red: "#ecb0ac",
+        green: "#c6d5aa",
+        yellow: "#f1d19e",
+        blue: "#bfcde5",
+        magenta: "#e2bdd3",
+        cyan: "#b0dbce",
+        white: "#fff0d9"
+    ),
+
+    dim: (
+        black: "#3d2c40",
+        red: "#d58d91",
+        green: "#a6ba90",
+        yellow: "#dcb67a",
+        blue: "#9eafcb",
+        magenta: "#c89dba",
+        cyan: "#8dbdb6",
+        white: "#cdbfaf"
+    ),
+)

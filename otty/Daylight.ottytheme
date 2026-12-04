@@ -1,0 +1,17 @@
+[meta]
+name = "Daylight"
+mode = "light"
+
+[terminal]
+foreground = "#141414"
+background = "#f5ebe3"
+palette = [
+    "#afa59e", "#616161", "#9935a2", "#4060a3",
+    "#7e5c05", "#546903", "#c5031f", "#2b2119",
+    "#b5aba3", "#034d4d", "#790d83", "#254283",
+    "#5a4100", "#3b4b01", "#8f0113", "#616161",
+]
+cursor = "#141414"
+cursor-text = "#f5ebe3"
+selection-background = "#141414"
+selection-foreground = "#f5ebe3"

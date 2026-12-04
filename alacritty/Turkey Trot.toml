@@ -1,0 +1,33 @@
+# Colors (Turkey Trot)
+
+[colors.bright]
+black = '#cec7bf'
+blue = '#b2cbe4'
+cyan = '#93d9c1'
+green = '#bcd993'
+magenta = '#e7badc'
+red = '#e7beba'
+white = '#e7e1d8'
+yellow = '#ddc59c'
+
+[colors.cursor]
+cursor = '#ceac71'
+text = '#0e2922'
+
+[colors.normal]
+black = '#b9afa3'
+blue = '#91b4d9'
+cyan = '#64c9a7'
+green = '#9fc964'
+magenta = '#dd9dcd'
+red = '#dda29d'
+white = '#dcd4c7'
+yellow = '#ceac71'
+
+[colors.primary]
+background = '#0e2922'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#91b4d9'
+text = '#0e2922'

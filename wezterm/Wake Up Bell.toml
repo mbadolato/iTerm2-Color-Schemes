@@ -1,0 +1,12 @@
+# Wake Up Bell
+[colors]
+foreground = "#232b24"
+background = "#f5e6bd"
+cursor_bg = "#835f1c"
+cursor_border = "#835f1c"
+cursor_fg = "#f5e6bd"
+selection_bg = "#436440"
+selection_fg = "#fefeff"
+
+ansi = ["#302a20","#9b4b3f","#436440","#835f1c","#396a89","#7f5a78","#346d69","#665646"]
+brights = ["#231f17","#71372e","#31492f","#604514","#2a4d64","#5d4258","#26504d","#4a3f33"]

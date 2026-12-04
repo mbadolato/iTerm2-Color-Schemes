@@ -1,0 +1,33 @@
+# Colors (Condo — Nude 33)
+
+[colors.bright]
+black = '#776174'
+blue = '#81d3fd'
+cyan = '#8cd5e6'
+green = '#aed783'
+magenta = '#edb2df'
+red = '#ffb19d'
+white = '#f4ecf2'
+yellow = '#e1c487'
+
+[colors.cursor]
+cursor = '#eba295'
+text = '#011a2d'
+
+[colors.normal]
+black = '#18354d'
+blue = '#55aee8'
+cyan = '#5ab3c8'
+green = '#87b651'
+magenta = '#d688b4'
+red = '#eb8373'
+white = '#daccd6'
+yellow = '#c1a057'
+
+[colors.primary]
+background = '#011a2d'
+foreground = '#cfe5f3'
+
+[colors.selection]
+background = '#163c54'
+text = '#cfe5f3'

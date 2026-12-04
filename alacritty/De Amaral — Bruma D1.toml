@@ -1,0 +1,33 @@
+# Colors (De Amaral — Bruma D1)
+
+[colors.bright]
+black = '#1c565e'
+blue = '#010050'
+cyan = '#00364f'
+green = '#00303a'
+magenta = '#1c0054'
+red = '#2a1547'
+white = '#050c1f'
+yellow = '#233b54'
+
+[colors.cursor]
+cursor = '#152569'
+text = '#3eacbc'
+
+[colors.normal]
+black = '#8aced9'
+blue = '#051752'
+cyan = '#00435f'
+green = '#003d48'
+magenta = '#241a54'
+red = '#332647'
+white = '#2c3751'
+yellow = '#374757'
+
+[colors.primary]
+background = '#3eacbc'
+foreground = '#111e3b'
+
+[colors.selection]
+background = '#82ccd7'
+text = '#111e3b'

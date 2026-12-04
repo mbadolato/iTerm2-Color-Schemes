@@ -1,0 +1,33 @@
+# Colors (Karazuri Umi)
+
+[colors.bright]
+black = '#abaaa4'
+blue = '#6fb5d6'
+cyan = '#9ed6d8'
+green = '#8fb573'
+magenta = '#b8b4d0'
+red = '#f2616e'
+white = '#e2dcc5'
+yellow = '#e8c88a'
+
+[colors.cursor]
+cursor = '#e2dcc5'
+text = '#1a1a22'
+
+[colors.normal]
+black = '#14141b'
+blue = '#82a8e8'
+cyan = '#7fc4b4'
+green = '#a3c97a'
+magenta = '#c4a8f5'
+red = '#e8707e'
+white = '#c8c093'
+yellow = '#d6b77a'
+
+[colors.primary]
+background = '#1a1a22'
+foreground = '#e2dcc5'
+
+[colors.selection]
+background = '#2d3f5c'
+text = '#e2dcc5'

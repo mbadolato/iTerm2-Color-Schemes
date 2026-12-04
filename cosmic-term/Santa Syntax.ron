@@ -1,0 +1,41 @@
+(
+    name: "Santa Syntax",
+    foreground: "#dfddd4",
+    background: "#b51f2a",
+    cursor: "#f2d796",
+    bright_foreground: "#dfddd4",
+    dim_foreground: "#e0e3e3",
+
+    normal: (
+        black: "#d6dada",
+        red: "#f8cfd3",
+        green: "#c8e1bb",
+        yellow: "#f2d796",
+        blue: "#c5dcf2",
+        magenta: "#ebd1ef",
+        cyan: "#b7e2da",
+        white: "#d7dad3"
+    ),
+
+    bright: (
+        black: "#e0e3e3",
+        red: "#fadbde",
+        green: "#d5e8cb",
+        yellow: "#f5e1af",
+        blue: "#d3e4f5",
+        magenta: "#f0dcf3",
+        cyan: "#c8e9e3",
+        white: "#e1e3de"
+    ),
+
+    dim: (
+        black: "#d6dada",
+        red: "#f8cfd3",
+        green: "#c8e1bb",
+        yellow: "#f2d796",
+        blue: "#c5dcf2",
+        magenta: "#ebd1ef",
+        cyan: "#b7e2da",
+        white: "#d7dad3"
+    ),
+)

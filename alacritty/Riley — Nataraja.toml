@@ -1,0 +1,33 @@
+# Colors (Riley — Nataraja)
+
+[colors.bright]
+black = '#476d5c'
+blue = '#b1b7fd'
+cyan = '#9bc1f1'
+green = '#bbc949'
+magenta = '#eea1d3'
+red = '#ffa47a'
+white = '#fdf5df'
+yellow = '#e1b75c'
+
+[colors.cursor]
+cursor = '#d49824'
+text = '#04160e'
+
+[colors.normal]
+black = '#163b2c'
+blue = '#8a8fe1'
+cyan = '#599fd8'
+green = '#72ab42'
+magenta = '#cd76b0'
+red = '#ea6b5e'
+white = '#efe4c7'
+yellow = '#c78b09'
+
+[colors.primary]
+background = '#04160e'
+foreground = '#efe4c7'
+
+[colors.selection]
+background = '#2f3058'
+text = '#efe4c7'

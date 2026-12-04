@@ -1,0 +1,33 @@
+# Colors (Maramureș Zadie (Dark))
+
+[colors.bright]
+black = '#958f85'
+blue = '#82aef0'
+cyan = '#6cccd0'
+green = '#8cc878'
+magenta = '#de8ad0'
+red = '#f07e6e'
+white = '#c2bcb0'
+yellow = '#eecc5a'
+
+[colors.cursor]
+cursor = '#ebaa4c'
+text = '#141312'
+
+[colors.normal]
+black = '#56524c'
+blue = '#82aef0'
+cyan = '#6cccd0'
+green = '#8cc878'
+magenta = '#de8ad0'
+red = '#f07e6e'
+white = '#9f988e'
+yellow = '#eecc5a'
+
+[colors.primary]
+background = '#141312'
+foreground = '#c2bcb0'
+
+[colors.selection]
+background = '#38322c'
+text = '#c2bcb0'

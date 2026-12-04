@@ -1,0 +1,17 @@
+[meta]
+name = "Micro Ventures"
+mode = "dark"
+
+[terminal]
+foreground = "#fff3d9"
+background = "#46613d"
+palette = [
+    "#1f2027", "#f9c9cc", "#c0df8e", "#f4d084",
+    "#c1d5f7", "#edc9ef", "#a6dfd5", "#ded3c6",
+    "#d3d4d5", "#fbd8da", "#d1e8ad", "#f7dda5",
+    "#d2e0f9", "#f2d8f3", "#bee8e0", "#e7dfd5",
+]
+cursor = "#edc9ef"
+cursor-text = "#46613d"
+selection-background = "#f4d084"
+selection-foreground = "#46613d"

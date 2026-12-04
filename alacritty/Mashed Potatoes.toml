@@ -1,0 +1,33 @@
+# Colors (Mashed Potatoes)
+
+[colors.bright]
+black = '#1b1a19'
+blue = '#193762'
+cyan = '#185f4d'
+green = '#2a6018'
+magenta = '#62194a'
+red = '#621f19'
+white = '#473d2c'
+yellow = '#624c19'
+
+[colors.cursor]
+cursor = '#836521'
+text = '#fff9eb'
+
+[colors.normal]
+black = '#242321'
+blue = '#214983'
+cyan = '#207f67'
+green = '#388020'
+magenta = '#832162'
+red = '#832921'
+white = '#5e513b'
+yellow = '#836521'
+
+[colors.primary]
+background = '#fff9eb'
+foreground = '#30251f'
+
+[colors.selection]
+background = '#214983'
+text = '#fff9eb'

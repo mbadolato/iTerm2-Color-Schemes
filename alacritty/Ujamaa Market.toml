@@ -1,0 +1,33 @@
+# Colors (Ujamaa Market)
+
+[colors.bright]
+black = '#313434'
+blue = '#243d5a'
+cyan = '#1c4c51'
+green = '#2f4a2e'
+magenta = '#503452'
+red = '#64282e'
+white = '#403d3a'
+yellow = '#5a3e1b'
+
+[colors.cursor]
+cursor = '#775223'
+text = '#f3e3c6'
+
+[colors.normal]
+black = '#414444'
+blue = '#2f5077'
+cyan = '#25646a'
+green = '#3e623c'
+magenta = '#69456c'
+red = '#84353c'
+white = '#54504c'
+yellow = '#775223'
+
+[colors.primary]
+background = '#f3e3c6'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2f5077'
+text = '#ffffff'

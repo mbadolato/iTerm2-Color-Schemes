@@ -1,0 +1,33 @@
+# Colors (Corn)
+
+[colors.bright]
+black = '#1a170e'
+blue = '#20325b'
+cyan = '#1d523b'
+green = '#3a501c'
+magenta = '#5b2059'
+red = '#5b2f20'
+white = '#473d2c'
+yellow = '#5b4520'
+
+[colors.cursor]
+cursor = '#795c2a'
+text = '#f8df86'
+
+[colors.normal]
+black = '#231f13'
+blue = '#2a4279'
+cyan = '#266d4f'
+green = '#4d6a25'
+magenta = '#792a76'
+red = '#793e2a'
+white = '#5e513b'
+yellow = '#795c2a'
+
+[colors.primary]
+background = '#f8df86'
+foreground = '#30251f'
+
+[colors.selection]
+background = '#2a4279'
+text = '#f8df86'

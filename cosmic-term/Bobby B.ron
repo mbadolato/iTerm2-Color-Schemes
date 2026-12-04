@@ -1,0 +1,41 @@
+(
+    name: "Bobby B",
+    foreground: "#dedcd3",
+    background: "#202d38",
+    cursor: "#d8bf8c",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#acb3b4",
+
+    normal: (
+        black: "#929b9c",
+        red: "#d3a09b",
+        green: "#afbea3",
+        yellow: "#d8bf8c",
+        blue: "#a7bed3",
+        magenta: "#c0adc8",
+        cyan: "#9cc4be",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#acb3b4",
+        red: "#deb7b3",
+        green: "#c2ceb9",
+        yellow: "#e1cea8",
+        blue: "#bccede",
+        magenta: "#cfc1d5",
+        cyan: "#b4d2ce",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#929b9c",
+        red: "#d3a09b",
+        green: "#afbea3",
+        yellow: "#d8bf8c",
+        blue: "#a7bed3",
+        magenta: "#c0adc8",
+        cyan: "#9cc4be",
+        white: "#c5c9c0"
+    ),
+)

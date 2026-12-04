@@ -1,0 +1,41 @@
+(
+    name: "Open Sky",
+    foreground: "#34383a",
+    background: "#eaf2f7",
+    cursor: "#684a21",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#7b3c42",
+        green: "#3c5635",
+        yellow: "#684a21",
+        blue: "#345174",
+        magenta: "#644565",
+        cyan: "#26565b",
+        white: "#534f4b"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#5d2e32",
+        green: "#2e4128",
+        yellow: "#4f3819",
+        blue: "#283e58",
+        magenta: "#4c344d",
+        cyan: "#1d4145",
+        white: "#3f3c39"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#7b3c42",
+        green: "#3c5635",
+        yellow: "#684a21",
+        blue: "#345174",
+        magenta: "#644565",
+        cyan: "#26565b",
+        white: "#534f4b"
+    ),
+)

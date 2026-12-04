@@ -1,0 +1,33 @@
+# Colors (Mughal Wasli (Light))
+
+[colors.bright]
+black = '#5f5666'
+blue = '#2b3ba6'
+cyan = '#136a8f'
+green = '#1e6e55'
+magenta = '#992d82'
+red = '#b0301e'
+white = '#221f2b'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#2b3ba6'
+text = '#f7f1e3'
+
+[colors.normal]
+black = '#a99e96'
+blue = '#2b3ba6'
+cyan = '#136a8f'
+green = '#1e6e55'
+magenta = '#992d82'
+red = '#b0301e'
+white = '#57505a'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f7f1e3'
+foreground = '#221f2b'
+
+[colors.selection]
+background = '#d3d9f2'
+text = '#221f2b'

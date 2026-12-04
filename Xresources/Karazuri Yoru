@@ -1,0 +1,43 @@
+!
+! Karazuri Yoru
+!
+*.foreground:  #d2cdbf
+*.background:  #161514
+*.cursorColor: #d2cdbf
+!
+! Black
+*.color0:      #0f0f0e
+*.color8:      #a09a8f
+!
+! Red
+*.color1:      #d9787f
+*.color9:      #e0616a
+!
+! Green
+*.color2:      #a3b58a
+*.color10:     #94ad7e
+!
+! Yellow
+*.color3:      #c4ae84
+*.color11:     #d9be8c
+!
+! Blue
+*.color4:      #8ba4c7
+*.color12:     #79a8c6
+!
+! Magenta
+*.color5:      #b8a3d6
+*.color13:     #bdb3c6
+!
+! Cyan
+*.color6:      #8fb8aa
+*.color14:     #9ec3c2
+!
+! White
+*.color7:      #b5b0a3
+*.color15:     #d2cdbf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d2cdbf
+!*.colorIT:
+!*.colorUL:

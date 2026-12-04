@@ -1,0 +1,41 @@
+(
+    name: "Monet — Brume",
+    foreground: "#e0dacc",
+    background: "#31413b",
+    cursor: "#f77c56",
+    bright_foreground: "#e0dacc",
+    dim_foreground: "#7e8a80",
+
+    normal: (
+        black: "#202f2c",
+        red: "#ff8d6a",
+        green: "#9bbba1",
+        yellow: "#ccab7f",
+        blue: "#8db8ce",
+        magenta: "#d5a2a1",
+        cyan: "#8dbcb8",
+        white: "#c7c5b6"
+    ),
+
+    bright: (
+        black: "#7e8a80",
+        red: "#ffbba6",
+        green: "#bbd6bf",
+        yellow: "#e5c9a3",
+        blue: "#afd4e7",
+        magenta: "#eec1c0",
+        cyan: "#afd7d4",
+        white: "#f1efe4"
+    ),
+
+    dim: (
+        black: "#202f2c",
+        red: "#ff8d6a",
+        green: "#9bbba1",
+        yellow: "#ccab7f",
+        blue: "#8db8ce",
+        magenta: "#d5a2a1",
+        cyan: "#8dbcb8",
+        white: "#c7c5b6"
+    ),
+)

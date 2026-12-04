@@ -1,0 +1,43 @@
+!
+! Monet — Brume
+!
+*.foreground:  #e0dacc
+*.background:  #31413b
+*.cursorColor: #f77c56
+!
+! Black
+*.color0:      #202f2c
+*.color8:      #7e8a80
+!
+! Red
+*.color1:      #ff8d6a
+*.color9:      #ffbba6
+!
+! Green
+*.color2:      #9bbba1
+*.color10:     #bbd6bf
+!
+! Yellow
+*.color3:      #ccab7f
+*.color11:     #e5c9a3
+!
+! Blue
+*.color4:      #8db8ce
+*.color12:     #afd4e7
+!
+! Magenta
+*.color5:      #d5a2a1
+*.color13:     #eec1c0
+!
+! Cyan
+*.color6:      #8dbcb8
+*.color14:     #afd7d4
+!
+! White
+*.color7:      #c7c5b6
+*.color15:     #f1efe4
+!
+! Bold, Italic, Underline
+*.colorBD:     #eeecdd
+!*.colorIT:
+!*.colorUL:

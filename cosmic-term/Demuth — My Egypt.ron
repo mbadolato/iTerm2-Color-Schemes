@@ -1,0 +1,41 @@
+(
+    name: "Demuth — My Egypt",
+    foreground: "#1a1b1c",
+    background: "#f7f3eb",
+    cursor: "#a2401f",
+    bright_foreground: "#1a1b1c",
+    dim_foreground: "#656f77",
+
+    normal: (
+        black: "#1a1b1c",
+        red: "#e44919",
+        green: "#648b1f",
+        yellow: "#b07205",
+        blue: "#0075d3",
+        magenta: "#d65072",
+        cyan: "#068ab0",
+        white: "#b8b5ae"
+    ),
+
+    bright: (
+        black: "#656f77",
+        red: "#cb3803",
+        green: "#547904",
+        yellow: "#986303",
+        blue: "#0467b9",
+        magenta: "#d70e5d",
+        cyan: "#057799",
+        white: "#e6e3db"
+    ),
+
+    dim: (
+        black: "#1a1b1c",
+        red: "#e44919",
+        green: "#648b1f",
+        yellow: "#b07205",
+        blue: "#0075d3",
+        magenta: "#d65072",
+        cyan: "#068ab0",
+        white: "#b8b5ae"
+    ),
+)

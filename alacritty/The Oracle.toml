@@ -1,0 +1,33 @@
+# Colors (The Oracle)
+
+[colors.bright]
+black = '#313434'
+blue = '#263e4e'
+cyan = '#1d4a46'
+green = '#2c4934'
+magenta = '#4a3447'
+red = '#552c24'
+white = '#403d3a'
+yellow = '#51371b'
+
+[colors.cursor]
+cursor = '#3a6044'
+text = '#d8debf'
+
+[colors.normal]
+black = '#414444'
+blue = '#325167'
+cyan = '#26615c'
+green = '#3a6044'
+magenta = '#61455e'
+red = '#703a30'
+white = '#54504c'
+yellow = '#6a4924'
+
+[colors.primary]
+background = '#d8debf'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#325167'
+text = '#ffffff'

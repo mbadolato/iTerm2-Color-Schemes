@@ -1,0 +1,33 @@
+# Colors (Phosglow)
+
+[colors.bright]
+black = '#44805a'
+blue = '#3fa37a'
+cyan = '#7cffc8'
+green = '#33ff66'
+magenta = '#8fe0b0'
+red = '#f77a5a'
+white = '#d8ffd8'
+yellow = '#f2c14e'
+
+[colors.cursor]
+cursor = '#33ff66'
+text = '#050a05'
+
+[colors.normal]
+black = '#0a140a'
+blue = '#1b7a52'
+cyan = '#3fd6a0'
+green = '#1fa83a'
+magenta = '#5fb88a'
+red = '#e8512f'
+white = '#9fe8a8'
+yellow = '#d9a32b'
+
+[colors.primary]
+background = '#050a05'
+foreground = '#29e050'
+
+[colors.selection]
+background = '#14401c'
+text = '#d8ffd8'

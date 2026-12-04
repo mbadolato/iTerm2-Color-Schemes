@@ -1,0 +1,33 @@
+# Colors (Green Bean Casserole)
+
+[colors.bright]
+black = '#c4bbb1'
+blue = '#a5bde0'
+cyan = '#97dbca'
+green = '#b3dd9e'
+magenta = '#e1a9d7'
+red = '#e0b3a5'
+white = '#e7e1d8'
+yellow = '#dcc69a'
+
+[colors.cursor]
+cursor = '#cdad6e'
+text = '#193a32'
+
+[colors.normal]
+black = '#ab9e90'
+blue = '#7ea1d2'
+cyan = '#6bcbb3'
+green = '#93cf74'
+magenta = '#d484c6'
+red = '#d2937f'
+white = '#dcd4c7'
+yellow = '#cdad6e'
+
+[colors.primary]
+background = '#193a32'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#7ea1d2'
+text = '#193a32'

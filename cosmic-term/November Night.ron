@@ -1,0 +1,41 @@
+(
+    name: "November Night",
+    foreground: "#f8ead5",
+    background: "#101c32",
+    cursor: "#cfa95e",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#cac1b8",
+
+    normal: (
+        black: "#b3a79a",
+        red: "#da9983",
+        green: "#96cf5e",
+        yellow: "#cfa95e",
+        blue: "#81add9",
+        magenta: "#dd8ed0",
+        cyan: "#5ecfb3",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#cac1b8",
+        red: "#e5b8a8",
+        green: "#b6dd8e",
+        yellow: "#ddc38e",
+        blue: "#a7c6e4",
+        magenta: "#e7b0de",
+        cyan: "#8eddca",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#b3a79a",
+        red: "#da9983",
+        green: "#96cf5e",
+        yellow: "#cfa95e",
+        blue: "#81add9",
+        magenta: "#dd8ed0",
+        cyan: "#5ecfb3",
+        white: "#dcd4c7"
+    ),
+)

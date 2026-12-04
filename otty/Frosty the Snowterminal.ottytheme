@@ -1,0 +1,17 @@
+[meta]
+name = "Frosty the Snowterminal"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#f2f8fa"
+palette = [
+    "#414444", "#8b383f", "#3a5b38", "#6f4c20",
+    "#32557e", "#6a466e", "#225b61", "#54504c",
+    "#313434", "#6a2b30", "#2c452b", "#543a18",
+    "#264160", "#513554", "#1a454a", "#403d3a",
+]
+cursor = "#873d0f"
+cursor-text = "#f2f8fa"
+selection-background = "#32557e"
+selection-foreground = "#ffffff"

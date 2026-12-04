@@ -27,12 +27,12 @@ fi
 # 16 color space
 put_template 0  "7a/82/8e"
 put_template 1  "ff/94/92"
-put_template 2  "26/cd/4d"
+put_template 2  "28/d7/51"
 put_template 3  "f0/b7/2f"
 put_template 4  "71/b7/ff"
 put_template 5  "cb/9e/ff"
 put_template 6  "39/c5/cf"
-put_template 7  "d9/de/e3"
+put_template 7  "f0/f6/fc"
 put_template 8  "9e/a7/b3"
 put_template 9  "ff/b1/af"
 put_template 10 "4a/e1/68"
@@ -42,16 +42,16 @@ put_template 13 "db/b7/ff"
 put_template 14 "56/d4/dd"
 put_template 15 "ff/ff/ff"
 
-color_foreground="f0/f3/f6"
-color_background="0a/0c/10"
+color_foreground="ff/ff/ff"
+color_background="01/04/09"
 
 if [ -n "$ITERM_SESSION_ID" ]; then
   # iTerm2 proprietary escape codes
-  put_template_custom Pg "f0f3f6"
-  put_template_custom Ph "0a0c10"
-  put_template_custom Pi "f0f3f6"
-  put_template_custom Pj "f0f3f6"
-  put_template_custom Pk "0a0c10"
+  put_template_custom Pg "ffffff"
+  put_template_custom Ph "010409"
+  put_template_custom Pi "ffffff"
+  put_template_custom Pj "ffffff"
+  put_template_custom Pk "010409"
   put_template_custom Pl "71b7ff"
   put_template_custom Pm "b1f7ff"
 else

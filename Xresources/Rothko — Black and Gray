@@ -1,0 +1,43 @@
+!
+! Rothko — Black and Gray
+!
+*.foreground:  #d1d4da
+*.background:  #2e2922
+*.cursorColor: #7c94b7
+!
+! Black
+*.color0:      #221f19
+*.color8:      #807b73
+!
+! Red
+*.color1:      #ab8b75
+*.color9:      #c79c80
+!
+! Green
+*.color2:      #a09e99
+*.color10:     #b4b2ab
+!
+! Yellow
+*.color3:      #c5bcae
+*.color11:     #dcd1be
+!
+! Blue
+*.color4:      #7f94b1
+*.color12:     #8da8cf
+!
+! Magenta
+*.color5:      #8e929b
+*.color13:     #a1a6b2
+!
+! Cyan
+*.color6:      #a0b0c1
+*.color14:     #b0c5db
+!
+! White
+*.color7:      #babec5
+*.color15:     #edeef2
+!
+! Bold, Italic, Underline
+*.colorBD:     #edeef2
+!*.colorIT:
+!*.colorUL:

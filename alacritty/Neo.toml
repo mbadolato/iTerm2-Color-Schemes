@@ -1,0 +1,33 @@
+# Colors (Neo)
+
+[colors.bright]
+black = '#acb3b4'
+blue = '#a8cedf'
+cyan = '#98e0ce'
+green = '#97ebaf'
+magenta = '#cebbdb'
+red = '#f1acab'
+white = '#d3d6cf'
+yellow = '#e2e1a6'
+
+[colors.cursor]
+cursor = '#76e596'
+text = '#0a100e'
+
+[colors.normal]
+black = '#929b9c'
+blue = '#8dbfd5'
+cyan = '#77d6bf'
+green = '#76e596'
+magenta = '#bea5cf'
+red = '#ed9290'
+white = '#c5c9c0'
+yellow = '#d9d88a'
+
+[colors.primary]
+background = '#0a100e'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#343935'
+text = '#dedcd3'

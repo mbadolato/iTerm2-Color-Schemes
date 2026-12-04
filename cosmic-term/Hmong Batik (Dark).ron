@@ -1,0 +1,41 @@
+(
+    name: "Hmong Batik (Dark)",
+    foreground: "#c6cad4",
+    background: "#111522",
+    cursor: "#ff85c2",
+    bright_foreground: "#c6cad4",
+    dim_foreground: "#878fa6",
+
+    normal: (
+        black: "#525a72",
+        red: "#f07e80",
+        green: "#98d47a",
+        yellow: "#f2d152",
+        blue: "#86aef5",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#9aa2b8"
+    ),
+
+    bright: (
+        black: "#878fa6",
+        red: "#f07e80",
+        green: "#98d47a",
+        yellow: "#f2d152",
+        blue: "#86aef5",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#c6cad4"
+    ),
+
+    dim: (
+        black: "#525a72",
+        red: "#f07e80",
+        green: "#98d47a",
+        yellow: "#f2d152",
+        blue: "#86aef5",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#9aa2b8"
+    ),
+)

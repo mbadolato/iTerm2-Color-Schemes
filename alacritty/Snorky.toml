@@ -1,0 +1,33 @@
+# Colors (Snorky)
+
+[colors.bright]
+black = '#181417'
+blue = '#0f2d5c'
+cyan = '#043435'
+green = '#19341c'
+magenta = '#501a36'
+red = '#561725'
+white = '#372c25'
+yellow = '#452709'
+
+[colors.cursor]
+cursor = '#6e244a'
+text = '#b0acb2'
+
+[colors.normal]
+black = '#211b20'
+blue = '#153d7e'
+cyan = '#064749'
+green = '#224727'
+magenta = '#6e244a'
+red = '#761f33'
+white = '#4c3c32'
+yellow = '#5f350d'
+
+[colors.primary]
+background = '#b0acb2'
+foreground = '#241a22'
+
+[colors.selection]
+background = '#153d7e'
+text = '#fff9ee'

@@ -1,0 +1,41 @@
+(
+    name: "Evergreen Escape",
+    foreground: "#dedcd3",
+    background: "#234d3c",
+    cursor: "#eac17f",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c3c8c9",
+
+    normal: (
+        black: "#b0b7b8",
+        red: "#eca2a4",
+        green: "#a8cea6",
+        yellow: "#eac17f",
+        blue: "#9bbee1",
+        magenta: "#d6add3",
+        cyan: "#9cd4cb",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c3c8c9",
+        red: "#f1b8ba",
+        green: "#bddabb",
+        yellow: "#efd09e",
+        blue: "#b3cee8",
+        magenta: "#e0c1de",
+        cyan: "#b4ded7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#b0b7b8",
+        red: "#eca2a4",
+        green: "#a8cea6",
+        yellow: "#eac17f",
+        blue: "#9bbee1",
+        magenta: "#d6add3",
+        cyan: "#9cd4cb",
+        white: "#c5c9c0"
+    ),
+)

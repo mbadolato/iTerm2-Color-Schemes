@@ -1,0 +1,18 @@
+[meta]
+name = "Ndebele Mhlophe (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#46453f"
+background = "#f4f2ec"
+palette = [
+    "#a9a7a0", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#5e5c56",
+    "#5f5d57", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#46453f",
+]
+cursor = "#b42a1e"
+cursor-text = "#f4f2ec"
+selection-background = "#cfdff0"
+selection-foreground = "#46453f"

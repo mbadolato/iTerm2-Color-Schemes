@@ -1,0 +1,33 @@
+# Colors (Nebuchadnezzar)
+
+[colors.bright]
+black = '#bec4c4'
+blue = '#b2d4ea'
+cyan = '#aadbdb'
+green = '#bad3c0'
+magenta = '#cac1dd'
+red = '#e5b8b1'
+white = '#d3d6cf'
+yellow = '#e1d1ab'
+
+[colors.cursor]
+cursor = '#a4c5ac'
+text = '#122630'
+
+[colors.normal]
+black = '#aab1b1'
+blue = '#9ac6e4'
+cyan = '#8fcfcf'
+green = '#a4c5ac'
+magenta = '#b9add2'
+red = '#dda298'
+white = '#c5c9c0'
+yellow = '#d7c391'
+
+[colors.primary]
+background = '#122630'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3b4a51'
+text = '#dedcd3'

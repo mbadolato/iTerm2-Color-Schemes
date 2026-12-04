@@ -1,0 +1,41 @@
+(
+    name: "Champagne",
+    foreground: "#34383a",
+    background: "#f1dfc8",
+    cursor: "#755326",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#823547",
+        green: "#3b6248",
+        yellow: "#755326",
+        blue: "#355471",
+        magenta: "#6b4766",
+        cyan: "#286468",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#632836",
+        green: "#2d4a37",
+        yellow: "#593f1d",
+        blue: "#284056",
+        magenta: "#51364e",
+        cyan: "#1e4c4f",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#823547",
+        green: "#3b6248",
+        yellow: "#755326",
+        blue: "#355471",
+        magenta: "#6b4766",
+        cyan: "#286468",
+        white: "#54504c"
+    ),
+)

@@ -1,0 +1,43 @@
+!
+! Rothko — Four Darks in Red
+!
+*.foreground:  #e1d0cb
+*.background:  #34120f
+*.cursorColor: #f0574e
+!
+! Black
+*.color0:      #240b08
+*.color8:      #836560
+!
+! Red
+*.color1:      #e15a50
+*.color9:      #ff685d
+!
+! Green
+*.color2:      #a79d91
+*.color10:     #beb1a2
+!
+! Yellow
+*.color3:      #e8af96
+*.color11:     #ffc3a9
+!
+! Blue
+*.color4:      #a77971
+*.color12:     #c5887d
+!
+! Magenta
+*.color5:      #c8787b
+*.color13:     #ec8287
+!
+! Cyan
+*.color6:      #cca2a0
+*.color14:     #eab3b0
+!
+! White
+*.color7:      #cdb9b1
+*.color15:     #f6ece8
+!
+! Bold, Italic, Underline
+*.colorBD:     #f6ece8
+!*.colorIT:
+!*.colorUL:

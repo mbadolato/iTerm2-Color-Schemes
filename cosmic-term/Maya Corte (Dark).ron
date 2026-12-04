@@ -1,0 +1,41 @@
+(
+    name: "Maya Corte (Dark)",
+    foreground: "#c8cada",
+    background: "#13162a",
+    cursor: "#f0cf5c",
+    bright_foreground: "#c8cada",
+    dim_foreground: "#888eaa",
+
+    normal: (
+        black: "#535973",
+        red: "#f07e70",
+        green: "#8cd47e",
+        yellow: "#f2cf5a",
+        blue: "#7cb4f2",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#9a9fb8"
+    ),
+
+    bright: (
+        black: "#888eaa",
+        red: "#f07e70",
+        green: "#8cd47e",
+        yellow: "#f2cf5a",
+        blue: "#7cb4f2",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#c8cada"
+    ),
+
+    dim: (
+        black: "#535973",
+        red: "#f07e70",
+        green: "#8cd47e",
+        yellow: "#f2cf5a",
+        blue: "#7cb4f2",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#9a9fb8"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (Latke Break)
+
+[colors.bright]
+black = '#313434'
+blue = '#213955'
+cyan = '#173d41'
+green = '#273d25'
+magenta = '#472f4a'
+red = '#5d262a'
+white = '#3b3735'
+yellow = '#4a3315'
+
+[colors.cursor]
+cursor = '#62431c'
+text = '#d6b786'
+
+[colors.normal]
+black = '#414444'
+blue = '#2c4b70'
+cyan = '#1e5055'
+green = '#335031'
+magenta = '#5e3e62'
+red = '#7b3237'
+white = '#4d4946'
+yellow = '#62431c'
+
+[colors.primary]
+background = '#d6b786'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2c4b70'
+text = '#ffffff'

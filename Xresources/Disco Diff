@@ -1,0 +1,43 @@
+!
+! Disco Diff
+!
+*.foreground:  #dedcd3
+*.background:  #253b45
+*.cursorColor: #efd28a
+!
+! Black
+*.color0:      #9da5a6
+*.color8:      #b5bbbb
+!
+! Red
+*.color1:      #f1a0ae
+*.color9:      #f4b7c1
+!
+! Green
+*.color2:      #b9d19c
+*.color10:     #cadcb4
+!
+! Yellow
+*.color3:      #efd28a
+*.color11:     #f3dda6
+!
+! Blue
+*.color4:      #a4bff0
+*.color12:     #bacef4
+!
+! Magenta
+*.color5:      #d8aced
+*.color13:     #e1c0f1
+!
+! Cyan
+*.color6:      #9ddcd7
+*.color14:     #b5e4e1
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

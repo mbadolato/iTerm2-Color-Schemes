@@ -1,0 +1,33 @@
+# Colors (🇺🇸 U.S. Marine Corps)
+
+[colors.bright]
+black = '#d1b5b2'
+blue = '#d5e0ff'
+cyan = '#d6f3ec'
+green = '#dfedc8'
+magenta = '#f9d6ef'
+red = '#ffd0bc'
+white = '#fffaef'
+yellow = '#ffe8a1'
+
+[colors.cursor]
+cursor = '#b7ddda'
+text = '#990000'
+
+[colors.normal]
+black = '#300b0d'
+blue = '#b6c9ef'
+cyan = '#b7ddda'
+green = '#bddaa3'
+magenta = '#e7b1d6'
+red = '#f5aca1'
+white = '#ead6c5'
+yellow = '#f5d16d'
+
+[colors.primary]
+background = '#990000'
+foreground = '#fff0d8'
+
+[colors.selection]
+background = '#fffaef'
+text = '#990000'

@@ -1,0 +1,33 @@
+# Colors (Red Pill)
+
+[colors.bright]
+black = '#c4c9c9'
+blue = '#c2dbee'
+cyan = '#b9e5dc'
+green = '#cee0ba'
+magenta = '#e5cbe6'
+red = '#f7c3b9'
+white = '#d3d6cf'
+yellow = '#f5dba9'
+
+[colors.cursor]
+cursor = '#bfd6a4'
+text = '#851f2b'
+
+[colors.normal]
+black = '#b1b8b8'
+blue = '#afd0e8'
+cyan = '#a3ddd1'
+green = '#bfd6a4'
+magenta = '#ddbade'
+red = '#f4b0a3'
+white = '#c5c9c0'
+yellow = '#f2d08e'
+
+[colors.primary]
+background = '#851f2b'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#97454d'
+text = '#dedcd3'

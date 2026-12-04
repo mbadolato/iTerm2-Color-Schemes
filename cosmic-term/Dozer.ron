@@ -1,0 +1,41 @@
+(
+    name: "Dozer",
+    foreground: "#dedcd3",
+    background: "#29303a",
+    cursor: "#adc4a5",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#acb3b4",
+
+    normal: (
+        black: "#929b9c",
+        red: "#dfa39c",
+        green: "#adc4a5",
+        yellow: "#d4bd8b",
+        blue: "#a2bfe0",
+        magenta: "#c6accf",
+        cyan: "#95c6c8",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#acb3b4",
+        red: "#e7b9b4",
+        green: "#c1d2bb",
+        yellow: "#decda7",
+        blue: "#b8cee7",
+        magenta: "#d4c0db",
+        cyan: "#aed4d5",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#929b9c",
+        red: "#dfa39c",
+        green: "#adc4a5",
+        yellow: "#d4bd8b",
+        blue: "#a2bfe0",
+        magenta: "#c6accf",
+        cyan: "#95c6c8",
+        white: "#c5c9c0"
+    ),
+)

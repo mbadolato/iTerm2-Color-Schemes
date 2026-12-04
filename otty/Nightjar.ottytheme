@@ -1,0 +1,17 @@
+[meta]
+name = "Nightjar"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#221d35"
+palette = [
+    "#a7aeaf", "#dea1aa", "#b7cba6", "#dfc58f",
+    "#a5bde0", "#ccaddc", "#9fcec9", "#c5c9c0",
+    "#bcc1c2", "#e6b8be", "#c8d7bb", "#e7d3aa",
+    "#bbcde7", "#d8c1e4", "#b6dad6", "#d3d6cf",
+]
+cursor = "#dfc58f"
+cursor-text = "#221d35"
+selection-background = "#484355"
+selection-foreground = "#dedcd3"

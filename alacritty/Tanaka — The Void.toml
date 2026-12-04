@@ -1,0 +1,33 @@
+# Colors (Tanaka — The Void)
+
+[colors.bright]
+black = '#5e8aa2'
+blue = '#94c6f9'
+cyan = '#89cfd3'
+green = '#8cd59b'
+magenta = '#f3a6ca'
+red = '#ffa697'
+white = '#f9f0e8'
+yellow = '#efb656'
+
+[colors.cursor]
+cursor = '#e24942'
+text = '#0f3243'
+
+[colors.normal]
+black = '#310c10'
+blue = '#6ea1e2'
+cyan = '#5cadb6'
+green = '#63b376'
+magenta = '#d87da2'
+red = '#f66d67'
+white = '#d6c4b4'
+yellow = '#d18e35'
+
+[colors.primary]
+background = '#0f3243'
+foreground = '#edded0'
+
+[colors.selection]
+background = '#652a2e'
+text = '#edded0'

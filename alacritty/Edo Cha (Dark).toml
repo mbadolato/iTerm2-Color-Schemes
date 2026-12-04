@@ -1,0 +1,33 @@
+# Colors (Edo Cha (Dark))
+
+[colors.bright]
+black = '#938d86'
+blue = '#73abda'
+cyan = '#6cbec2'
+green = '#7aba7c'
+magenta = '#c88ec3'
+red = '#e66e68'
+white = '#c2bdb5'
+yellow = '#dcba5c'
+
+[colors.cursor]
+cursor = '#e8605b'
+text = '#191410'
+
+[colors.normal]
+black = '#57514c'
+blue = '#73abda'
+cyan = '#6cbec2'
+green = '#7aba7c'
+magenta = '#c88ec3'
+red = '#e66e68'
+white = '#97918a'
+yellow = '#dcba5c'
+
+[colors.primary]
+background = '#191410'
+foreground = '#c2bdb5'
+
+[colors.selection]
+background = '#2a3741'
+text = '#c2bdb5'

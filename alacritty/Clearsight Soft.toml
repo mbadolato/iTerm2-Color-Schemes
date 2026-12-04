@@ -1,0 +1,33 @@
+# Colors (Clearsight Soft)
+
+[colors.bright]
+black = '#79818a'
+blue = '#95d8ff'
+cyan = '#83c8c8'
+green = '#aaeab8'
+magenta = '#bfafff'
+red = '#ff9a7f'
+white = '#ced3d9'
+yellow = '#ffd9b1'
+
+[colors.cursor]
+cursor = '#6da3da'
+text = '#1c2025'
+
+[colors.normal]
+black = '#2f3339'
+blue = '#70c6f6'
+cyan = '#70b5b5'
+green = '#97d6a5'
+magenta = '#ae96ff'
+red = '#f38163'
+white = '#9ea6ae'
+yellow = '#f0c495'
+
+[colors.primary]
+background = '#1c2025'
+foreground = '#ced3d9'
+
+[colors.selection]
+background = '#2f3d4e'
+text = '#ced3d9'

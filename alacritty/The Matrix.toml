@@ -1,0 +1,33 @@
+# Colors (The Matrix)
+
+[colors.bright]
+black = '#777b7b'
+blue = '#9ed3cb'
+cyan = '#7ee5c4'
+green = '#69f099'
+magenta = '#c4ceab'
+red = '#f3a89e'
+white = '#d3d6cf'
+yellow = '#d6ee96'
+
+[colors.cursor]
+cursor = '#b7ffd0'
+text = '#030b06'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#80c5ba'
+cyan = '#55ddb2'
+green = '#39eb79'
+magenta = '#b2be91'
+red = '#ef8d80'
+white = '#c5c9c0'
+yellow = '#c9e975'
+
+[colors.primary]
+background = '#030b06'
+foreground = '#6fea91'
+
+[colors.selection]
+background = '#193822'
+text = '#6fea91'

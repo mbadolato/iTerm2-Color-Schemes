@@ -1,0 +1,33 @@
+# Colors (Velvet Slate)
+
+[colors.bright]
+black = '#919494'
+blue = '#b1c1dc'
+cyan = '#a3cdcb'
+green = '#b2c9b5'
+magenta = '#ceb8da'
+red = '#e1adab'
+white = '#d3d6cf'
+yellow = '#dec9a3'
+
+[colors.cursor]
+cursor = '#d4b886'
+text = '#252a34'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#98aed1'
+cyan = '#86bdbb'
+green = '#9ab89e'
+magenta = '#bfa1ce'
+red = '#d89391'
+white = '#c5c9c0'
+yellow = '#d4b886'
+
+[colors.primary]
+background = '#252a34'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#4a4e54'
+text = '#dedcd3'

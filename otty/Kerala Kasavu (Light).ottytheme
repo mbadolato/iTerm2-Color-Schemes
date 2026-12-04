@@ -1,0 +1,18 @@
+[meta]
+name = "Kerala Kasavu (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#1f2420"
+background = "#f9f5e8"
+palette = [
+    "#a5a797", "#b0203a", "#3a791e", "#7a5a00",
+    "#1060a8", "#9c3a8a", "#007876", "#565c56",
+    "#5a615a", "#b0203a", "#3a791e", "#7a5a00",
+    "#1060a8", "#9c3a8a", "#007876", "#1f2420",
+]
+cursor = "#b0203a"
+cursor-text = "#f9f5e8"
+selection-background = "#d4e8da"
+selection-foreground = "#1f2420"

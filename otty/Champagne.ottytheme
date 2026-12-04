@@ -1,0 +1,17 @@
+[meta]
+name = "Champagne"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#f1dfc8"
+palette = [
+    "#414444", "#823547", "#3b6248", "#755326",
+    "#355471", "#6b4766", "#286468", "#54504c",
+    "#313434", "#632836", "#2d4a37", "#593f1d",
+    "#284056", "#51364e", "#1e4c4f", "#403d3a",
+]
+cursor = "#755326"
+cursor-text = "#f1dfc8"
+selection-background = "#355471"
+selection-foreground = "#ffffff"

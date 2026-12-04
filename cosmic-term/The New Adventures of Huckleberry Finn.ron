@@ -1,0 +1,41 @@
+(
+    name: "The New Adventures of Huckleberry Finn",
+    foreground: "#241a22",
+    background: "#bdd5c2",
+    cursor: "#6f296f",
+    bright_foreground: "#241a22",
+    dim_foreground: "#181417",
+
+    normal: (
+        black: "#211b20",
+        red: "#8b243c",
+        green: "#28552f",
+        yellow: "#744110",
+        blue: "#163f82",
+        magenta: "#6f296f",
+        cyan: "#075557",
+        white: "#4c3c32"
+    ),
+
+    bright: (
+        black: "#181417",
+        red: "#651a2c",
+        green: "#1d3e22",
+        yellow: "#552f0c",
+        blue: "#102e5f",
+        magenta: "#511e51",
+        cyan: "#053e40",
+        white: "#372c25"
+    ),
+
+    dim: (
+        black: "#211b20",
+        red: "#8b243c",
+        green: "#28552f",
+        yellow: "#744110",
+        blue: "#163f82",
+        magenta: "#6f296f",
+        cyan: "#075557",
+        white: "#4c3c32"
+    ),
+)

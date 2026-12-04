@@ -1,0 +1,17 @@
+[meta]
+name = "Precious Pupp"
+mode = "light"
+
+[terminal]
+foreground = "#241a22"
+background = "#c2a07b"
+palette = [
+    "#211b20", "#6c1c2f", "#1f4124", "#57310c",
+    "#143874", "#5c225c", "#054143", "#46372e",
+    "#181417", "#4f1422", "#172f1a", "#402409",
+    "#0f2955", "#431943", "#042f31", "#332822",
+]
+cursor = "#5c225c"
+cursor-text = "#c2a07b"
+selection-background = "#143874"
+selection-foreground = "#fff9ee"

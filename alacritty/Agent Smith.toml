@@ -1,0 +1,33 @@
+# Colors (Agent Smith)
+
+[colors.bright]
+black = '#acb3b4'
+blue = '#b7cad2'
+cyan = '#add4c4'
+green = '#bdd7b1'
+magenta = '#ccbecb'
+red = '#e1b1ab'
+white = '#d3d6cf'
+yellow = '#dcd8ab'
+
+[colors.cursor]
+cursor = '#a8cb99'
+text = '#202b22'
+
+[colors.normal]
+black = '#929b9c'
+blue = '#a0b9c4'
+cyan = '#93c7b1'
+green = '#a8cb99'
+magenta = '#bca9ba'
+red = '#d89991'
+white = '#c5c9c0'
+yellow = '#d1cc91'
+
+[colors.primary]
+background = '#202b22'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#464e45'
+text = '#dedcd3'

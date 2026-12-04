@@ -1,0 +1,33 @@
+# Colors (Holi Day)
+
+[colors.bright]
+black = '#675f6b'
+blue = '#1a5fb4'
+cyan = '#00756a'
+green = '#2e7a32'
+magenta = '#c2185b'
+red = '#d0213a'
+white = '#2a2430'
+yellow = '#855800'
+
+[colors.cursor]
+cursor = '#e0600f'
+text = '#fbf9f5'
+
+[colors.normal]
+black = '#ada6b1'
+blue = '#1a5fb4'
+cyan = '#00756a'
+green = '#2e7a32'
+magenta = '#c2185b'
+red = '#d0213a'
+white = '#5b5560'
+yellow = '#855800'
+
+[colors.primary]
+background = '#fbf9f5'
+foreground = '#2a2430'
+
+[colors.selection]
+background = '#f4d3e2'
+text = '#2a2430'

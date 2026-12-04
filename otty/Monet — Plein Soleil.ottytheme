@@ -1,0 +1,17 @@
+[meta]
+name = "Monet — Plein Soleil"
+mode = "light"
+
+[terminal]
+foreground = "#3d3f2e"
+background = "#ebe9dc"
+palette = [
+    "#2e2f22", "#ad411c", "#556930", "#9d7b2a",
+    "#3b6692", "#8e4c5c", "#387076", "#adab9e",
+    "#646554", "#cc572a", "#798848", "#bfa14c",
+    "#5985aa", "#ae6979", "#5d9096", "#f7f5ec",
+]
+cursor = "#c44a21"
+cursor-text = "#ebe9dc"
+selection-background = "#bad6e4"
+selection-foreground = "#3d3f2e"

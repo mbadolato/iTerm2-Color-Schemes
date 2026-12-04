@@ -1,0 +1,41 @@
+(
+    name: "De Amaral — Lienzo B",
+    foreground: "#feeddb",
+    background: "#824717",
+    cursor: "#fbe0c1",
+    bright_foreground: "#feeddb",
+    dim_foreground: "#c6ab99",
+
+    normal: (
+        black: "#2a1b11",
+        red: "#f6a88d",
+        green: "#edc5a2",
+        yellow: "#fddcae",
+        blue: "#ccae94",
+        magenta: "#e6bcb2",
+        cyan: "#e4d5c3",
+        white: "#efdac3"
+    ),
+
+    bright: (
+        black: "#c6ab99",
+        red: "#ffb297",
+        green: "#ffcc9d",
+        yellow: "#ffe8c8",
+        blue: "#e1b48b",
+        magenta: "#fec0b0",
+        cyan: "#f5ddc1",
+        white: "#fff9f3"
+    ),
+
+    dim: (
+        black: "#2a1b11",
+        red: "#f6a88d",
+        green: "#edc5a2",
+        yellow: "#fddcae",
+        blue: "#ccae94",
+        magenta: "#e6bcb2",
+        cyan: "#e4d5c3",
+        white: "#efdac3"
+    ),
+)

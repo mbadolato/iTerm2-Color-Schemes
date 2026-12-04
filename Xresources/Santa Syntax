@@ -1,0 +1,43 @@
+!
+! Santa Syntax
+!
+*.foreground:  #dfddd4
+*.background:  #b51f2a
+*.cursorColor: #f2d796
+!
+! Black
+*.color0:      #d6dada
+*.color8:      #e0e3e3
+!
+! Red
+*.color1:      #f8cfd3
+*.color9:      #fadbde
+!
+! Green
+*.color2:      #c8e1bb
+*.color10:     #d5e8cb
+!
+! Yellow
+*.color3:      #f2d796
+*.color11:     #f5e1af
+!
+! Blue
+*.color4:      #c5dcf2
+*.color12:     #d3e4f5
+!
+! Magenta
+*.color5:      #ebd1ef
+*.color13:     #f0dcf3
+!
+! Cyan
+*.color6:      #b7e2da
+*.color14:     #c8e9e3
+!
+! White
+*.color7:      #d7dad3
+*.color15:     #e1e3de
+!
+! Bold, Italic, Underline
+*.colorBD:     #e1e3de
+!*.colorIT:
+!*.colorUL:

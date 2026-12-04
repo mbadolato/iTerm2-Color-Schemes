@@ -1,0 +1,12 @@
+# Tideglass
+[colors]
+foreground = "#dce8e6"
+background = "#101e26"
+cursor_bg = "#7bc5c3"
+cursor_border = "#7bc5c3"
+cursor_fg = "#101e26"
+selection_bg = "#304d5a"
+selection_fg = "#f0f6f2"
+
+ansi = ["#23343d","#e58e8e","#91c6a2","#d9bd83","#91a9e8","#c4a1d9","#7bc5c3","#c5d4d5"]
+brights = ["#7e969d","#f5adaa","#b1ddb8","#f0d6a1","#b0c3ff","#dcc0ed","#a0dfd8","#f0f6f2"]

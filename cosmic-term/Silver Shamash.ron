@@ -1,0 +1,41 @@
+(
+    name: "Silver Shamash",
+    foreground: "#34383a",
+    background: "#e8edf2",
+    cursor: "#66461e",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#81343a",
+        green: "#355434",
+        yellow: "#66461e",
+        blue: "#2e4f75",
+        magenta: "#634166",
+        cyan: "#1f5459",
+        white: "#504c48"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#62282c",
+        green: "#284028",
+        yellow: "#4e3517",
+        blue: "#233c59",
+        magenta: "#4b314e",
+        cyan: "#184044",
+        white: "#3d3a37"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#81343a",
+        green: "#355434",
+        yellow: "#66461e",
+        blue: "#2e4f75",
+        magenta: "#634166",
+        cyan: "#1f5459",
+        white: "#504c48"
+    ),
+)

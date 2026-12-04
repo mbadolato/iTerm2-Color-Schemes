@@ -1,0 +1,33 @@
+# Colors (🇺🇸 U.S. Army)
+
+[colors.bright]
+black = '#c2c5b7'
+blue = '#bcd5ea'
+cyan = '#bce2cd'
+green = '#d0dda9'
+magenta = '#e0c0d4'
+red = '#f0b6a7'
+white = '#fff5dc'
+yellow = '#f9db94'
+
+[colors.cursor]
+cursor = '#9bc8b5'
+text = '#4b5320'
+
+[colors.normal]
+black = '#1d251d'
+blue = '#afc6d9'
+cyan = '#a3ccbb'
+green = '#baca95'
+magenta = '#d5bccf'
+red = '#e7b9b1'
+white = '#d1cdbb'
+yellow = '#e3c06f'
+
+[colors.primary]
+background = '#4b5320'
+foreground = '#efe8d3'
+
+[colors.selection]
+background = '#fff5dc'
+text = '#4b5320'

@@ -1,0 +1,33 @@
+# Colors (Monet — Brume)
+
+[colors.bright]
+black = '#7e8a80'
+blue = '#afd4e7'
+cyan = '#afd7d4'
+green = '#bbd6bf'
+magenta = '#eec1c0'
+red = '#ffbba6'
+white = '#f1efe4'
+yellow = '#e5c9a3'
+
+[colors.cursor]
+cursor = '#f77c56'
+text = '#31413b'
+
+[colors.normal]
+black = '#202f2c'
+blue = '#8db8ce'
+cyan = '#8dbcb8'
+green = '#9bbba1'
+magenta = '#d5a2a1'
+red = '#ff8d6a'
+white = '#c7c5b6'
+yellow = '#ccab7f'
+
+[colors.primary]
+background = '#31413b'
+foreground = '#e0dacc'
+
+[colors.selection]
+background = '#625245'
+text = '#e0dacc'

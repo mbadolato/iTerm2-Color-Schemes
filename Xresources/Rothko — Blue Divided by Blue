@@ -1,0 +1,43 @@
+!
+! Rothko — Blue Divided by Blue
+!
+*.foreground:  #e4f1f5
+*.background:  #1b647b
+*.cursorColor: #b5e7fe
+!
+! Black
+*.color0:      #003c4d
+*.color8:      #9abac7
+!
+! Red
+*.color1:      #7dcaeb
+*.color9:      #a5d1e5
+!
+! Green
+*.color2:      #7bdad9
+*.color10:     #aadedd
+!
+! Yellow
+*.color3:      #d7f3f6
+*.color11:     #e5f6f8
+!
+! Blue
+*.color4:      #8cc3fc
+*.color12:     #accdef
+!
+! Magenta
+*.color5:      #b5cbf3
+*.color13:     #c9d6ee
+!
+! Cyan
+*.color6:      #a4dce8
+*.color14:     #c2e3ea
+!
+! White
+*.color7:      #d0e2e6
+*.color15:     #f4fcfe
+!
+! Bold, Italic, Underline
+*.colorBD:     #f4fcfe
+!*.colorIT:
+!*.colorUL:

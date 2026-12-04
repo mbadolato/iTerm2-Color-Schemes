@@ -1,0 +1,41 @@
+(
+    name: "Pilgrim Linen",
+    foreground: "#30251f",
+    background: "#f4efe1",
+    cursor: "#795925",
+    bright_foreground: "#30251f",
+    dim_foreground: "#3d362e",
+
+    normal: (
+        black: "#51483d",
+        red: "#7e2634",
+        green: "#397824",
+        yellow: "#795925",
+        blue: "#26437e",
+        magenta: "#7e266f",
+        cyan: "#247762",
+        white: "#5e513b"
+    ),
+
+    bright: (
+        black: "#3d362e",
+        red: "#5f1d27",
+        green: "#2b5a1b",
+        yellow: "#5b431c",
+        blue: "#1d325f",
+        magenta: "#5f1d53",
+        cyan: "#1b594a",
+        white: "#473d2c"
+    ),
+
+    dim: (
+        black: "#51483d",
+        red: "#7e2634",
+        green: "#397824",
+        yellow: "#795925",
+        blue: "#26437e",
+        magenta: "#7e266f",
+        cyan: "#247762",
+        white: "#5e513b"
+    ),
+)

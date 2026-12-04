@@ -1,0 +1,41 @@
+(
+    name: "The Oracle",
+    foreground: "#34383a",
+    background: "#d8debf",
+    cursor: "#3a6044",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#703a30",
+        green: "#3a6044",
+        yellow: "#6a4924",
+        blue: "#325167",
+        magenta: "#61455e",
+        cyan: "#26615c",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#552c24",
+        green: "#2c4934",
+        yellow: "#51371b",
+        blue: "#263e4e",
+        magenta: "#4a3447",
+        cyan: "#1d4a46",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#703a30",
+        green: "#3a6044",
+        yellow: "#6a4924",
+        blue: "#325167",
+        magenta: "#61455e",
+        cyan: "#26615c",
+        white: "#54504c"
+    ),
+)

@@ -1,0 +1,18 @@
+[meta]
+name = "Ainu Kaparamip (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#b0b4c0"
+background = "#141a2d"
+palette = [
+    "#545b74", "#f07e6e", "#8cc878", "#eecc5a",
+    "#82aef0", "#de8ad0", "#6cccd0", "#9aa0b6",
+    "#959bb0", "#f07e6e", "#8cc878", "#eecc5a",
+    "#82aef0", "#de8ad0", "#6cccd0", "#b0b4c0",
+]
+cursor = "#ee705e"
+cursor-text = "#141a2d"
+selection-background = "#2e3a5e"
+selection-foreground = "#b0b4c0"

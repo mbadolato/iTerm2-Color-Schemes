@@ -1,0 +1,33 @@
+# Colors (Pelton — Tall Ginger)
+
+[colors.bright]
+black = '#8b6e57'
+blue = '#9dbde7'
+cyan = '#a1d4c1'
+green = '#96ce9d'
+magenta = '#f7a0bf'
+red = '#f69370'
+white = '#fcf3ee'
+yellow = '#f4d895'
+
+[colors.cursor]
+cursor = '#f69370'
+text = '#351216'
+
+[colors.normal]
+black = '#462529'
+blue = '#779bc9'
+cyan = '#77b39e'
+green = '#4b9b50'
+magenta = '#e276a0'
+red = '#e3645c'
+white = '#e4cbc4'
+yellow = '#e1b75c'
+
+[colors.primary]
+background = '#351216'
+foreground = '#f4cdc7'
+
+[colors.selection]
+background = '#5e2b2f'
+text = '#f4cdc7'

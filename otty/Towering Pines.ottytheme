@@ -1,0 +1,17 @@
+[meta]
+name = "Towering Pines"
+mode = "dark"
+
+[terminal]
+foreground = "#efeadd"
+background = "#0c553e"
+palette = [
+    "#112b23", "#e5b1a1", "#c1d59b", "#e8d2a5",
+    "#b4cddd", "#d4b8ce", "#a8dad0", "#e3e9db",
+    "#b7bfbc", "#ecc6ba", "#d2e0b6", "#eedebd",
+    "#c8dbe6", "#e0cbdb", "#bfe4dd", "#ebefe5",
+]
+cursor = "#e8d2a5"
+cursor-text = "#0c553e"
+selection-background = "#39735e"
+selection-foreground = "#efeadd"

@@ -1,0 +1,33 @@
+# Colors (Mughal Night)
+
+[colors.bright]
+black = '#999182'
+blue = '#8e9cfa'
+cyan = '#7cc6e6'
+green = '#7ccba6'
+magenta = '#e592b4'
+red = '#f2785c'
+white = '#ede4d0'
+yellow = '#e8c25e'
+
+[colors.cursor]
+cursor = '#e8c25e'
+text = '#1d1a16'
+
+[colors.normal]
+black = '#5e584d'
+blue = '#8e9cfa'
+cyan = '#7cc6e6'
+green = '#7ccba6'
+magenta = '#e592b4'
+red = '#f2785c'
+white = '#b3ab9c'
+yellow = '#e8c25e'
+
+[colors.primary]
+background = '#1d1a16'
+foreground = '#ede4d0'
+
+[colors.selection]
+background = '#2e3352'
+text = '#ede4d0'

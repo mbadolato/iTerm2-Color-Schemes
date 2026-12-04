@@ -1,0 +1,33 @@
+# Colors (Riley — Cataract)
+
+[colors.bright]
+black = '#626a71'
+blue = '#a7c2d7'
+cyan = '#66cfe1'
+green = '#96cbbb'
+magenta = '#dcb1b9'
+red = '#ffa28c'
+white = '#f6f5f1'
+yellow = '#d7b895'
+
+[colors.cursor]
+cursor = '#e14d2c'
+text = '#111417'
+
+[colors.normal]
+black = '#2c343a'
+blue = '#7e9cb5'
+cyan = '#00abc0'
+green = '#68a796'
+magenta = '#b98993'
+red = '#f66140'
+white = '#e2e1db'
+yellow = '#b49168'
+
+[colors.primary]
+background = '#111417'
+foreground = '#e2e1db'
+
+[colors.selection]
+background = '#0a3a41'
+text = '#e2e1db'

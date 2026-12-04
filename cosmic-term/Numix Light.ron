@@ -1,0 +1,41 @@
+(
+    name: "Numix Light",
+    foreground: "#282828",
+    background: "#f9f9f9",
+    cursor: "#282828",
+    bright_foreground: "#282828",
+    dim_foreground: "#888888",
+
+    normal: (
+        black: "#555555",
+        red: "#9c3528",
+        green: "#61bc3b",
+        yellow: "#e6a72d",
+        blue: "#0d68a8",
+        magenta: "#744560",
+        cyan: "#288e9c",
+        white: "#a2a2a2"
+    ),
+
+    bright: (
+        black: "#888888",
+        red: "#d64937",
+        green: "#79d250",
+        yellow: "#d7b134",
+        blue: "#0f75bd",
+        magenta: "#9e5e83",
+        cyan: "#37c3d6",
+        white: "#f9f9f9"
+    ),
+
+    dim: (
+        black: "#555555",
+        red: "#9c3528",
+        green: "#61bc3b",
+        yellow: "#e6a72d",
+        blue: "#0d68a8",
+        magenta: "#744560",
+        cyan: "#288e9c",
+        white: "#a2a2a2"
+    ),
+)

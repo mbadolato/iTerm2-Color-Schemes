@@ -1,13 +1,13 @@
 # Colors (GitHub Light Colorblind)
 
 [colors.bright]
-black = '#57606a'
+black = '#393f46'
 blue = '#218bff'
 cyan = '#3192aa'
 green = '#0969da'
 magenta = '#a475f9'
-red = '#8a4600'
-white = '#8c959f'
+red = '#953800'
+white = '#818b98'
 yellow = '#633c01'
 
 [colors.cursor]
@@ -15,19 +15,19 @@ cursor = '#0969da'
 text = '#3c9cff'
 
 [colors.normal]
-black = '#24292f'
+black = '#1f2328'
 blue = '#0969da'
 cyan = '#1b7c83'
 green = '#0550ae'
 magenta = '#8250df'
-red = '#b35900'
-white = '#6e7781'
+red = '#bc4c00'
+white = '#59636e'
 yellow = '#4d2d00'
 
 [colors.primary]
 background = '#ffffff'
-foreground = '#24292f'
+foreground = '#1f2328'
 
 [colors.selection]
-background = '#24292f'
+background = '#1f2328'
 text = '#ffffff'

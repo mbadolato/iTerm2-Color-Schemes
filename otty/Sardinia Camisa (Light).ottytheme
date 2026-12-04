@@ -1,0 +1,18 @@
+[meta]
+name = "Sardinia Camisa (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#2b2724"
+background = "#f7f4ec"
+palette = [
+    "#aba498", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#57514a",
+    "#645d54", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#2b2724",
+]
+cursor = "#8a5600"
+cursor-text = "#f7f4ec"
+selection-background = "#d6e0f2"
+selection-foreground = "#2b2724"

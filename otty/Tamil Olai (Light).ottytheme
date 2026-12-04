@@ -1,0 +1,18 @@
+[meta]
+name = "Tamil Olai (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#1f1c16"
+background = "#f3ebd2"
+palette = [
+    "#a69c80", "#9c1f4a", "#366a14", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0b6672", "#56524a",
+    "#5f5847", "#9c1f4a", "#366a14", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0b6672", "#1f1c16",
+]
+cursor = "#0b6672"
+cursor-text = "#f3ebd2"
+selection-background = "#cfe3e2"
+selection-foreground = "#1f1c16"

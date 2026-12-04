@@ -1,0 +1,41 @@
+(
+    name: "Holi Night",
+    foreground: "#ece4da",
+    background: "#1d1c1b",
+    cursor: "#ff8a3d",
+    bright_foreground: "#ece4da",
+    dim_foreground: "#98919c",
+
+    normal: (
+        black: "#5f5a5e",
+        red: "#ff5468",
+        green: "#93d38c",
+        yellow: "#f5c842",
+        blue: "#72aaf6",
+        magenta: "#f2669c",
+        cyan: "#4fd0c2",
+        white: "#b6aeb7"
+    ),
+
+    bright: (
+        black: "#98919c",
+        red: "#ff5468",
+        green: "#93d38c",
+        yellow: "#f5c842",
+        blue: "#72aaf6",
+        magenta: "#f2669c",
+        cyan: "#4fd0c2",
+        white: "#ece4da"
+    ),
+
+    dim: (
+        black: "#5f5a5e",
+        red: "#ff5468",
+        green: "#93d38c",
+        yellow: "#f5c842",
+        blue: "#72aaf6",
+        magenta: "#f2669c",
+        cyan: "#4fd0c2",
+        white: "#b6aeb7"
+    ),
+)

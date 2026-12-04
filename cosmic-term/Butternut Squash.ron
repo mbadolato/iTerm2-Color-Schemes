@@ -1,0 +1,41 @@
+(
+    name: "Butternut Squash",
+    foreground: "#30251f",
+    background: "#f8e5ca",
+    cursor: "#775a29",
+    bright_foreground: "#30251f",
+    dim_foreground: "#3d362e",
+
+    normal: (
+        black: "#51483d",
+        red: "#79422a",
+        green: "#467127",
+        yellow: "#775a29",
+        blue: "#2a5279",
+        magenta: "#792a6c",
+        cyan: "#28725f",
+        white: "#5e513b"
+    ),
+
+    bright: (
+        black: "#3d362e",
+        red: "#5b3220",
+        green: "#35551d",
+        yellow: "#59441f",
+        blue: "#203e5b",
+        magenta: "#5b2051",
+        cyan: "#1e5647",
+        white: "#473d2c"
+    ),
+
+    dim: (
+        black: "#51483d",
+        red: "#79422a",
+        green: "#467127",
+        yellow: "#775a29",
+        blue: "#2a5279",
+        magenta: "#792a6c",
+        cyan: "#28725f",
+        white: "#5e513b"
+    ),
+)

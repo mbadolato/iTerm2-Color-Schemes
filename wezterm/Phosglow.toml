@@ -1,0 +1,12 @@
+# Phosglow
+[colors]
+foreground = "#29e050"
+background = "#050a05"
+cursor_bg = "#33ff66"
+cursor_border = "#33ff66"
+cursor_fg = "#050a05"
+selection_bg = "#14401c"
+selection_fg = "#d8ffd8"
+
+ansi = ["#0a140a","#e8512f","#1fa83a","#d9a32b","#1b7a52","#5fb88a","#3fd6a0","#9fe8a8"]
+brights = ["#44805a","#f77a5a","#33ff66","#f2c14e","#3fa37a","#8fe0b0","#7cffc8","#d8ffd8"]

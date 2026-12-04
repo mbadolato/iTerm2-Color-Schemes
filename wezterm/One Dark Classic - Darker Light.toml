@@ -1,0 +1,12 @@
+# One Dark Classic - Darker Light
+[colors]
+foreground = "#31353d"
+background = "#ededed"
+cursor_bg = "#31353d"
+cursor_border = "#31353d"
+cursor_fg = "#ededed"
+selection_bg = "#cfcfcf"
+selection_fg = "#31353d"
+
+ansi = ["#cfcfcf","#d94c40","#479846","#8f5f00","#376ee8","#9c189a","#007bb2","#7a7d82"]
+brights = ["#999ba1","#d94c40","#479846","#8f5f00","#376ee8","#9c189a","#007bb2","#31353d"]

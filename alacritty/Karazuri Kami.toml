@@ -1,0 +1,33 @@
+# Colors (Karazuri Kami)
+
+[colors.bright]
+black = '#4b4943'
+blue = '#20547a'
+cyan = '#235367'
+green = '#34611e'
+magenta = '#514967'
+red = '#981f2e'
+white = '#c8c2b0'
+yellow = '#674b0f'
+
+[colors.cursor]
+cursor = '#292830'
+text = '#d2ccbc'
+
+[colors.normal]
+black = '#292830'
+blue = '#2b497a'
+cyan = '#22564d'
+green = '#36561d'
+magenta = '#523b83'
+red = '#892d38'
+white = '#cac3b1'
+yellow = '#604e22'
+
+[colors.primary]
+background = '#d2ccbc'
+foreground = '#292830'
+
+[colors.selection]
+background = '#b2bac8'
+text = '#292830'

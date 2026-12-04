@@ -1,0 +1,41 @@
+(
+    name: "Holi Day",
+    foreground: "#2a2430",
+    background: "#fbf9f5",
+    cursor: "#e0600f",
+    bright_foreground: "#2a2430",
+    dim_foreground: "#675f6b",
+
+    normal: (
+        black: "#ada6b1",
+        red: "#d0213a",
+        green: "#2e7a32",
+        yellow: "#855800",
+        blue: "#1a5fb4",
+        magenta: "#c2185b",
+        cyan: "#00756a",
+        white: "#5b5560"
+    ),
+
+    bright: (
+        black: "#675f6b",
+        red: "#d0213a",
+        green: "#2e7a32",
+        yellow: "#855800",
+        blue: "#1a5fb4",
+        magenta: "#c2185b",
+        cyan: "#00756a",
+        white: "#2a2430"
+    ),
+
+    dim: (
+        black: "#ada6b1",
+        red: "#d0213a",
+        green: "#2e7a32",
+        yellow: "#855800",
+        blue: "#1a5fb4",
+        magenta: "#c2185b",
+        cyan: "#00756a",
+        white: "#5b5560"
+    ),
+)

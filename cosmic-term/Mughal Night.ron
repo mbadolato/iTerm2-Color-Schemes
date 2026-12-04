@@ -1,0 +1,41 @@
+(
+    name: "Mughal Night",
+    foreground: "#ede4d0",
+    background: "#1d1a16",
+    cursor: "#e8c25e",
+    bright_foreground: "#ede4d0",
+    dim_foreground: "#999182",
+
+    normal: (
+        black: "#5e584d",
+        red: "#f2785c",
+        green: "#7ccba6",
+        yellow: "#e8c25e",
+        blue: "#8e9cfa",
+        magenta: "#e592b4",
+        cyan: "#7cc6e6",
+        white: "#b3ab9c"
+    ),
+
+    bright: (
+        black: "#999182",
+        red: "#f2785c",
+        green: "#7ccba6",
+        yellow: "#e8c25e",
+        blue: "#8e9cfa",
+        magenta: "#e592b4",
+        cyan: "#7cc6e6",
+        white: "#ede4d0"
+    ),
+
+    dim: (
+        black: "#5e584d",
+        red: "#f2785c",
+        green: "#7ccba6",
+        yellow: "#e8c25e",
+        blue: "#8e9cfa",
+        magenta: "#e592b4",
+        cyan: "#7cc6e6",
+        white: "#b3ab9c"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Candy Cane",
+    foreground: "#34383a",
+    background: "#fff5eb",
+    cursor: "#805825",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#903a41",
+        green: "#3e623c",
+        yellow: "#805825",
+        blue: "#365c89",
+        magenta: "#79507d",
+        cyan: "#26666c",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#6d2c31",
+        green: "#2f4a2e",
+        yellow: "#61431c",
+        blue: "#294668",
+        magenta: "#5c3d5f",
+        cyan: "#1d4e52",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#903a41",
+        green: "#3e623c",
+        yellow: "#805825",
+        blue: "#365c89",
+        magenta: "#79507d",
+        cyan: "#26666c",
+        white: "#54504c"
+    ),
+)

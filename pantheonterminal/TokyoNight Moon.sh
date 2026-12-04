@@ -5,5 +5,5 @@ name='TokyoNight Moon'
 cursor-color='#c8d3f5'
 foreground='#c8d3f5'
 background='rgba(34,36,54,.95)'
-palette='#1b1d2b:#ff757f:#c3e88d:#ffc777:#82aaff:#c099ff:#86e1fc:#828bb8:#444a73:#ff757f:#c3e88d:#ffc777:#82aaff:#c099ff:#86e1fc:#c8d3f5'
+palette='#1b1d2b:#ff757f:#c3e88d:#ffc777:#82aaff:#c099ff:#86e1fc:#828bb8:#444a73:#ff8d94:#c7fb6d:#ffd8ab:#9ab8ff:#caabff:#b2ebff:#c8d3f5'
 COLORS

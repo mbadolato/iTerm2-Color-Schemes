@@ -1,0 +1,18 @@
+[meta]
+name = "Moss Rose"
+mode = "dark"
+author = "nlebedevinc (https://github.com/nlebedevinc/moss-rose)"
+
+[terminal]
+foreground = "#cbc8bc"
+background = "#000000"
+palette = [
+    "#303030", "#c26e6d", "#5da07a", "#b59f6f",
+    "#5b8cb6", "#9d8db4", "#82b4bf", "#cbc8bc",
+    "#6d7d6d", "#eb817f", "#7bbfa1", "#f6c177",
+    "#82acd1", "#c4a7e7", "#9ccfd8", "#dbd7ca",
+]
+cursor = "#4d9375"
+cursor-text = "#000000"
+selection-background = "#172c23"
+selection-foreground = "#cbc8bc"

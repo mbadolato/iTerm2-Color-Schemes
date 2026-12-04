@@ -1,0 +1,41 @@
+(
+    name: "Tinsel Town",
+    foreground: "#dedcd3",
+    background: "#123d32",
+    cursor: "#eac180",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#d2d5d6",
+
+    normal: (
+        black: "#c4c8c9",
+        red: "#f0babb",
+        green: "#add1ab",
+        yellow: "#eac180",
+        blue: "#afcbe7",
+        magenta: "#debedc",
+        cyan: "#9cd4cb",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#d2d5d6",
+        red: "#f4cbcb",
+        green: "#c1dcbf",
+        yellow: "#efd09e",
+        blue: "#c2d7ed",
+        magenta: "#e6cee4",
+        cyan: "#b4ded7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#c4c8c9",
+        red: "#f0babb",
+        green: "#add1ab",
+        yellow: "#eac180",
+        blue: "#afcbe7",
+        magenta: "#debedc",
+        cyan: "#9cd4cb",
+        white: "#c5c9c0"
+    ),
+)

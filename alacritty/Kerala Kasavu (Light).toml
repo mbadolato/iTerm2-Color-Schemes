@@ -1,0 +1,33 @@
+# Colors (Kerala Kasavu (Light))
+
+[colors.bright]
+black = '#5a615a'
+blue = '#1060a8'
+cyan = '#007876'
+green = '#3a791e'
+magenta = '#9c3a8a'
+red = '#b0203a'
+white = '#1f2420'
+yellow = '#7a5a00'
+
+[colors.cursor]
+cursor = '#b0203a'
+text = '#f9f5e8'
+
+[colors.normal]
+black = '#a5a797'
+blue = '#1060a8'
+cyan = '#007876'
+green = '#3a791e'
+magenta = '#9c3a8a'
+red = '#b0203a'
+white = '#565c56'
+yellow = '#7a5a00'
+
+[colors.primary]
+background = '#f9f5e8'
+foreground = '#1f2420'
+
+[colors.selection]
+background = '#d4e8da'
+text = '#1f2420'

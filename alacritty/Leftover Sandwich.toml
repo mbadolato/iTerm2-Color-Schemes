@@ -1,0 +1,33 @@
+# Colors (Leftover Sandwich)
+
+[colors.bright]
+black = '#3d362e'
+blue = '#1d385f'
+cyan = '#1a5647'
+green = '#2f571a'
+magenta = '#5f1d4e'
+red = '#5f1d27'
+white = '#473d2c'
+yellow = '#5a431b'
+
+[colors.cursor]
+cursor = '#785924'
+text = '#f6e8cf'
+
+[colors.normal]
+black = '#51483d'
+blue = '#264a7e'
+cyan = '#23735f'
+green = '#3e7423'
+magenta = '#7e2668'
+red = '#7e2634'
+white = '#5e513b'
+yellow = '#785924'
+
+[colors.primary]
+background = '#f6e8cf'
+foreground = '#30251f'
+
+[colors.selection]
+background = '#264a7e'
+text = '#f6e8cf'

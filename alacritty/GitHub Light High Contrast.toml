@@ -1,13 +1,13 @@
 # Colors (GitHub Light High Contrast)
 
 [colors.bright]
-black = '#4b535d'
+black = '#393f46'
 blue = '#1168e3'
 cyan = '#3192aa'
 green = '#055d20'
 magenta = '#844ae7'
 red = '#86061d'
-white = '#88929d'
+white = '#818b98'
 yellow = '#4e2c00'
 
 [colors.cursor]
@@ -15,19 +15,19 @@ cursor = '#0349b4'
 text = '#367ce7'
 
 [colors.normal]
-black = '#0e1116'
+black = '#010409'
 blue = '#0349b4'
 cyan = '#1b7c83'
 green = '#024c1a'
 magenta = '#622cbc'
 red = '#a0111f'
-white = '#66707b'
+white = '#59636e'
 yellow = '#3f2200'
 
 [colors.primary]
 background = '#ffffff'
-foreground = '#0e1116'
+foreground = '#010409'
 
 [colors.selection]
-background = '#0e1116'
+background = '#010409'
 text = '#ffffff'

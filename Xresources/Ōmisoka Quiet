@@ -1,0 +1,43 @@
+!
+! Ōmisoka Quiet
+!
+*.foreground:  #dedcd3
+*.background:  #252f39
+*.cursorColor: #e9ca88
+!
+! Black
+*.color0:      #b8bebe
+*.color8:      #c9cece
+!
+! Red
+*.color1:      #e4b0a6
+*.color9:      #eac3bb
+!
+! Green
+*.color2:      #aec9a1
+*.color10:     #c1d6b8
+!
+! Yellow
+*.color3:      #e9ca88
+*.color11:     #eed7a5
+!
+! Blue
+*.color4:      #a6c3e1
+*.color12:     #bbd1e8
+!
+! Magenta
+*.color5:      #d2b2d7
+*.color13:     #ddc4e1
+!
+! Cyan
+*.color6:      #9ccdc8
+*.color14:     #b4d9d5
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

@@ -1,0 +1,41 @@
+(
+    name: "Candle in the Window",
+    foreground: "#dedcd3",
+    background: "#21243b",
+    cursor: "#f0d08a",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#8c8f8f",
+
+    normal: (
+        black: "#151b1b",
+        red: "#dda19a",
+        green: "#b7cca4",
+        yellow: "#f0d08a",
+        blue: "#a8c7ef",
+        magenta: "#c5b3df",
+        cyan: "#a2d4da",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#8c8f8f",
+        red: "#e5b8b2",
+        green: "#c8d8ba",
+        yellow: "#f4dba6",
+        blue: "#bdd4f3",
+        magenta: "#d3c5e7",
+        cyan: "#b8dee3",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#dda19a",
+        green: "#b7cca4",
+        yellow: "#f0d08a",
+        blue: "#a8c7ef",
+        magenta: "#c5b3df",
+        cyan: "#a2d4da",
+        white: "#c5c9c0"
+    ),
+)

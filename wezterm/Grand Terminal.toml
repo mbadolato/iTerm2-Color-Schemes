@@ -1,0 +1,12 @@
+# Grand Terminal
+[colors]
+foreground = "#e9dfcf"
+background = "#291d2d"
+cursor_bg = "#dcb67a"
+cursor_border = "#dcb67a"
+cursor_fg = "#291d2d"
+selection_bg = "#594454"
+selection_fg = "#fff0d9"
+
+ansi = ["#3d2c40","#d58d91","#a6ba90","#dcb67a","#9eafcb","#c89dba","#8dbdb6","#cdbfaf"]
+brights = ["#a28e9f","#ecb0ac","#c6d5aa","#f1d19e","#bfcde5","#e2bdd3","#b0dbce","#fff0d9"]

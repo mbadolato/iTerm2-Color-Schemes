@@ -1,0 +1,33 @@
+# Colors (Monet — Effet du Matin)
+
+[colors.bright]
+black = '#6d6fa2'
+blue = '#a2bcff'
+cyan = '#90c7e1'
+green = '#a7c8a7'
+magenta = '#e1a8db'
+red = '#f0aa9d'
+white = '#f4e9dd'
+yellow = '#e3b753'
+
+[colors.cursor]
+cursor = '#f2cd6f'
+text = '#26264d'
+
+[colors.normal]
+black = '#161136'
+blue = '#7192f4'
+cyan = '#61a2c0'
+green = '#7da47e'
+magenta = '#bf7fb9'
+red = '#cf8073'
+white = '#cbbba9'
+yellow = '#bf9002'
+
+[colors.primary]
+background = '#26264d'
+foreground = '#e9d4bc'
+
+[colors.selection]
+background = '#414076'
+text = '#e9d4bc'

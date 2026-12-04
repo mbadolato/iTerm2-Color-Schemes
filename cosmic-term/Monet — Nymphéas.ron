@@ -1,0 +1,41 @@
+(
+    name: "Monet — Nymphéas",
+    foreground: "#ddcee1",
+    background: "#052942",
+    cursor: "#f6a9cd",
+    bright_foreground: "#ddcee1",
+    dim_foreground: "#4a79a0",
+
+    normal: (
+        black: "#0c1331",
+        red: "#ce7e84",
+        green: "#2eb27a",
+        yellow: "#a59a56",
+        blue: "#639be1",
+        magenta: "#c077d1",
+        cyan: "#56a7b0",
+        white: "#adc1cf"
+    ),
+
+    bright: (
+        black: "#4a79a0",
+        red: "#efa8ac",
+        green: "#72d5a3",
+        yellow: "#c9bf86",
+        blue: "#91c1ff",
+        magenta: "#e2a2f1",
+        cyan: "#88cbd3",
+        white: "#e0edf8"
+    ),
+
+    dim: (
+        black: "#0c1331",
+        red: "#ce7e84",
+        green: "#2eb27a",
+        yellow: "#a59a56",
+        blue: "#639be1",
+        magenta: "#c077d1",
+        cyan: "#56a7b0",
+        white: "#adc1cf"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Thankful Twilight",
+    foreground: "#f8ead5",
+    background: "#35233f",
+    cursor: "#d9b367",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c6bdb3",
+
+    normal: (
+        black: "#ada193",
+        red: "#de987a",
+        green: "#9bda6e",
+        yellow: "#d9b367",
+        blue: "#89aee1",
+        magenta: "#da6db6",
+        cyan: "#74dcc2",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c6bdb3",
+        red: "#e8b7a2",
+        green: "#b9e59a",
+        yellow: "#e4ca95",
+        blue: "#acc6ea",
+        magenta: "#e599cc",
+        cyan: "#9ee7d4",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#ada193",
+        red: "#de987a",
+        green: "#9bda6e",
+        yellow: "#d9b367",
+        blue: "#89aee1",
+        magenta: "#da6db6",
+        cyan: "#74dcc2",
+        white: "#dcd4c7"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Moss Rose",
+    foreground: "#cbc8bc",
+    background: "#000000",
+    cursor: "#4d9375",
+    bright_foreground: "#cbc8bc",
+    dim_foreground: "#6d7d6d",
+
+    normal: (
+        black: "#303030",
+        red: "#c26e6d",
+        green: "#5da07a",
+        yellow: "#b59f6f",
+        blue: "#5b8cb6",
+        magenta: "#9d8db4",
+        cyan: "#82b4bf",
+        white: "#cbc8bc"
+    ),
+
+    bright: (
+        black: "#6d7d6d",
+        red: "#eb817f",
+        green: "#7bbfa1",
+        yellow: "#f6c177",
+        blue: "#82acd1",
+        magenta: "#c4a7e7",
+        cyan: "#9ccfd8",
+        white: "#dbd7ca"
+    ),
+
+    dim: (
+        black: "#303030",
+        red: "#c26e6d",
+        green: "#5da07a",
+        yellow: "#b59f6f",
+        blue: "#5b8cb6",
+        magenta: "#9d8db4",
+        cyan: "#82b4bf",
+        white: "#cbc8bc"
+    ),
+)

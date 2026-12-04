@@ -1,0 +1,41 @@
+(
+    name: "Penumbra Light (Semantic 6)",
+    foreground: "#8b8b8b",
+    background: "#efe8dd",
+    cursor: "#2c2e31",
+    bright_foreground: "#8b8b8b",
+    dim_foreground: "#b4b1ad",
+
+    normal: (
+        black: "#dfd9d0",
+        red: "#bb626b",
+        green: "#509259",
+        yellow: "#958a1c",
+        blue: "#0082b5",
+        magenta: "#9d68a2",
+        cyan: "#008a87",
+        white: "#2c2e31"
+    ),
+
+    bright: (
+        black: "#b4b1ad",
+        red: "#bb626b",
+        green: "#509259",
+        yellow: "#958a1c",
+        blue: "#0082b5",
+        magenta: "#9d68a2",
+        cyan: "#008a87",
+        white: "#202225"
+    ),
+
+    dim: (
+        black: "#dfd9d0",
+        red: "#bb626b",
+        green: "#509259",
+        yellow: "#958a1c",
+        blue: "#0082b5",
+        magenta: "#9d68a2",
+        cyan: "#008a87",
+        white: "#2c2e31"
+    ),
+)

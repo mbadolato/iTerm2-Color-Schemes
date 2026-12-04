@@ -1,0 +1,33 @@
+# Colors (Condo — Untitled 1983)
+
+[colors.bright]
+black = '#686350'
+blue = '#b5bfe8'
+cyan = '#a2cac9'
+green = '#bfc97c'
+magenta = '#faa3c4'
+red = '#ffa889'
+white = '#fff4e0'
+yellow = '#f5b25a'
+
+[colors.cursor]
+cursor = '#f2823b'
+text = '#141005'
+
+[colors.normal]
+black = '#363021'
+blue = '#919bca'
+cyan = '#7aa9a8'
+green = '#93a958'
+magenta = '#e27a8c'
+red = '#f57055'
+white = '#f0dfc0'
+yellow = '#e18528'
+
+[colors.primary]
+background = '#141005'
+foreground = '#f0dfc0'
+
+[colors.selection]
+background = '#4a241c'
+text = '#f0dfc0'

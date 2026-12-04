@@ -1,0 +1,41 @@
+(
+    name: "Demuth — Calla Lilies",
+    foreground: "#e8e5cf",
+    background: "#031d3a",
+    cursor: "#e0b83a",
+    bright_foreground: "#e8e5cf",
+    dim_foreground: "#5e7791",
+
+    normal: (
+        black: "#021226",
+        red: "#d38f66",
+        green: "#80b973",
+        yellow: "#e1bd53",
+        blue: "#5992d7",
+        magenta: "#999bd6",
+        cyan: "#77c2af",
+        white: "#cfcdb8"
+    ),
+
+    bright: (
+        black: "#5e7791",
+        red: "#ebaf85",
+        green: "#aadc8b",
+        yellow: "#f5da7a",
+        blue: "#7fb6ee",
+        magenta: "#b7b8ed",
+        cyan: "#99deca",
+        white: "#f7f4e2"
+    ),
+
+    dim: (
+        black: "#021226",
+        red: "#d38f66",
+        green: "#80b973",
+        yellow: "#e1bd53",
+        blue: "#5992d7",
+        magenta: "#999bd6",
+        cyan: "#77c2af",
+        white: "#cfcdb8"
+    ),
+)

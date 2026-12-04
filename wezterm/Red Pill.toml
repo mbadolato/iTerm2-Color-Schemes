@@ -1,0 +1,12 @@
+# Red Pill
+[colors]
+foreground = "#dedcd3"
+background = "#851f2b"
+cursor_bg = "#bfd6a4"
+cursor_border = "#bfd6a4"
+cursor_fg = "#851f2b"
+selection_bg = "#97454d"
+selection_fg = "#dedcd3"
+
+ansi = ["#b1b8b8","#f4b0a3","#bfd6a4","#f2d08e","#afd0e8","#ddbade","#a3ddd1","#c5c9c0"]
+brights = ["#c4c9c9","#f7c3b9","#cee0ba","#f5dba9","#c2dbee","#e5cbe6","#b9e5dc","#d3d6cf"]

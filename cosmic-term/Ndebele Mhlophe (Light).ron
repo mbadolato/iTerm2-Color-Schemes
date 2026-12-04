@@ -1,0 +1,41 @@
+(
+    name: "Ndebele Mhlophe (Light)",
+    foreground: "#46453f",
+    background: "#f4f2ec",
+    cursor: "#b42a1e",
+    bright_foreground: "#46453f",
+    dim_foreground: "#5f5d57",
+
+    normal: (
+        black: "#a9a7a0",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#5e5c56"
+    ),
+
+    bright: (
+        black: "#5f5d57",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#46453f"
+    ),
+
+    dim: (
+        black: "#a9a7a0",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#5e5c56"
+    ),
+)

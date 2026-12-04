@@ -1,0 +1,17 @@
+[meta]
+name = "Evergreen Escape"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#234d3c"
+palette = [
+    "#b0b7b8", "#eca2a4", "#a8cea6", "#eac17f",
+    "#9bbee1", "#d6add3", "#9cd4cb", "#c5c9c0",
+    "#c3c8c9", "#f1b8ba", "#bddabb", "#efd09e",
+    "#b3cee8", "#e0c1de", "#b4ded7", "#d3d6cf",
+]
+cursor = "#eac17f"
+cursor-text = "#234d3c"
+selection-background = "#486a5a"
+selection-foreground = "#dedcd3"

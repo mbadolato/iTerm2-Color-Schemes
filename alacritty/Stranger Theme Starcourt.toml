@@ -1,0 +1,33 @@
+# Colors (Stranger Theme Starcourt)
+
+[colors.bright]
+black = '#8c77c3'
+blue = '#d873f1'
+cyan = '#1eecef'
+green = '#1effb8'
+magenta = '#ff32b1'
+red = '#ff8989'
+white = '#ffffff'
+yellow = '#fff51e'
+
+[colors.cursor]
+cursor = '#eaeaea'
+text = '#1a1a2e'
+
+[colors.normal]
+black = '#424256'
+blue = '#ba55d3'
+cyan = '#00ced1'
+green = '#00fa9a'
+magenta = '#ff1493'
+red = '#ff6b6b'
+white = '#eaeaea'
+yellow = '#ffd700'
+
+[colors.primary]
+background = '#1a1a2e'
+foreground = '#eaeaea'
+
+[colors.selection]
+background = '#3d3d66'
+text = '#eaeaea'

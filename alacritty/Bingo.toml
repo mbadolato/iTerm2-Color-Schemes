@@ -1,0 +1,33 @@
+# Colors (Bingo)
+
+[colors.bright]
+black = '#181417'
+blue = '#0c2246'
+cyan = '#032729'
+green = '#132716'
+magenta = '#381538'
+red = '#42111c'
+white = '#2a221c'
+yellow = '#351e07'
+
+[colors.cursor]
+cursor = '#4d1d4d'
+text = '#e87e20'
+
+[colors.normal]
+black = '#211b20'
+blue = '#102f60'
+cyan = '#043638'
+green = '#1a361e'
+magenta = '#4d1d4d'
+red = '#5a1727'
+white = '#3a2e26'
+yellow = '#48290a'
+
+[colors.primary]
+background = '#e87e20'
+foreground = '#241a22'
+
+[colors.selection]
+background = '#102f60'
+text = '#fff9ee'

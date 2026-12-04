@@ -14,7 +14,7 @@ let g:colors_name = "GitHub-Light-Default"
 hi Normal guifg=#1f2328 guibg=#ffffff
 
 " Syntax highlighting groups
-hi Comment guifg=#57606a
+hi Comment guifg=#393f46
 hi Constant guifg=#4d2d00
 hi Identifier guifg=#0969da
 hi Statement guifg=#a40e26
@@ -37,7 +37,7 @@ hi Function guifg=#0969da
 hi Conditional guifg=#a40e26
 hi Repeat guifg=#a40e26
 hi Label guifg=#a40e26
-hi Operator guifg=#6e7781
+hi Operator guifg=#59636e
 hi Keyword guifg=#a40e26
 hi Exception guifg=#cf222e
 
@@ -52,8 +52,8 @@ hi Typedef guifg=#1a7f37
 
 hi SpecialChar guifg=#3192aa
 hi Tag guifg=#3192aa
-hi Delimiter guifg=#6e7781
-hi SpecialComment guifg=#57606a
+hi Delimiter guifg=#59636e
+hi SpecialComment guifg=#393f46
 hi Debug guifg=#633c01
 
 hi Ignore guifg=#ffffff
@@ -71,22 +71,22 @@ hi Search guibg=#633c01 guifg=#ffffff
 hi IncSearch guibg=#633c01 guifg=#ffffff
 
 " Line numbers
-hi LineNr guifg=#57606a
+hi LineNr guifg=#393f46
 hi CursorLineNr guifg=#1f2328
 
 " Status line
-hi StatusLine guifg=#1f2328 guibg=#57606a
-hi StatusLineNC guifg=#57606a guibg=#ffffff
+hi StatusLine guifg=#1f2328 guibg=#393f46
+hi StatusLineNC guifg=#393f46 guibg=#ffffff
 
 " Tab line
-hi TabLine guifg=#57606a guibg=#ffffff
+hi TabLine guifg=#393f46 guibg=#ffffff
 hi TabLineSel guifg=#1f2328 guibg=#1f2328
 hi TabLineFill guibg=#ffffff
 
 " Popup menu
-hi Pmenu guifg=#1f2328 guibg=#57606a
+hi Pmenu guifg=#1f2328 guibg=#393f46
 hi PmenuSel guifg=#ffffff guibg=#1f2328
-hi PmenuSbar guibg=#57606a
+hi PmenuSbar guibg=#393f46
 hi PmenuThumb guibg=#1f2328
 
 " Diff highlighting
@@ -96,8 +96,8 @@ hi DiffDelete guibg=#cf222e
 hi DiffText guibg=#0969da
 
 " Fold highlighting
-hi Folded guifg=#57606a guibg=#ffffff
-hi FoldColumn guifg=#57606a guibg=#ffffff
+hi Folded guifg=#393f46 guibg=#ffffff
+hi FoldColumn guifg=#393f46 guibg=#ffffff
 
 " Spell checking
 hi SpellBad gui=undercurl guisp=#cf222e
@@ -121,7 +121,7 @@ hi Directory guifg=#0969da
 hi Title guifg=#8250df
 
 " Match parenthesis
-hi MatchParen guibg=#57606a
+hi MatchParen guibg=#393f46
 
 " Sign column
-hi SignColumn guifg=#57606a guibg=#ffffff
+hi SignColumn guifg=#393f46 guibg=#ffffff

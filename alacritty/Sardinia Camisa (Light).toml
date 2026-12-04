@@ -1,0 +1,33 @@
+# Colors (Sardinia Camisa (Light))
+
+[colors.bright]
+black = '#645d54'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#2b2724'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#8a5600'
+text = '#f7f4ec'
+
+[colors.normal]
+black = '#aba498'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#57514a'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f7f4ec'
+foreground = '#2b2724'
+
+[colors.selection]
+background = '#d6e0f2'
+text = '#2b2724'

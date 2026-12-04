@@ -1,0 +1,41 @@
+(
+    name: "Edo Cha (Dark)",
+    foreground: "#c2bdb5",
+    background: "#191410",
+    cursor: "#e8605b",
+    bright_foreground: "#c2bdb5",
+    dim_foreground: "#938d86",
+
+    normal: (
+        black: "#57514c",
+        red: "#e66e68",
+        green: "#7aba7c",
+        yellow: "#dcba5c",
+        blue: "#73abda",
+        magenta: "#c88ec3",
+        cyan: "#6cbec2",
+        white: "#97918a"
+    ),
+
+    bright: (
+        black: "#938d86",
+        red: "#e66e68",
+        green: "#7aba7c",
+        yellow: "#dcba5c",
+        blue: "#73abda",
+        magenta: "#c88ec3",
+        cyan: "#6cbec2",
+        white: "#c2bdb5"
+    ),
+
+    dim: (
+        black: "#57514c",
+        red: "#e66e68",
+        green: "#7aba7c",
+        yellow: "#dcba5c",
+        blue: "#73abda",
+        magenta: "#c88ec3",
+        cyan: "#6cbec2",
+        white: "#97918a"
+    ),
+)

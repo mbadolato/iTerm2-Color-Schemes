@@ -1,0 +1,17 @@
+[meta]
+name = "Laughing Loon"
+mode = "dark"
+
+[terminal]
+foreground = "#efeadd"
+background = "#0b250b"
+palette = [
+    "#142017", "#d89588", "#abc68b", "#dcc58f",
+    "#a0bccb", "#bea5c0", "#91c4bb", "#cdd5c5",
+    "#848b86", "#e3b2a8", "#c2d5aa", "#e5d5ad",
+    "#baced9", "#d0bdd1", "#afd4cd", "#dbe0d5",
+]
+cursor = "#dcc58f"
+cursor-text = "#0b250b"
+selection-background = "#394c35"
+selection-foreground = "#efeadd"

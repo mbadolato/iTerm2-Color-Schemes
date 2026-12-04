@@ -1,0 +1,41 @@
+(
+    name: "Blue Pill",
+    foreground: "#dedcd3",
+    background: "#062b69",
+    cursor: "#afd1b0",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c2c8c8",
+
+    normal: (
+        black: "#afb6b7",
+        red: "#f1a1ab",
+        green: "#afd1b0",
+        yellow: "#e4d18c",
+        blue: "#8dc5f6",
+        magenta: "#cab1e6",
+        cyan: "#98d7d9",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c2c8c8",
+        red: "#f4b8bf",
+        green: "#c2dcc3",
+        yellow: "#eadca8",
+        blue: "#a8d3f8",
+        magenta: "#d7c4ec",
+        cyan: "#b1e1e2",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#afb6b7",
+        red: "#f1a1ab",
+        green: "#afd1b0",
+        yellow: "#e4d18c",
+        blue: "#8dc5f6",
+        magenta: "#cab1e6",
+        cyan: "#98d7d9",
+        white: "#c5c9c0"
+    ),
+)

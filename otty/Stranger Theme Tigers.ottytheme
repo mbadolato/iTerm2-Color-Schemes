@@ -1,0 +1,18 @@
+[meta]
+name = "Stranger Theme Tigers"
+mode = "dark"
+author = "Stranger Theme (https://github.com/stranger-theme/stranger-theme)"
+
+[terminal]
+foreground = "#f5f5f5"
+background = "#181e18"
+palette = [
+    "#404640", "#cc6666", "#b5bd68", "#f0c674",
+    "#81a2be", "#b294bb", "#8abeb7", "#f5f5f5",
+    "#758975", "#ea8484", "#d3db86", "#ffe492",
+    "#9fc0dc", "#d0b2d9", "#a8dcd5", "#ffffff",
+]
+cursor = "#f5f5f5"
+cursor-text = "#181e18"
+selection-background = "#38463a"
+selection-foreground = "#f5f5f5"

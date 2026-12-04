@@ -1,0 +1,33 @@
+# Colors (Dozer)
+
+[colors.bright]
+black = '#acb3b4'
+blue = '#b8cee7'
+cyan = '#aed4d5'
+green = '#c1d2bb'
+magenta = '#d4c0db'
+red = '#e7b9b4'
+white = '#d3d6cf'
+yellow = '#decda7'
+
+[colors.cursor]
+cursor = '#adc4a5'
+text = '#29303a'
+
+[colors.normal]
+black = '#929b9c'
+blue = '#a2bfe0'
+cyan = '#95c6c8'
+green = '#adc4a5'
+magenta = '#c6accf'
+red = '#dfa39c'
+white = '#c5c9c0'
+yellow = '#d4bd8b'
+
+[colors.primary]
+background = '#29303a'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#4d5259'
+text = '#dedcd3'

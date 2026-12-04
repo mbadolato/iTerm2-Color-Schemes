@@ -1,0 +1,41 @@
+(
+    name: "Sardinia Orbace (Dark)",
+    foreground: "#d3ccc1",
+    background: "#1a1817",
+    cursor: "#f0b23e",
+    bright_foreground: "#d3ccc1",
+    dim_foreground: "#988f83",
+
+    normal: (
+        black: "#5e5852",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#f0b23e",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#ada69b"
+    ),
+
+    bright: (
+        black: "#988f83",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#f0b23e",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#d3ccc1"
+    ),
+
+    dim: (
+        black: "#5e5852",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#f0b23e",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#ada69b"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Demuth — Sail in Two Movements",
+    foreground: "#1d1d49",
+    background: "#d4dafc",
+    cursor: "#8a2f5c",
+    bright_foreground: "#1d1d49",
+    dim_foreground: "#5b5e71",
+
+    normal: (
+        black: "#1d1d49",
+        red: "#833c67",
+        green: "#506076",
+        yellow: "#605797",
+        blue: "#1d43a2",
+        magenta: "#77497f",
+        cyan: "#2a6394",
+        white: "#989dbb"
+    ),
+
+    bright: (
+        black: "#5b5e71",
+        red: "#801e5f",
+        green: "#385170",
+        yellow: "#514297",
+        blue: "#032bb0",
+        magenta: "#71307b",
+        cyan: "#01528b",
+        white: "#c4caea"
+    ),
+
+    dim: (
+        black: "#1d1d49",
+        red: "#833c67",
+        green: "#506076",
+        yellow: "#605797",
+        blue: "#1d43a2",
+        magenta: "#77497f",
+        cyan: "#2a6394",
+        white: "#989dbb"
+    ),
+)

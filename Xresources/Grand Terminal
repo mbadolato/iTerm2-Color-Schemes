@@ -1,0 +1,43 @@
+!
+! Grand Terminal
+!
+*.foreground:  #e9dfcf
+*.background:  #291d2d
+*.cursorColor: #dcb67a
+!
+! Black
+*.color0:      #3d2c40
+*.color8:      #a28e9f
+!
+! Red
+*.color1:      #d58d91
+*.color9:      #ecb0ac
+!
+! Green
+*.color2:      #a6ba90
+*.color10:     #c6d5aa
+!
+! Yellow
+*.color3:      #dcb67a
+*.color11:     #f1d19e
+!
+! Blue
+*.color4:      #9eafcb
+*.color12:     #bfcde5
+!
+! Magenta
+*.color5:      #c89dba
+*.color13:     #e2bdd3
+!
+! Cyan
+*.color6:      #8dbdb6
+*.color14:     #b0dbce
+!
+! White
+*.color7:      #cdbfaf
+*.color15:     #fff0d9
+!
+! Bold, Italic, Underline
+*.colorBD:     #fff0d9
+!*.colorIT:
+!*.colorUL:

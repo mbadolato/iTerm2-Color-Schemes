@@ -1,0 +1,41 @@
+(
+    name: "One Dark Classic - Warm Light",
+    foreground: "#3f3934",
+    background: "#fffaed",
+    cursor: "#3f3934",
+    bright_foreground: "#3f3934",
+    dim_foreground: "#a5a09d",
+
+    normal: (
+        black: "#e2dccf",
+        red: "#db6052",
+        green: "#599f58",
+        yellow: "#946a21",
+        blue: "#497be5",
+        magenta: "#a0359d",
+        cyan: "#2883b4",
+        white: "#86827f"
+    ),
+
+    bright: (
+        black: "#a5a09d",
+        red: "#db6052",
+        green: "#599f58",
+        yellow: "#946a21",
+        blue: "#497be5",
+        magenta: "#a0359d",
+        cyan: "#2883b4",
+        white: "#3f3934"
+    ),
+
+    dim: (
+        black: "#e2dccf",
+        red: "#db6052",
+        green: "#599f58",
+        yellow: "#946a21",
+        blue: "#497be5",
+        magenta: "#a0359d",
+        cyan: "#2883b4",
+        white: "#86827f"
+    ),
+)

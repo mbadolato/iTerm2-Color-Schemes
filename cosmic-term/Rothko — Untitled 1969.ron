@@ -1,0 +1,41 @@
+(
+    name: "Rothko — Untitled 1969",
+    foreground: "#d7d3d4",
+    background: "#060505",
+    cursor: "#b78090",
+    bright_foreground: "#d7d3d4",
+    dim_foreground: "#5e5b5c",
+
+    normal: (
+        black: "#010101",
+        red: "#a57785",
+        green: "#9e9e9e",
+        yellow: "#c5bbba",
+        blue: "#797986",
+        magenta: "#a38a97",
+        cyan: "#adadb3",
+        white: "#c1bcbd"
+    ),
+
+    bright: (
+        black: "#5e5b5c",
+        red: "#c28698",
+        green: "#b2b2b2",
+        yellow: "#ddcfce",
+        blue: "#8c8c9d",
+        magenta: "#bc9bad",
+        cyan: "#c1c1c9",
+        white: "#f0eeee"
+    ),
+
+    dim: (
+        black: "#010101",
+        red: "#a57785",
+        green: "#9e9e9e",
+        yellow: "#c5bbba",
+        blue: "#797986",
+        magenta: "#a38a97",
+        cyan: "#adadb3",
+        white: "#c1bcbd"
+    ),
+)

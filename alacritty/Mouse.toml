@@ -1,0 +1,33 @@
+# Colors (Mouse)
+
+[colors.bright]
+black = '#adb4b5'
+blue = '#b6cee0'
+cyan = '#aedad0'
+green = '#c9d6b0'
+magenta = '#d5bcdb'
+red = '#e6b7ad'
+white = '#d3d6cf'
+yellow = '#e9d09e'
+
+[colors.cursor]
+cursor = '#b8c997'
+text = '#343025'
+
+[colors.normal]
+black = '#939c9d'
+blue = '#9fbed6'
+cyan = '#94cec1'
+green = '#b8c997'
+magenta = '#c8a7d0'
+red = '#dea093'
+white = '#c5c9c0'
+yellow = '#e2c17f'
+
+[colors.primary]
+background = '#343025'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#565248'
+text = '#dedcd3'

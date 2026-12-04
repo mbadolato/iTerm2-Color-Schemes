@@ -1,0 +1,33 @@
+# Colors (Demuth — Welcome to Our City)
+
+[colors.bright]
+black = '#6c5945'
+blue = '#5a2101'
+cyan = '#634636'
+green = '#574803'
+magenta = '#800214'
+red = '#951701'
+white = '#ddc492'
+yellow = '#6b4202'
+
+[colors.cursor]
+cursor = '#b54226'
+text = '#eed49f'
+
+[colors.normal]
+black = '#251f0f'
+blue = '#5d321e'
+cyan = '#6c584e'
+green = '#65581c'
+magenta = '#822c2b'
+red = '#ab2913'
+white = '#ae976a'
+yellow = '#7f5001'
+
+[colors.primary]
+background = '#eed49f'
+foreground = '#251f0f'
+
+[colors.selection]
+background = '#dbb879'
+text = '#251f0f'

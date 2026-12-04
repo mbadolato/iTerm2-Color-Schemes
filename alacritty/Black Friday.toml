@@ -1,0 +1,33 @@
+# Colors (Black Friday)
+
+[colors.bright]
+black = '#c1b8ad'
+blue = '#a2bbdf'
+cyan = '#93d9c8'
+green = '#aad993'
+magenta = '#e0a5db'
+red = '#e2aaaf'
+white = '#e7e1d8'
+yellow = '#d9c893'
+
+[colors.cursor]
+cursor = '#c9b064'
+text = '#090b0d'
+
+[colors.normal]
+black = '#a79a8a'
+blue = '#7a9ed1'
+cyan = '#64c9b0'
+green = '#86c964'
+magenta = '#d27fcb'
+red = '#d5868d'
+white = '#dcd4c7'
+yellow = '#c9b064'
+
+[colors.primary]
+background = '#090b0d'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#7a9ed1'
+text = '#090b0d'

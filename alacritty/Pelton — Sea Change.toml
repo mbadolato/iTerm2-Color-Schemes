@@ -1,0 +1,33 @@
+# Colors (Pelton — Sea Change)
+
+[colors.bright]
+black = '#4f777b'
+blue = '#66baf7'
+cyan = '#86d8d7'
+green = '#91debc'
+magenta = '#a6acf9'
+red = '#eb9c6a'
+white = '#f3f7ec'
+yellow = '#e3efba'
+
+[colors.cursor]
+cursor = '#e3efba'
+text = '#021c22'
+
+[colors.normal]
+black = '#06343d'
+blue = '#2692e1'
+cyan = '#48b8b9'
+green = '#5bc19d'
+magenta = '#7d88e6'
+red = '#d37640'
+white = '#cdddca'
+yellow = '#d0c967'
+
+[colors.primary]
+background = '#021c22'
+foreground = '#cde0d5'
+
+[colors.selection]
+background = '#083c47'
+text = '#cde0d5'

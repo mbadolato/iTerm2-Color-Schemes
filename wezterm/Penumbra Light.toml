@@ -1,0 +1,12 @@
+# Penumbra Light
+[colors]
+foreground = "#8b8b8b"
+background = "#efe8dd"
+cursor_bg = "#2c2e31"
+cursor_border = "#2c2e31"
+cursor_fg = "#efe8dd"
+selection_bg = "#dfd9d0"
+selection_fg = "#8b8b8b"
+
+ansi = ["#dfd9d0","#bb5c78","#759221","#b57632","#0080bb","#8470af","#008c7d","#2c2e31"]
+brights = ["#b4b1ad","#bb5c78","#759221","#b57632","#0080bb","#8470af","#008c7d","#202225"]

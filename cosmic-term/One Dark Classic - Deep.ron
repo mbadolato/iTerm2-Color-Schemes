@@ -1,0 +1,41 @@
+(
+    name: "One Dark Classic - Deep",
+    foreground: "#93a4c3",
+    background: "#1a212e",
+    cursor: "#93a4c3",
+    bright_foreground: "#93a4c3",
+    dim_foreground: "#455574",
+
+    normal: (
+        black: "#0c0e15",
+        red: "#f65866",
+        green: "#8bcd5b",
+        yellow: "#efbd5d",
+        blue: "#41a7fc",
+        magenta: "#c75ae8",
+        cyan: "#34bfd0",
+        white: "#93a4c3"
+    ),
+
+    bright: (
+        black: "#455574",
+        red: "#f65866",
+        green: "#8bcd5b",
+        yellow: "#efbd5d",
+        blue: "#41a7fc",
+        magenta: "#c75ae8",
+        cyan: "#34bfd0",
+        white: "#93a4c3"
+    ),
+
+    dim: (
+        black: "#0c0e15",
+        red: "#f65866",
+        green: "#8bcd5b",
+        yellow: "#efbd5d",
+        blue: "#41a7fc",
+        magenta: "#c75ae8",
+        cyan: "#34bfd0",
+        white: "#93a4c3"
+    ),
+)

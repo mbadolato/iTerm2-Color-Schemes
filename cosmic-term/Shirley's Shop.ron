@@ -1,0 +1,41 @@
+(
+    name: "Shirley's Shop",
+    foreground: "#232b24",
+    background: "#c99a6c",
+    cursor: "#50310d",
+    bright_foreground: "#232b24",
+    dim_foreground: "#1a140f",
+
+    normal: (
+        black: "#231b14",
+        red: "#5f2432",
+        green: "#1e3e2a",
+        yellow: "#50310d",
+        blue: "#1e3765",
+        magenta: "#51255d",
+        cyan: "#053e44",
+        white: "#483023"
+    ),
+
+    bright: (
+        black: "#1a140f",
+        red: "#451a25",
+        green: "#162d1f",
+        yellow: "#3a2409",
+        blue: "#16284a",
+        magenta: "#3b1b44",
+        cyan: "#042d32",
+        white: "#35231a"
+    ),
+
+    dim: (
+        black: "#231b14",
+        red: "#5f2432",
+        green: "#1e3e2a",
+        yellow: "#50310d",
+        blue: "#1e3765",
+        magenta: "#51255d",
+        cyan: "#053e44",
+        white: "#483023"
+    ),
+)

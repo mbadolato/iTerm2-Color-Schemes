@@ -1,0 +1,41 @@
+(
+    name: "Inkstone",
+    foreground: "#dedcd3",
+    background: "#12161d",
+    cursor: "#d7bd8d",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b5bbbb",
+
+    normal: (
+        black: "#9da5a6",
+        red: "#da9c98",
+        green: "#a8c49d",
+        yellow: "#d7bd8d",
+        blue: "#9bb7da",
+        magenta: "#c2a7d5",
+        cyan: "#91c4c0",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b5bbbb",
+        red: "#e3b4b1",
+        green: "#bdd2b5",
+        yellow: "#e1cda8",
+        blue: "#b3c8e3",
+        magenta: "#d1bcdf",
+        cyan: "#abd2cf",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#9da5a6",
+        red: "#da9c98",
+        green: "#a8c49d",
+        yellow: "#d7bd8d",
+        blue: "#9bb7da",
+        magenta: "#c2a7d5",
+        cyan: "#91c4c0",
+        white: "#c5c9c0"
+    ),
+)

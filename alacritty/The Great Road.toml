@@ -1,0 +1,33 @@
+# Colors (The Great Road)
+
+[colors.bright]
+black = '#1e1c15'
+blue = '#1a2a39'
+cyan = '#172d27'
+green = '#182e0d'
+magenta = '#362232'
+red = '#401f1a'
+white = '#2f2720'
+yellow = '#38250f'
+
+[colors.cursor]
+cursor = '#4d3214'
+text = '#b1a093'
+
+[colors.normal]
+black = '#29271d'
+blue = '#23394e'
+cyan = '#203d36'
+green = '#213f12'
+magenta = '#4a2f44'
+red = '#582a24'
+white = '#41352c'
+yellow = '#4d3214'
+
+[colors.primary]
+background = '#b1a093'
+foreground = '#232b24'
+
+[colors.selection]
+background = '#213f12'
+text = '#fefeff'

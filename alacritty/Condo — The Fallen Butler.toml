@@ -1,0 +1,33 @@
+# Colors (Condo — The Fallen Butler)
+
+[colors.bright]
+black = '#75657c'
+blue = '#a3c7f6'
+cyan = '#9ecfd1'
+green = '#b7d176'
+magenta = '#d5b5ee'
+red = '#ffad8d'
+white = '#f6f5f1'
+yellow = '#e2bf7d'
+
+[colors.cursor]
+cursor = '#efa187'
+text = '#221227'
+
+[colors.normal]
+black = '#3c2b42'
+blue = '#7ba4d9'
+cyan = '#74adb0'
+green = '#88b24b'
+magenta = '#b590d0'
+red = '#eb7e63'
+white = '#e3e1db'
+yellow = '#c49a4a'
+
+[colors.primary]
+background = '#221227'
+foreground = '#e3e1db'
+
+[colors.selection]
+background = '#452e4c'
+text = '#e3e1db'

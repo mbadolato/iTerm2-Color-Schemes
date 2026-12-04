@@ -1,0 +1,41 @@
+(
+    name: "Blue Ribbon Turkey",
+    foreground: "#f8ead5",
+    background: "#172c46",
+    cursor: "#d5b371",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c7bfb6",
+
+    normal: (
+        black: "#afa396",
+        red: "#d99e80",
+        green: "#abd571",
+        yellow: "#d5b371",
+        blue: "#779ed6",
+        magenta: "#d571bc",
+        cyan: "#62d0b5",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c7bfb6",
+        red: "#e4bba6",
+        green: "#c4e29c",
+        yellow: "#e2ca9c",
+        blue: "#a0bbe2",
+        magenta: "#e29cd0",
+        cyan: "#91decb",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#afa396",
+        red: "#d99e80",
+        green: "#abd571",
+        yellow: "#d5b371",
+        blue: "#779ed6",
+        magenta: "#d571bc",
+        cyan: "#62d0b5",
+        white: "#dcd4c7"
+    ),
+)

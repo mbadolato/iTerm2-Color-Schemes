@@ -1,0 +1,41 @@
+(
+    name: "Maple Glaze",
+    foreground: "#f8ead5",
+    background: "#38221b",
+    cursor: "#d5a758",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#bdb2a7",
+
+    normal: (
+        black: "#a09181",
+        red: "#d88164",
+        green: "#96d558",
+        yellow: "#d5a758",
+        blue: "#85b2e0",
+        magenta: "#d968b3",
+        cyan: "#73dcc2",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#bdb2a7",
+        red: "#e4a793",
+        green: "#b6e28a",
+        yellow: "#e2c18a",
+        blue: "#aac9e9",
+        magenta: "#e495ca",
+        cyan: "#9de7d4",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#a09181",
+        red: "#d88164",
+        green: "#96d558",
+        yellow: "#d5a758",
+        blue: "#85b2e0",
+        magenta: "#d968b3",
+        cyan: "#73dcc2",
+        white: "#dcd4c7"
+    ),
+)

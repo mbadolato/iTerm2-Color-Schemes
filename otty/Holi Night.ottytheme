@@ -1,0 +1,18 @@
+[meta]
+name = "Holi Night"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#ece4da"
+background = "#1d1c1b"
+palette = [
+    "#5f5a5e", "#ff5468", "#93d38c", "#f5c842",
+    "#72aaf6", "#f2669c", "#4fd0c2", "#b6aeb7",
+    "#98919c", "#ff5468", "#93d38c", "#f5c842",
+    "#72aaf6", "#f2669c", "#4fd0c2", "#ece4da",
+]
+cursor = "#ff8a3d"
+cursor-text = "#1d1c1b"
+selection-background = "#3b2d46"
+selection-foreground = "#ece4da"

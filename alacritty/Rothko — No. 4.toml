@@ -1,0 +1,33 @@
+# Colors (Rothko — No. 4)
+
+[colors.bright]
+black = '#685b6b'
+blue = '#9b84b7'
+cyan = '#c9bdd3'
+green = '#c9a7b9'
+magenta = '#ca90bd'
+red = '#cf7aa4'
+white = '#f4ecf1'
+yellow = '#e5cad3'
+
+[colors.cursor]
+cursor = '#c0789b'
+text = '#130915'
+
+[colors.normal]
+black = '#08030a'
+blue = '#85749a'
+cyan = '#b3aaba'
+green = '#af96a3'
+magenta = '#ae82a3'
+red = '#af6f8e'
+white = '#c9b8c2'
+yellow = '#ccb7be'
+
+[colors.primary]
+background = '#130915'
+foreground = '#ddd0d8'
+
+[colors.selection]
+background = '#37223c'
+text = '#ddd0d8'

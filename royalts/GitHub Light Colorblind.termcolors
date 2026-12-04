@@ -4,12 +4,12 @@
   "colors": [
     {
       "name": "Foreground",
-      "color": "#24292f",
+      "color": "#1f2328",
       "terminalMapping": "foreground"
     },
     {
       "name": "BoldForeground",
-      "color": "#24292f",
+      "color": "#1f2328",
       "terminalMapping": "boldforeground"
     },
     {
@@ -34,12 +34,12 @@
     },
     {
       "name": "Black",
-      "color": "#24292f",
+      "color": "#1f2328",
       "terminalMapping": "ansiBlack"
     },
     {
       "name": "Red",
-      "color": "#b35900",
+      "color": "#bc4c00",
       "terminalMapping": "ansiRed"
     },
     {
@@ -69,17 +69,17 @@
     },
     {
       "name": "White",
-      "color": "#6e7781",
+      "color": "#59636e",
       "terminalMapping": "ansiWhite"
     },
     {
       "name": "BrightBlack",
-      "color": "#57606a",
+      "color": "#393f46",
       "terminalMapping": "ansiBrightBlack"
     },
     {
       "name": "BrightRed",
-      "color": "#8a4600",
+      "color": "#953800",
       "terminalMapping": "ansiBrightRed"
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "name": "BrightWhite",
-      "color": "#8c959f",
+      "color": "#818b98",
       "terminalMapping": "ansiBrightWhite"
     }
   ],

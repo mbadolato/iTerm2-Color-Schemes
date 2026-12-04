@@ -1,0 +1,33 @@
+# Colors (🇺🇸 U.S. Air Force)
+
+[colors.bright]
+black = '#a1b7d8'
+blue = '#cde3ff'
+cyan = '#c9f1ee'
+green = '#dbefc9'
+magenta = '#eddcff'
+red = '#ffc6cf'
+white = '#ffffff'
+yellow = '#ffe6af'
+
+[colors.cursor]
+cursor = '#a3dad9'
+text = '#00308f'
+
+[colors.normal]
+black = '#0a1a3d'
+blue = '#a8c8f2'
+cyan = '#a3dad9'
+green = '#bcdaac'
+magenta = '#d0b7ec'
+red = '#f1a5af'
+white = '#d9e1eb'
+yellow = '#f0d18e'
+
+[colors.primary]
+background = '#00308f'
+foreground = '#eef4fd'
+
+[colors.selection]
+background = '#ffffff'
+text = '#00308f'

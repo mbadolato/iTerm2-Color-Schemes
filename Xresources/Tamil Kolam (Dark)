@@ -1,0 +1,43 @@
+!
+! Tamil Kolam (Dark)
+!
+*.foreground:  #f2efe6
+*.background:  #181c1c
+*.cursorColor: #ebc35a
+!
+! Black
+*.color0:      #59615f
+*.color8:      #8d9592
+!
+! Red
+*.color1:      #ee6e80
+*.color9:      #ee6e80
+!
+! Green
+*.color2:      #9cd86a
+*.color10:     #9cd86a
+!
+! Yellow
+*.color3:      #ebc35a
+*.color11:     #ebc35a
+!
+! Blue
+*.color4:      #7aa8f5
+*.color12:     #7aa8f5
+!
+! Magenta
+*.color5:      #d98ae0
+*.color13:     #d98ae0
+!
+! Cyan
+*.color6:      #45c6d6
+*.color14:     #45c6d6
+!
+! White
+*.color7:      #b4b8b4
+*.color15:     #f2efe6
+!
+! Bold, Italic, Underline
+*.colorBD:     #f2efe6
+!*.colorIT:
+*.colorUL:     #7aa8f5

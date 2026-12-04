@@ -1,0 +1,33 @@
+# Colors (Condo — Lost at Sea)
+
+[colors.bright]
+black = '#68777d'
+blue = '#abcdff'
+cyan = '#82ded2'
+green = '#a3dbad'
+magenta = '#dfbbef'
+red = '#ffb797'
+white = '#faf8f2'
+yellow = '#f5c076'
+
+[colors.cursor]
+cursor = '#f0764f'
+text = '#1c272b'
+
+[colors.normal]
+black = '#364247'
+blue = '#7caaff'
+cyan = '#41c1ba'
+green = '#7cbd89'
+magenta = '#b99bde'
+red = '#fe825c'
+white = '#eae8e1'
+yellow = '#c7a92a'
+
+[colors.primary]
+background = '#1c272b'
+foreground = '#eae8e1'
+
+[colors.selection]
+background = '#2b4764'
+text = '#eae8e1'

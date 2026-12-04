@@ -1,0 +1,41 @@
+(
+    name: "Mayflower",
+    foreground: "#f8ead5",
+    background: "#173344",
+    cursor: "#d5ab58",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#8f9ca4",
+
+    normal: (
+        black: "#314959",
+        red: "#d98468",
+        green: "#8cd558",
+        yellow: "#d5ab58",
+        blue: "#58a1d5",
+        magenta: "#dd77ba",
+        cyan: "#58d5c0",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#8f9ca4",
+        red: "#e4a995",
+        green: "#afe28a",
+        yellow: "#e2c48a",
+        blue: "#8abde2",
+        magenta: "#e7a0cf",
+        cyan: "#8ae2d3",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#314959",
+        red: "#d98468",
+        green: "#8cd558",
+        yellow: "#d5ab58",
+        blue: "#58a1d5",
+        magenta: "#dd77ba",
+        cyan: "#58d5c0",
+        white: "#dcd4c7"
+    ),
+)

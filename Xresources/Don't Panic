@@ -1,0 +1,43 @@
+!
+! Don't Panic
+!
+*.foreground:  #d2e7c7
+*.background:  #0d1930
+*.cursorColor: #72ccc0
+!
+! Black
+*.color0:      #23314b
+*.color8:      #8293ab
+!
+! Red
+*.color1:      #f18d87
+*.color9:      #ffb1a1
+!
+! Green
+*.color2:      #add867
+*.color10:     #cdf68c
+!
+! Yellow
+*.color3:      #eacb64
+*.color11:     #ffe598
+!
+! Blue
+*.color4:      #83adf0
+*.color12:     #b0ccff
+!
+! Magenta
+*.color5:      #df95ce
+*.color13:     #f6b8e5
+!
+! Cyan
+*.color6:      #72ccc0
+*.color14:     #a0eadb
+!
+! White
+*.color7:      #becfc6
+*.color15:     #f1f5db
+!
+! Bold, Italic, Underline
+*.colorBD:     #f1f5db
+!*.colorIT:
+!*.colorUL:

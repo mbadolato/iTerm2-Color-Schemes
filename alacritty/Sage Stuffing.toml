@@ -1,0 +1,33 @@
+# Colors (Sage Stuffing)
+
+[colors.bright]
+black = '#c1b8ac'
+blue = '#a5c1e9'
+cyan = '#96e4d1'
+green = '#b2e390'
+magenta = '#e79ed4'
+red = '#e5b197'
+white = '#e7e1d8'
+yellow = '#e2c48a'
+
+[colors.cursor]
+cursor = '#d5ab58'
+text = '#24322a'
+
+[colors.normal]
+black = '#a69989'
+blue = '#7fa7df'
+cyan = '#69d9bd'
+green = '#91d760'
+magenta = '#dc74c2'
+red = '#da906b'
+white = '#dcd4c7'
+yellow = '#d5ab58'
+
+[colors.primary]
+background = '#24322a'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#7fa7df'
+text = '#24322a'

@@ -1,0 +1,33 @@
+# Colors (Longest Night)
+
+[colors.bright]
+black = '#b8bebe'
+blue = '#bad3e8'
+cyan = '#b9dbd7'
+green = '#c4d5c1'
+magenta = '#d3c4e4'
+red = '#e1b8b5'
+white = '#d3d6cf'
+yellow = '#e4d3aa'
+
+[colors.cursor]
+cursor = '#dcc58f'
+text = '#101c29'
+
+[colors.normal]
+black = '#a1a9aa'
+blue = '#a4c5e1'
+cyan = '#a3d0ca'
+green = '#b2c8ae'
+magenta = '#c5b2dc'
+red = '#d7a19d'
+white = '#c5c9c0'
+yellow = '#dcc58f'
+
+[colors.primary]
+background = '#101c29'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#39424b'
+text = '#dedcd3'

@@ -1,0 +1,18 @@
+[meta]
+name = "Kalamkari Indigo (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#ede3cf"
+background = "#141c34"
+palette = [
+    "#565f7e", "#ee7a63", "#a9c47f", "#eac46a",
+    "#93aaeb", "#de8fb0", "#6ec6b6", "#adaaa6",
+    "#8d93a8", "#ee7a63", "#a9c47f", "#eac46a",
+    "#93aaeb", "#de8fb0", "#6ec6b6", "#ede3cf",
+]
+cursor = "#eab84a"
+cursor-text = "#141c34"
+selection-background = "#2c3b5e"
+selection-foreground = "#ede3cf"

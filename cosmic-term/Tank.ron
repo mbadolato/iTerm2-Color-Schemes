@@ -1,0 +1,41 @@
+(
+    name: "Tank",
+    foreground: "#dedcd3",
+    background: "#172c30",
+    cursor: "#a7c69a",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#acb3b4",
+
+    normal: (
+        black: "#929b9c",
+        red: "#dfa38e",
+        green: "#a7c69a",
+        yellow: "#dbc18a",
+        blue: "#98c2d6",
+        magenta: "#c4b0c7",
+        cyan: "#91cebd",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#acb3b4",
+        red: "#e7b9a9",
+        green: "#bcd4b2",
+        yellow: "#e4d0a6",
+        blue: "#b1d1e0",
+        magenta: "#d2c3d4",
+        cyan: "#abdacd",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#929b9c",
+        red: "#dfa38e",
+        green: "#a7c69a",
+        yellow: "#dbc18a",
+        blue: "#98c2d6",
+        magenta: "#c4b0c7",
+        cyan: "#91cebd",
+        white: "#c5c9c0"
+    ),
+)

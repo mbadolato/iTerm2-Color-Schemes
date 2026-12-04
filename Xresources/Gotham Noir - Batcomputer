@@ -1,0 +1,43 @@
+!
+! Gotham Noir - Batcomputer
+!
+*.foreground:  #dce0e5
+*.background:  #101215
+*.cursorColor: #f5d042
+!
+! Black
+*.color0:      #101215
+*.color8:      #828a96
+!
+! Red
+*.color1:      #ee6b78
+*.color9:      #f68e99
+!
+! Green
+*.color2:      #56cca0
+*.color10:     #73dcb5
+!
+! Yellow
+*.color3:      #f5d042
+*.color11:     #fae06c
+!
+! Blue
+*.color4:      #72b4f5
+*.color12:     #94c8fa
+!
+! Magenta
+*.color5:      #bc9bf0
+*.color13:     #ceb4f5
+!
+! Cyan
+*.color6:      #5ecad6
+*.color14:     #7fdae3
+!
+! White
+*.color7:      #dce0e5
+*.color15:     #eff2f6
+!
+! Bold, Italic, Underline
+*.colorBD:     #eff2f6
+!*.colorIT:
+!*.colorUL:

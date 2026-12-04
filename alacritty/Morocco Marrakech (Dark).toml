@@ -1,0 +1,33 @@
+# Colors (Morocco Marrakech (Dark))
+
+[colors.bright]
+black = '#d0a593'
+blue = '#8fc6ff'
+cyan = '#5fddd2'
+green = '#a6e6a0'
+magenta = '#f5a3c0'
+red = '#ffa0a0'
+white = '#f7edde'
+yellow = '#ffd84d'
+
+[colors.cursor]
+cursor = '#ffd84d'
+text = '#4f1d14'
+
+[colors.normal]
+black = '#9a6c5a'
+blue = '#8fc6ff'
+cyan = '#5fddd2'
+green = '#a6e6a0'
+magenta = '#f5a3c0'
+red = '#ffa0a0'
+white = '#d8bfb0'
+yellow = '#ffd84d'
+
+[colors.primary]
+background = '#4f1d14'
+foreground = '#f7edde'
+
+[colors.selection]
+background = '#374a50'
+text = '#f7edde'

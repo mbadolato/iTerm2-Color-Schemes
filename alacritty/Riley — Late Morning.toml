@@ -1,0 +1,33 @@
+# Colors (Riley — Late Morning)
+
+[colors.bright]
+black = '#6c7278'
+blue = '#304cc0'
+cyan = '#006679'
+green = '#086f00'
+magenta = '#932d68'
+red = '#aa1400'
+white = '#deded9'
+yellow = '#775300'
+
+[colors.cursor]
+cursor = '#d33d29'
+text = '#f0f1e9'
+
+[colors.normal]
+black = '#242f3d'
+blue = '#3d5abd'
+cyan = '#006f84'
+green = '#21771a'
+magenta = '#973f6f'
+red = '#b91600'
+white = '#b7b8b0'
+yellow = '#825b00'
+
+[colors.primary]
+background = '#f0f1e9'
+foreground = '#17202b'
+
+[colors.selection]
+background = '#c6d9f2'
+text = '#17202b'

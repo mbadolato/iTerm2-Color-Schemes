@@ -1,0 +1,33 @@
+# Colors (Gotham Noir - Batcomputer)
+
+[colors.bright]
+black = '#828a96'
+blue = '#94c8fa'
+cyan = '#7fdae3'
+green = '#73dcb5'
+magenta = '#ceb4f5'
+red = '#f68e99'
+white = '#eff2f6'
+yellow = '#fae06c'
+
+[colors.cursor]
+cursor = '#f5d042'
+text = '#0e1013'
+
+[colors.normal]
+black = '#101215'
+blue = '#72b4f5'
+cyan = '#5ecad6'
+green = '#56cca0'
+magenta = '#bc9bf0'
+red = '#ee6b78'
+white = '#dce0e5'
+yellow = '#f5d042'
+
+[colors.primary]
+background = '#101215'
+foreground = '#dce0e5'
+
+[colors.selection]
+background = '#2b3440'
+text = '#eff2f6'

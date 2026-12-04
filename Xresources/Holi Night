@@ -1,0 +1,43 @@
+!
+! Holi Night
+!
+*.foreground:  #ece4da
+*.background:  #1d1c1b
+*.cursorColor: #ff8a3d
+!
+! Black
+*.color0:      #5f5a5e
+*.color8:      #98919c
+!
+! Red
+*.color1:      #ff5468
+*.color9:      #ff5468
+!
+! Green
+*.color2:      #93d38c
+*.color10:     #93d38c
+!
+! Yellow
+*.color3:      #f5c842
+*.color11:     #f5c842
+!
+! Blue
+*.color4:      #72aaf6
+*.color12:     #72aaf6
+!
+! Magenta
+*.color5:      #f2669c
+*.color13:     #f2669c
+!
+! Cyan
+*.color6:      #4fd0c2
+*.color14:     #4fd0c2
+!
+! White
+*.color7:      #b6aeb7
+*.color15:     #ece4da
+!
+! Bold, Italic, Underline
+*.colorBD:     #ece4da
+!*.colorIT:
+*.colorUL:     #72aaf6

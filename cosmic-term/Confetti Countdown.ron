@@ -1,0 +1,41 @@
+(
+    name: "Confetti Countdown",
+    foreground: "#dedcd3",
+    background: "#352546",
+    cursor: "#efd28a",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b3b9ba",
+
+    normal: (
+        black: "#9ba3a4",
+        red: "#f1a0ae",
+        green: "#b9d19c",
+        yellow: "#efd28a",
+        blue: "#a4bff0",
+        magenta: "#d8aced",
+        cyan: "#9ddcd7",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b3b9ba",
+        red: "#f4b7c1",
+        green: "#cadcb4",
+        yellow: "#f3dda6",
+        blue: "#bacef4",
+        magenta: "#e1c0f1",
+        cyan: "#b5e4e1",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#9ba3a4",
+        red: "#f1a0ae",
+        green: "#b9d19c",
+        yellow: "#efd28a",
+        blue: "#a4bff0",
+        magenta: "#d8aced",
+        cyan: "#9ddcd7",
+        white: "#c5c9c0"
+    ),
+)

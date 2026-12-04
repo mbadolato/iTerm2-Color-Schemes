@@ -1,0 +1,17 @@
+[meta]
+name = "Campfire"
+mode = "dark"
+
+[terminal]
+foreground = "#efeadd"
+background = "#0b0000"
+palette = [
+    "#24160e", "#e49376", "#b6c292", "#edb96a",
+    "#9eb4d0", "#c7b1b2", "#a8c9c7", "#d8c9ae",
+    "#7e7671", "#ebb09b", "#cad2af", "#f2cc92",
+    "#b8c8dd", "#d6c6c7", "#bfd8d6", "#e3d8c4",
+]
+cursor = "#edb96a"
+cursor-text = "#0b0000"
+selection-background = "#392f2c"
+selection-foreground = "#efeadd"

@@ -1,0 +1,41 @@
+(
+    name: "Snipe",
+    foreground: "#efeadd",
+    background: "#1c2945",
+    cursor: "#e7c475",
+    bright_foreground: "#efeadd",
+    dim_foreground: "#8e939b",
+
+    normal: (
+        black: "#121c2c",
+        red: "#e49da0",
+        green: "#aac797",
+        yellow: "#e7c475",
+        blue: "#9ebeeb",
+        magenta: "#c7aedb",
+        cyan: "#8bcbd0",
+        white: "#d0d8d8"
+    ),
+
+    bright: (
+        black: "#8e939b",
+        red: "#ebb7ba",
+        green: "#c1d6b3",
+        yellow: "#edd49a",
+        blue: "#b8d0f0",
+        magenta: "#d6c4e5",
+        cyan: "#aad9dd",
+        white: "#dde3e3"
+    ),
+
+    dim: (
+        black: "#121c2c",
+        red: "#e49da0",
+        green: "#aac797",
+        yellow: "#e7c475",
+        blue: "#9ebeeb",
+        magenta: "#c7aedb",
+        cyan: "#8bcbd0",
+        white: "#d0d8d8"
+    ),
+)

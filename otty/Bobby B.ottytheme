@@ -1,0 +1,17 @@
+[meta]
+name = "Bobby B"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#202d38"
+palette = [
+    "#929b9c", "#d3a09b", "#afbea3", "#d8bf8c",
+    "#a7bed3", "#c0adc8", "#9cc4be", "#c5c9c0",
+    "#acb3b4", "#deb7b3", "#c2ceb9", "#e1cea8",
+    "#bccede", "#cfc1d5", "#b4d2ce", "#d3d6cf",
+]
+cursor = "#d8bf8c"
+cursor-text = "#202d38"
+selection-background = "#465057"
+selection-foreground = "#dedcd3"

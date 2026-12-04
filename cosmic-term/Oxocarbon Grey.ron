@@ -1,0 +1,41 @@
+(
+    name: "Oxocarbon Grey",
+    foreground: "#dde1e6",
+    background: "#1b1c1f",
+    cursor: "#dde1e6",
+    bright_foreground: "#dde1e6",
+    dim_foreground: "#6e747d",
+
+    normal: (
+        black: "#33353b",
+        red: "#ee5396",
+        green: "#42be65",
+        yellow: "#be95ff",
+        blue: "#78a9ff",
+        magenta: "#ff7eb6",
+        cyan: "#08bdba",
+        white: "#aeb4be"
+    ),
+
+    bright: (
+        black: "#6e747d",
+        red: "#ee5396",
+        green: "#42be65",
+        yellow: "#be95ff",
+        blue: "#7189b3",
+        magenta: "#ff7eb6",
+        cyan: "#3ddbd9",
+        white: "#dde1e6"
+    ),
+
+    dim: (
+        black: "#33353b",
+        red: "#ee5396",
+        green: "#42be65",
+        yellow: "#be95ff",
+        blue: "#78a9ff",
+        magenta: "#ff7eb6",
+        cyan: "#08bdba",
+        white: "#aeb4be"
+    ),
+)

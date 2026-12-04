@@ -1,0 +1,33 @@
+# Colors (Stranger Theme The Lab)
+
+[colors.bright]
+black = '#73879c'
+blue = '#9df9ff'
+cyan = '#57eaea'
+green = '#4cea5e'
+magenta = '#cf2be7'
+red = '#ff5f54'
+white = '#ffffff'
+yellow = '#fffa1e'
+
+[colors.cursor]
+cursor = '#e0e5ec'
+text = '#1a1d26'
+
+[colors.normal]
+black = '#42454e'
+blue = '#7fdbff'
+cyan = '#39cccc'
+green = '#2ecc40'
+magenta = '#b10dc9'
+red = '#ff4136'
+white = '#e0e5ec'
+yellow = '#ffdc00'
+
+[colors.primary]
+background = '#1a1d26'
+foreground = '#e0e5ec'
+
+[colors.selection]
+background = '#3c3f48'
+text = '#e0e5ec'

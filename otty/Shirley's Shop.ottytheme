@@ -1,0 +1,17 @@
+[meta]
+name = "Shirley's Shop"
+mode = "light"
+
+[terminal]
+foreground = "#232b24"
+background = "#c99a6c"
+palette = [
+    "#231b14", "#5f2432", "#1e3e2a", "#50310d",
+    "#1e3765", "#51255d", "#053e44", "#483023",
+    "#1a140f", "#451a25", "#162d1f", "#3a2409",
+    "#16284a", "#3b1b44", "#042d32", "#35231a",
+]
+cursor = "#50310d"
+cursor-text = "#c99a6c"
+selection-background = "#1e3e2a"
+selection-foreground = "#fefeff"

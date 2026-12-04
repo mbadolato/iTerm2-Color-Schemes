@@ -1,0 +1,33 @@
+# Colors (Gift Wrap Party)
+
+[colors.bright]
+black = '#b9bfc0'
+blue = '#bbd6f0'
+cyan = '#b1dfd7'
+green = '#c4deb6'
+magenta = '#e4bee8'
+red = '#f3acb2'
+white = '#d3d6cf'
+yellow = '#f4dba1'
+
+[colors.cursor]
+cursor = '#f0cf83'
+text = '#542b68'
+
+[colors.normal]
+black = '#a3abac'
+blue = '#a6c9eb'
+cyan = '#98d5ca'
+green = '#b1d49f'
+magenta = '#dbaae1'
+red = '#ef929a'
+white = '#c5c9c0'
+yellow = '#f0cf83'
+
+[colors.primary]
+background = '#542b68'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#704e7d'
+text = '#dedcd3'

@@ -1,0 +1,41 @@
+(
+    name: "Returning Light",
+    foreground: "#34383a",
+    background: "#f4e7cb",
+    cursor: "#785323",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#86363d",
+        green: "#3e623c",
+        yellow: "#785323",
+        blue: "#305279",
+        magenta: "#6b476e",
+        cyan: "#26666c",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#66292e",
+        green: "#2f4a2e",
+        yellow: "#5b3f1b",
+        blue: "#243e5c",
+        magenta: "#513654",
+        cyan: "#1d4e52",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#86363d",
+        green: "#3e623c",
+        yellow: "#785323",
+        blue: "#305279",
+        magenta: "#6b476e",
+        cyan: "#26666c",
+        white: "#54504c"
+    ),
+)

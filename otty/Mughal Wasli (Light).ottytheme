@@ -1,0 +1,18 @@
+[meta]
+name = "Mughal Wasli (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#221f2b"
+background = "#f7f1e3"
+palette = [
+    "#a99e96", "#b0301e", "#1e6e55", "#7a5800",
+    "#2b3ba6", "#992d82", "#136a8f", "#57505a",
+    "#5f5666", "#b0301e", "#1e6e55", "#7a5800",
+    "#2b3ba6", "#992d82", "#136a8f", "#221f2b",
+]
+cursor = "#2b3ba6"
+cursor-text = "#f7f1e3"
+selection-background = "#d3d9f2"
+selection-foreground = "#221f2b"

@@ -1,0 +1,18 @@
+[meta]
+name = "Podhale Kłobuk (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#ece5d8"
+background = "#161413"
+palette = [
+    "#5c5650", "#f07e70", "#95d27e", "#e2b95e",
+    "#7fb0f5", "#d795d8", "#6dcfd8", "#b2aaa0",
+    "#968e82", "#f07e70", "#95d27e", "#e2b95e",
+    "#7fb0f5", "#d795d8", "#6dcfd8", "#ece5d8",
+]
+cursor = "#f05c74"
+cursor-text = "#161413"
+selection-background = "#3e2228"
+selection-foreground = "#ece5d8"

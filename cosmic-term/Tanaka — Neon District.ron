@@ -1,0 +1,41 @@
+(
+    name: "Tanaka — Neon District",
+    foreground: "#1a1a1e",
+    background: "#f5f5f5",
+    cursor: "#ff0098",
+    bright_foreground: "#1a1a1e",
+    dim_foreground: "#505058",
+
+    normal: (
+        black: "#1a1a1e",
+        red: "#ef021b",
+        green: "#00a22b",
+        yellow: "#eba002",
+        blue: "#0039fe",
+        magenta: "#d101cb",
+        cyan: "#00a1cb",
+        white: "#b3b3bb"
+    ),
+
+    bright: (
+        black: "#505058",
+        red: "#ff5200",
+        green: "#00d900",
+        yellow: "#bebf00",
+        blue: "#0c82ff",
+        magenta: "#fd03ff",
+        cyan: "#00cbcc",
+        white: "#e0e0e8"
+    ),
+
+    dim: (
+        black: "#1a1a1e",
+        red: "#ef021b",
+        green: "#00a22b",
+        yellow: "#eba002",
+        blue: "#0039fe",
+        magenta: "#d101cb",
+        cyan: "#00a1cb",
+        white: "#b3b3bb"
+    ),
+)

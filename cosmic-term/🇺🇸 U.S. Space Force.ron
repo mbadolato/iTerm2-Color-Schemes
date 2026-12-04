@@ -1,0 +1,41 @@
+(
+    name: "🇺🇸 U.S. Space Force",
+    foreground: "#d5dce5",
+    background: "#080a10",
+    cursor: "#80c8d0",
+    bright_foreground: "#d5dce5",
+    dim_foreground: "#8291a9",
+
+    normal: (
+        black: "#1e2330",
+        red: "#d98f9e",
+        green: "#a4c6ad",
+        yellow: "#c9bb8c",
+        blue: "#8fade0",
+        magenta: "#bea4da",
+        cyan: "#80c8d0",
+        white: "#bcc7d5"
+    ),
+
+    bright: (
+        black: "#8291a9",
+        red: "#f2b0bd",
+        green: "#c5e3cd",
+        yellow: "#e8dbae",
+        blue: "#b6cefa",
+        magenta: "#ddc1f1",
+        cyan: "#a7e5e7",
+        white: "#f4f7fa"
+    ),
+
+    dim: (
+        black: "#1e2330",
+        red: "#d98f9e",
+        green: "#a4c6ad",
+        yellow: "#c9bb8c",
+        blue: "#8fade0",
+        magenta: "#bea4da",
+        cyan: "#80c8d0",
+        white: "#bcc7d5"
+    ),
+)

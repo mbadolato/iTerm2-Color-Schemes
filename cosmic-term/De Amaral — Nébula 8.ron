@@ -1,0 +1,41 @@
+(
+    name: "De Amaral — Nébula 8",
+    foreground: "#c7d9d5",
+    background: "#020f11",
+    cursor: "#00a6ad",
+    bright_foreground: "#c7d9d5",
+    dim_foreground: "#516365",
+
+    normal: (
+        black: "#000607",
+        red: "#88877c",
+        green: "#63b376",
+        yellow: "#b8c77c",
+        blue: "#1d85b0",
+        magenta: "#7a9b8e",
+        cyan: "#53c1c7",
+        white: "#adc4be"
+    ),
+
+    bright: (
+        black: "#516365",
+        red: "#9d9b8d",
+        green: "#5dce7b",
+        yellow: "#cbdf78",
+        blue: "#009ad0",
+        magenta: "#86b1a1",
+        cyan: "#31dbe4",
+        white: "#e6f1ef"
+    ),
+
+    dim: (
+        black: "#000607",
+        red: "#88877c",
+        green: "#63b376",
+        yellow: "#b8c77c",
+        blue: "#1d85b0",
+        magenta: "#7a9b8e",
+        cyan: "#53c1c7",
+        white: "#adc4be"
+    ),
+)

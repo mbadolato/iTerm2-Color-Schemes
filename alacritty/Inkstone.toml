@@ -1,0 +1,33 @@
+# Colors (Inkstone)
+
+[colors.bright]
+black = '#b5bbbb'
+blue = '#b3c8e3'
+cyan = '#abd2cf'
+green = '#bdd2b5'
+magenta = '#d1bcdf'
+red = '#e3b4b1'
+white = '#d3d6cf'
+yellow = '#e1cda8'
+
+[colors.cursor]
+cursor = '#d7bd8d'
+text = '#12161d'
+
+[colors.normal]
+black = '#9da5a6'
+blue = '#9bb7da'
+cyan = '#91c4c0'
+green = '#a8c49d'
+magenta = '#c2a7d5'
+red = '#da9c98'
+white = '#c5c9c0'
+yellow = '#d7bd8d'
+
+[colors.primary]
+background = '#12161d'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3b3e41'
+text = '#dedcd3'

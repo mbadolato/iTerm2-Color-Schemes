@@ -1,0 +1,33 @@
+# Colors (Wishbone)
+
+[colors.bright]
+black = '#3d362e'
+blue = '#1d325f'
+cyan = '#16483f'
+green = '#264816'
+magenta = '#5f1d53'
+red = '#5f251d'
+white = '#473d2c'
+yellow = '#523d19'
+
+[colors.cursor]
+cursor = '#6d5121'
+text = '#fffcee'
+
+[colors.normal]
+black = '#51483d'
+blue = '#26437e'
+cyan = '#1d6054'
+green = '#33601d'
+magenta = '#7e266f'
+red = '#7e3126'
+white = '#5e513b'
+yellow = '#6d5121'
+
+[colors.primary]
+background = '#fffcee'
+foreground = '#30251f'
+
+[colors.selection]
+background = '#26437e'
+text = '#fffcee'

@@ -1,0 +1,33 @@
+# Colors (Nia by Night)
+
+[colors.bright]
+black = '#bec4c4'
+blue = '#b4cee5'
+cyan = '#abd7d0'
+green = '#beddb6'
+magenta = '#dab8d7'
+red = '#edb5a9'
+white = '#d3d6cf'
+yellow = '#ebd196'
+
+[colors.cursor]
+cursor = '#e5c275'
+text = '#1d2520'
+
+[colors.normal]
+black = '#aab1b1'
+blue = '#9cbedd'
+cyan = '#91cbc1'
+green = '#a9d29f'
+magenta = '#cea2cb'
+red = '#e79d8e'
+white = '#c5c9c0'
+yellow = '#e5c275'
+
+[colors.primary]
+background = '#1d2520'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#444a44'
+text = '#dedcd3'

@@ -1,0 +1,41 @@
+(
+    name: "Ainu Attus (Light)",
+    foreground: "#34384a",
+    background: "#eee6d4",
+    cursor: "#b0281c",
+    bright_foreground: "#34384a",
+    dim_foreground: "#57575d",
+
+    normal: (
+        black: "#a8a08e",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#55576a"
+    ),
+
+    bright: (
+        black: "#57575d",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#34384a"
+    ),
+
+    dim: (
+        black: "#a8a08e",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#55576a"
+    ),
+)

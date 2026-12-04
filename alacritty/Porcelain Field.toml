@@ -1,0 +1,33 @@
+# Colors (Porcelain Field)
+
+[colors.bright]
+black = '#313434'
+blue = '#2e4060'
+cyan = '#1d4648'
+green = '#2f452b'
+magenta = '#543453'
+red = '#652f34'
+white = '#403d3a'
+yellow = '#543b18'
+
+[colors.cursor]
+cursor = '#6e4e1f'
+text = '#faf9f2'
+
+[colors.normal]
+black = '#414444'
+blue = '#3c547e'
+cyan = '#265c5f'
+green = '#3e5b39'
+magenta = '#6f456d'
+red = '#853e45'
+white = '#54504c'
+yellow = '#6e4e1f'
+
+[colors.primary]
+background = '#faf9f2'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#3c547e'
+text = '#ffffff'

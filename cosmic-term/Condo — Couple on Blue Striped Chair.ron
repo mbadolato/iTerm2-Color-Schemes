@@ -1,0 +1,41 @@
+(
+    name: "Condo — Couple on Blue Striped Chair",
+    foreground: "#091b1f",
+    background: "#e5f5d9",
+    cursor: "#c13f29",
+    bright_foreground: "#091b1f",
+    dim_foreground: "#5d7778",
+
+    normal: (
+        black: "#091b1f",
+        red: "#af2208",
+        green: "#207400",
+        yellow: "#8c5007",
+        blue: "#0062ab",
+        magenta: "#a22c60",
+        cyan: "#006b85",
+        white: "#a5b897"
+    ),
+
+    bright: (
+        black: "#5d7778",
+        red: "#a31900",
+        green: "#1d6a00",
+        yellow: "#814800",
+        blue: "#005a9d",
+        magenta: "#a00658",
+        cyan: "#00627a",
+        white: "#d3e5c6"
+    ),
+
+    dim: (
+        black: "#091b1f",
+        red: "#af2208",
+        green: "#207400",
+        yellow: "#8c5007",
+        blue: "#0062ab",
+        magenta: "#a22c60",
+        cyan: "#006b85",
+        white: "#a5b897"
+    ),
+)

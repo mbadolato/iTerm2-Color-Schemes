@@ -1,0 +1,17 @@
+[meta]
+name = "Apple Pie"
+mode = "light"
+
+[terminal]
+foreground = "#30251f"
+background = "#f1dab6"
+palette = [
+    "#221f19", "#832921", "#366c1b", "#835521",
+    "#214583", "#832149", "#1b6c51", "#5e513b",
+    "#1a1713", "#621f19", "#295114", "#624019",
+    "#193462", "#621937", "#14513d", "#473d2c",
+]
+cursor = "#835521"
+cursor-text = "#f1dab6"
+selection-background = "#214583"
+selection-foreground = "#f1dab6"

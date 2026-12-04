@@ -1,0 +1,41 @@
+(
+    name: "Rothko — Black and Gray",
+    foreground: "#d1d4da",
+    background: "#2e2922",
+    cursor: "#7c94b7",
+    bright_foreground: "#d1d4da",
+    dim_foreground: "#807b73",
+
+    normal: (
+        black: "#221f19",
+        red: "#ab8b75",
+        green: "#a09e99",
+        yellow: "#c5bcae",
+        blue: "#7f94b1",
+        magenta: "#8e929b",
+        cyan: "#a0b0c1",
+        white: "#babec5"
+    ),
+
+    bright: (
+        black: "#807b73",
+        red: "#c79c80",
+        green: "#b4b2ab",
+        yellow: "#dcd1be",
+        blue: "#8da8cf",
+        magenta: "#a1a6b2",
+        cyan: "#b0c5db",
+        white: "#edeef2"
+    ),
+
+    dim: (
+        black: "#221f19",
+        red: "#ab8b75",
+        green: "#a09e99",
+        yellow: "#c5bcae",
+        blue: "#7f94b1",
+        magenta: "#8e929b",
+        cyan: "#a0b0c1",
+        white: "#babec5"
+    ),
+)

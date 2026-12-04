@@ -1,0 +1,18 @@
+[meta]
+name = "Złotnica Płótno (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#383b38"
+background = "#f6f2e6"
+palette = [
+    "#aba796", "#a82a2a", "#2f6b2f", "#7a5800",
+    "#1f55a8", "#8e2a80", "#0a6a70", "#5e5e58",
+    "#5e5d57", "#a82a2a", "#2f6b2f", "#7a5800",
+    "#1f55a8", "#8e2a80", "#0a6a70", "#383b38",
+]
+cursor = "#896300"
+cursor-text = "#f6f2e6"
+selection-background = "#e5ddc0"
+selection-foreground = "#383b38"

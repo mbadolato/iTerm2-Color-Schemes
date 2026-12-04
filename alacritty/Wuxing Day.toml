@@ -1,0 +1,33 @@
+# Colors (Wuxing Day)
+
+[colors.bright]
+black = '#605c4e'
+blue = '#2456b4'
+cyan = '#0a727e'
+green = '#2a7244'
+magenta = '#7b3fa6'
+red = '#b0362b'
+white = '#2b3040'
+yellow = '#7a5200'
+
+[colors.cursor]
+cursor = '#8b5f01'
+text = '#f6f0e1'
+
+[colors.normal]
+black = '#ada694'
+blue = '#2456b4'
+cyan = '#0a727e'
+green = '#2a7244'
+magenta = '#7b3fa6'
+red = '#b0362b'
+white = '#5a5a5a'
+yellow = '#7a5200'
+
+[colors.primary]
+background = '#f6f0e1'
+foreground = '#2b3040'
+
+[colors.selection]
+background = '#d3dbee'
+text = '#2b3040'

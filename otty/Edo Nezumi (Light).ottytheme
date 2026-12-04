@@ -1,0 +1,18 @@
+[meta]
+name = "Edo Nezumi (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#3a342f"
+background = "#f2f0ec"
+palette = [
+    "#a9a49e", "#ac3031", "#2f6d34", "#7d5e07",
+    "#23588a", "#793974", "#086a73", "#68625c",
+    "#625c56", "#ac3031", "#2f6d34", "#7d5e07",
+    "#23588a", "#793974", "#086a73", "#3a342f",
+]
+cursor = "#ba2b2e"
+cursor-text = "#f2f0ec"
+selection-background = "#c9dae7"
+selection-foreground = "#3a342f"

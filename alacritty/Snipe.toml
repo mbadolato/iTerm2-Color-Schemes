@@ -1,0 +1,33 @@
+# Colors (Snipe)
+
+[colors.bright]
+black = '#8e939b'
+blue = '#b8d0f0'
+cyan = '#aad9dd'
+green = '#c1d6b3'
+magenta = '#d6c4e5'
+red = '#ebb7ba'
+white = '#dde3e3'
+yellow = '#edd49a'
+
+[colors.cursor]
+cursor = '#e7c475'
+text = '#1c2945'
+
+[colors.normal]
+black = '#121c2c'
+blue = '#9ebeeb'
+cyan = '#8bcbd0'
+green = '#aac797'
+magenta = '#c7aedb'
+red = '#e49da0'
+white = '#d0d8d8'
+yellow = '#e7c475'
+
+[colors.primary]
+background = '#1c2945'
+foreground = '#efeadd'
+
+[colors.selection]
+background = '#465063'
+text = '#efeadd'

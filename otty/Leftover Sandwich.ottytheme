@@ -1,0 +1,17 @@
+[meta]
+name = "Leftover Sandwich"
+mode = "light"
+
+[terminal]
+foreground = "#30251f"
+background = "#f6e8cf"
+palette = [
+    "#51483d", "#7e2634", "#3e7423", "#785924",
+    "#264a7e", "#7e2668", "#23735f", "#5e513b",
+    "#3d362e", "#5f1d27", "#2f571a", "#5a431b",
+    "#1d385f", "#5f1d4e", "#1a5647", "#473d2c",
+]
+cursor = "#785924"
+cursor-text = "#f6e8cf"
+selection-background = "#264a7e"
+selection-foreground = "#f6e8cf"

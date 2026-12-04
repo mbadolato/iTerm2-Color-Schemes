@@ -1,0 +1,12 @@
+# Mistletoe Mode
+[colors]
+foreground = "#34383a"
+background = "#dde7d1"
+cursor_bg = "#6e4c20"
+cursor_border = "#6e4c20"
+cursor_fg = "#dde7d1"
+selection_bg = "#2f5178"
+selection_fg = "#ffffff"
+
+ansi = ["#414444","#7a3237","#3e623c","#6e4c20","#2f5178","#6a466d","#26656b","#54504c"]
+brights = ["#313434","#5d262a","#2f4a2e","#543a18","#243e5b","#513553","#1d4d51","#403d3a"]

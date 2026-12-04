@@ -1,0 +1,17 @@
+[meta]
+name = "Pelton — Ahmi in Egypt"
+mode = "dark"
+
+[terminal]
+foreground = "#eec865"
+background = "#12163b"
+palette = [
+    "#1d1f48", "#f44f5d", "#37b085", "#e9a129",
+    "#578ef8", "#c372db", "#2bb3b7", "#e2d6c2",
+    "#434784", "#fa8d87", "#6bd2a8", "#fccc72",
+    "#8bb5fa", "#dd92f4", "#74d3d8", "#f6f1e7",
+]
+cursor = "#eec865"
+cursor-text = "#12163b"
+selection-background = "#303166"
+selection-foreground = "#eec865"

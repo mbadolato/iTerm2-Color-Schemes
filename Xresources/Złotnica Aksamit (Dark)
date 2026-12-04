@@ -1,0 +1,43 @@
+!
+! Złotnica Aksamit (Dark)
+!
+*.foreground:  #c6cbc4
+*.background:  #10201a
+*.cursorColor: #e8c35e
+!
+! Black
+*.color0:      #52625a
+*.color8:      #89978f
+!
+! Red
+*.color1:      #f08080
+*.color9:      #f08080
+!
+! Green
+*.color2:      #8fd496
+*.color10:     #8fd496
+!
+! Yellow
+*.color3:      #e8c35e
+*.color11:     #e8c35e
+!
+! Blue
+*.color4:      #8db4f0
+*.color12:     #8db4f0
+!
+! Magenta
+*.color5:      #da9ad8
+*.color13:     #da9ad8
+!
+! Cyan
+*.color6:      #74d0d0
+*.color14:     #74d0d0
+!
+! White
+*.color7:      #98a49d
+*.color15:     #c6cbc4
+!
+! Bold, Italic, Underline
+*.colorBD:     #c6cbc4
+!*.colorIT:
+*.colorUL:     #a9c2ec

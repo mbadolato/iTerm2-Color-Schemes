@@ -1,0 +1,41 @@
+(
+    name: "Wuxing Day",
+    foreground: "#2b3040",
+    background: "#f6f0e1",
+    cursor: "#8b5f01",
+    bright_foreground: "#2b3040",
+    dim_foreground: "#605c4e",
+
+    normal: (
+        black: "#ada694",
+        red: "#b0362b",
+        green: "#2a7244",
+        yellow: "#7a5200",
+        blue: "#2456b4",
+        magenta: "#7b3fa6",
+        cyan: "#0a727e",
+        white: "#5a5a5a"
+    ),
+
+    bright: (
+        black: "#605c4e",
+        red: "#b0362b",
+        green: "#2a7244",
+        yellow: "#7a5200",
+        blue: "#2456b4",
+        magenta: "#7b3fa6",
+        cyan: "#0a727e",
+        white: "#2b3040"
+    ),
+
+    dim: (
+        black: "#ada694",
+        red: "#b0362b",
+        green: "#2a7244",
+        yellow: "#7a5200",
+        blue: "#2456b4",
+        magenta: "#7b3fa6",
+        cyan: "#0a727e",
+        white: "#5a5a5a"
+    ),
+)

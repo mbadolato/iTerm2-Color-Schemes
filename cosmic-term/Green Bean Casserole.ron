@@ -1,0 +1,41 @@
+(
+    name: "Green Bean Casserole",
+    foreground: "#f8ead5",
+    background: "#193a32",
+    cursor: "#cdad6e",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c4bbb1",
+
+    normal: (
+        black: "#ab9e90",
+        red: "#d2937f",
+        green: "#93cf74",
+        yellow: "#cdad6e",
+        blue: "#7ea1d2",
+        magenta: "#d484c6",
+        cyan: "#6bcbb3",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c4bbb1",
+        red: "#e0b3a5",
+        green: "#b3dd9e",
+        yellow: "#dcc69a",
+        blue: "#a5bde0",
+        magenta: "#e1a9d7",
+        cyan: "#97dbca",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#ab9e90",
+        red: "#d2937f",
+        green: "#93cf74",
+        yellow: "#cdad6e",
+        blue: "#7ea1d2",
+        magenta: "#d484c6",
+        cyan: "#6bcbb3",
+        white: "#dcd4c7"
+    ),
+)

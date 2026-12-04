@@ -1,0 +1,18 @@
+[meta]
+name = "Penumbra Dark++"
+mode = "dark"
+author = "Neal McKee (https://github.com/nealmckee/penumbra)"
+
+[terminal]
+foreground = "#a9a9a9"
+background = "#101317"
+palette = [
+    "#07080b", "#e27092", "#8eb02a", "#da8f3e",
+    "#009be2", "#a088d3", "#00aa98", "#eee8dd",
+    "#575b62", "#e27092", "#8eb02a", "#da8f3e",
+    "#009be2", "#a088d3", "#00aa98", "#fff6e9",
+]
+cursor = "#eee8dd"
+cursor-text = "#101317"
+selection-background = "#1b1e23"
+selection-foreground = "#a9a9a9"

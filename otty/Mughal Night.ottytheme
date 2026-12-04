@@ -1,0 +1,18 @@
+[meta]
+name = "Mughal Night"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#ede4d0"
+background = "#1d1a16"
+palette = [
+    "#5e584d", "#f2785c", "#7ccba6", "#e8c25e",
+    "#8e9cfa", "#e592b4", "#7cc6e6", "#b3ab9c",
+    "#999182", "#f2785c", "#7ccba6", "#e8c25e",
+    "#8e9cfa", "#e592b4", "#7cc6e6", "#ede4d0",
+]
+cursor = "#e8c25e"
+cursor-text = "#1d1a16"
+selection-background = "#2e3352"
+selection-foreground = "#ede4d0"

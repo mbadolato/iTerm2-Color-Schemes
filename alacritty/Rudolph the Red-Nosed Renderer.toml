@@ -1,0 +1,33 @@
+# Colors (Rudolph the Red-Nosed Renderer)
+
+[colors.bright]
+black = '#a6a9a9'
+blue = '#bbd6f0'
+cyan = '#b1dfd7'
+green = '#c4deb6'
+magenta = '#e4bee8'
+red = '#f3acb2'
+white = '#d3d6cf'
+yellow = '#f4dba1'
+
+[colors.cursor]
+cursor = '#ff8484'
+text = '#553425'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#a6c9eb'
+cyan = '#98d5ca'
+green = '#b1d49f'
+magenta = '#dbaae1'
+red = '#ef929a'
+white = '#c5c9c0'
+yellow = '#f0cf83'
+
+[colors.primary]
+background = '#553425'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#705648'
+text = '#dedcd3'

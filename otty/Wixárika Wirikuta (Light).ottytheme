@@ -1,0 +1,18 @@
+[meta]
+name = "Wixárika Wirikuta (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#3f3d38"
+background = "#f5f1e6"
+palette = [
+    "#a9a498", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#5e5b54",
+    "#605c54", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#3f3d38",
+]
+cursor = "#b0164f"
+cursor-text = "#f5f1e6"
+selection-background = "#cfddf2"
+selection-foreground = "#3f3d38"

@@ -1,0 +1,17 @@
+[meta]
+name = "Monet — Nymphéas"
+mode = "dark"
+
+[terminal]
+foreground = "#ddcee1"
+background = "#052942"
+palette = [
+    "#0c1331", "#ce7e84", "#2eb27a", "#a59a56",
+    "#639be1", "#c077d1", "#56a7b0", "#adc1cf",
+    "#4a79a0", "#efa8ac", "#72d5a3", "#c9bf86",
+    "#91c1ff", "#e2a2f1", "#88cbd3", "#e0edf8",
+]
+cursor = "#f6a9cd"
+cursor-text = "#052942"
+selection-background = "#13466b"
+selection-foreground = "#ddcee1"

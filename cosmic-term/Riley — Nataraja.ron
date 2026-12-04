@@ -1,0 +1,41 @@
+(
+    name: "Riley — Nataraja",
+    foreground: "#efe4c7",
+    background: "#04160e",
+    cursor: "#d49824",
+    bright_foreground: "#efe4c7",
+    dim_foreground: "#476d5c",
+
+    normal: (
+        black: "#163b2c",
+        red: "#ea6b5e",
+        green: "#72ab42",
+        yellow: "#c78b09",
+        blue: "#8a8fe1",
+        magenta: "#cd76b0",
+        cyan: "#599fd8",
+        white: "#efe4c7"
+    ),
+
+    bright: (
+        black: "#476d5c",
+        red: "#ffa47a",
+        green: "#bbc949",
+        yellow: "#e1b75c",
+        blue: "#b1b7fd",
+        magenta: "#eea1d3",
+        cyan: "#9bc1f1",
+        white: "#fdf5df"
+    ),
+
+    dim: (
+        black: "#163b2c",
+        red: "#ea6b5e",
+        green: "#72ab42",
+        yellow: "#c78b09",
+        blue: "#8a8fe1",
+        magenta: "#cd76b0",
+        cyan: "#599fd8",
+        white: "#efe4c7"
+    ),
+)

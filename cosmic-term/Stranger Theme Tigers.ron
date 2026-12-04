@@ -1,0 +1,41 @@
+(
+    name: "Stranger Theme Tigers",
+    foreground: "#f5f5f5",
+    background: "#181e18",
+    cursor: "#f5f5f5",
+    bright_foreground: "#f5f5f5",
+    dim_foreground: "#758975",
+
+    normal: (
+        black: "#404640",
+        red: "#cc6666",
+        green: "#b5bd68",
+        yellow: "#f0c674",
+        blue: "#81a2be",
+        magenta: "#b294bb",
+        cyan: "#8abeb7",
+        white: "#f5f5f5"
+    ),
+
+    bright: (
+        black: "#758975",
+        red: "#ea8484",
+        green: "#d3db86",
+        yellow: "#ffe492",
+        blue: "#9fc0dc",
+        magenta: "#d0b2d9",
+        cyan: "#a8dcd5",
+        white: "#ffffff"
+    ),
+
+    dim: (
+        black: "#404640",
+        red: "#cc6666",
+        green: "#b5bd68",
+        yellow: "#f0c674",
+        blue: "#81a2be",
+        magenta: "#b294bb",
+        cyan: "#8abeb7",
+        white: "#f5f5f5"
+    ),
+)

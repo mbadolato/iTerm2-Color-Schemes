@@ -1,0 +1,33 @@
+# Colors (Riley — Ka)
+
+[colors.bright]
+black = '#3c7d9a'
+blue = '#a5cffe'
+cyan = '#85d8f5'
+green = '#93deb6'
+magenta = '#fab2d3'
+red = '#ffb6a5'
+white = '#dff6ff'
+yellow = '#f2c36a'
+
+[colors.cursor]
+cursor = '#e7a226'
+text = '#09264a'
+
+[colors.normal]
+black = '#193d6b'
+blue = '#7cafe8'
+cyan = '#51b9e0'
+green = '#66c093'
+magenta = '#df8db5'
+red = '#fa8565'
+white = '#b4e0ef'
+yellow = '#dd9d30'
+
+[colors.primary]
+background = '#09264a'
+foreground = '#f7e6c7'
+
+[colors.selection]
+background = '#004868'
+text = '#f7e6c7'

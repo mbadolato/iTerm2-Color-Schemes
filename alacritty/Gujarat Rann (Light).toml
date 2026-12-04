@@ -1,0 +1,33 @@
+# Colors (Gujarat Rann (Light))
+
+[colors.bright]
+black = '#56616b'
+blue = '#1a5fa8'
+cyan = '#00756e'
+green = '#2e7a1e'
+magenta = '#b0206a'
+red = '#b0202a'
+white = '#1e2226'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#b0202a'
+text = '#f5f7f8'
+
+[colors.normal]
+black = '#a2abb2'
+blue = '#1a5fa8'
+cyan = '#00756e'
+green = '#2e7a1e'
+magenta = '#b0206a'
+red = '#b0202a'
+white = '#525a62'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f5f7f8'
+foreground = '#1e2226'
+
+[colors.selection]
+background = '#f7dce8'
+text = '#1e2226'

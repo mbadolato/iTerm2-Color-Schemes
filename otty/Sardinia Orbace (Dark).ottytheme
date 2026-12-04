@@ -1,0 +1,18 @@
+[meta]
+name = "Sardinia Orbace (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#d3ccc1"
+background = "#1a1817"
+palette = [
+    "#5e5852", "#f07e70", "#95d27e", "#f0b23e",
+    "#7fb0f5", "#d795d8", "#6dcfd8", "#ada69b",
+    "#988f83", "#f07e70", "#95d27e", "#f0b23e",
+    "#7fb0f5", "#d795d8", "#6dcfd8", "#d3ccc1",
+]
+cursor = "#f0b23e"
+cursor-text = "#1a1817"
+selection-background = "#2c3854"
+selection-foreground = "#d3ccc1"

@@ -1,0 +1,33 @@
+# Colors (Harvest Time Moon)
+
+[colors.bright]
+black = '#c6beb4'
+blue = '#aac0e6'
+cyan = '#8eddcd'
+green = '#bddd8e'
+magenta = '#e6abe1'
+red = '#e3b4a0'
+white = '#e7e1d8'
+yellow = '#ddc68e'
+
+[colors.cursor]
+cursor = '#cfad5e'
+text = '#17142b'
+
+[colors.normal]
+black = '#aea294'
+blue = '#86a5db'
+cyan = '#5ecfb8'
+green = '#a0cf5e'
+magenta = '#db87d4'
+red = '#d79477'
+white = '#dcd4c7'
+yellow = '#cfad5e'
+
+[colors.primary]
+background = '#17142b'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#86a5db'
+text = '#17142b'

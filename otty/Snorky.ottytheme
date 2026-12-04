@@ -1,0 +1,17 @@
+[meta]
+name = "Snorky"
+mode = "light"
+
+[terminal]
+foreground = "#241a22"
+background = "#b0acb2"
+palette = [
+    "#211b20", "#761f33", "#224727", "#5f350d",
+    "#153d7e", "#6e244a", "#064749", "#4c3c32",
+    "#181417", "#561725", "#19341c", "#452709",
+    "#0f2d5c", "#501a36", "#043435", "#372c25",
+]
+cursor = "#6e244a"
+cursor-text = "#b0acb2"
+selection-background = "#153d7e"
+selection-foreground = "#fff9ee"

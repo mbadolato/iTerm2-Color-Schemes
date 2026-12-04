@@ -1,0 +1,33 @@
+# Colors (Yolŋu Gapaṉ (Light))
+
+[colors.bright]
+black = '#645950'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#66594f'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#a8281c'
+text = '#f1ede5'
+
+[colors.normal]
+black = '#aba297'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#5e544b'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f1ede5'
+foreground = '#66594f'
+
+[colors.selection]
+background = '#e8d4ba'
+text = '#66594f'

@@ -1,0 +1,41 @@
+(
+    name: "Łowicz Kodra (Light)",
+    foreground: "#1e1d1b",
+    background: "#f8f7f3",
+    cursor: "#ae4a00",
+    bright_foreground: "#1e1d1b",
+    dim_foreground: "#635f59",
+
+    normal: (
+        black: "#a9a49b",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#55524c"
+    ),
+
+    bright: (
+        black: "#635f59",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#1e1d1b"
+    ),
+
+    dim: (
+        black: "#a9a49b",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#55524c"
+    ),
+)

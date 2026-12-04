@@ -1,0 +1,33 @@
+# Colors (Ainu Kaparamip (Dark))
+
+[colors.bright]
+black = '#959bb0'
+blue = '#82aef0'
+cyan = '#6cccd0'
+green = '#8cc878'
+magenta = '#de8ad0'
+red = '#f07e6e'
+white = '#b0b4c0'
+yellow = '#eecc5a'
+
+[colors.cursor]
+cursor = '#ee705e'
+text = '#141a2d'
+
+[colors.normal]
+black = '#545b74'
+blue = '#82aef0'
+cyan = '#6cccd0'
+green = '#8cc878'
+magenta = '#de8ad0'
+red = '#f07e6e'
+white = '#9aa0b6'
+yellow = '#eecc5a'
+
+[colors.primary]
+background = '#141a2d'
+foreground = '#b0b4c0'
+
+[colors.selection]
+background = '#2e3a5e'
+text = '#b0b4c0'

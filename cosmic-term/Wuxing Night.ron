@@ -1,0 +1,41 @@
+(
+    name: "Wuxing Night",
+    foreground: "#e6dcc8",
+    background: "#171b26",
+    cursor: "#d9a93f",
+    bright_foreground: "#e6dcc8",
+    dim_foreground: "#979284",
+
+    normal: (
+        black: "#5c5f6b",
+        red: "#e8705f",
+        green: "#8cc88e",
+        yellow: "#e8be52",
+        blue: "#7ea8f2",
+        magenta: "#c59be3",
+        cyan: "#45bfc8",
+        white: "#b9b09e"
+    ),
+
+    bright: (
+        black: "#979284",
+        red: "#e8705f",
+        green: "#8cc88e",
+        yellow: "#e8be52",
+        blue: "#7ea8f2",
+        magenta: "#c59be3",
+        cyan: "#45bfc8",
+        white: "#e6dcc8"
+    ),
+
+    dim: (
+        black: "#5c5f6b",
+        red: "#e8705f",
+        green: "#8cc88e",
+        yellow: "#e8be52",
+        blue: "#7ea8f2",
+        magenta: "#c59be3",
+        cyan: "#45bfc8",
+        white: "#b9b09e"
+    ),
+)

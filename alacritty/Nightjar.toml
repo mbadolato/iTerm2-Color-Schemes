@@ -1,0 +1,33 @@
+# Colors (Nightjar)
+
+[colors.bright]
+black = '#bcc1c2'
+blue = '#bbcde7'
+cyan = '#b6dad6'
+green = '#c8d7bb'
+magenta = '#d8c1e4'
+red = '#e6b8be'
+white = '#d3d6cf'
+yellow = '#e7d3aa'
+
+[colors.cursor]
+cursor = '#dfc58f'
+text = '#221d35'
+
+[colors.normal]
+black = '#a7aeaf'
+blue = '#a5bde0'
+cyan = '#9fcec9'
+green = '#b7cba6'
+magenta = '#ccaddc'
+red = '#dea1aa'
+white = '#c5c9c0'
+yellow = '#dfc58f'
+
+[colors.primary]
+background = '#221d35'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#484355'
+text = '#dedcd3'

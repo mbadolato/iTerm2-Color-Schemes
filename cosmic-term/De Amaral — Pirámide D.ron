@@ -1,0 +1,41 @@
+(
+    name: "De Amaral — Pirámide D",
+    foreground: "#fffbf5",
+    background: "#95621c",
+    cursor: "#f7e2b8",
+    bright_foreground: "#fffbf5",
+    dim_foreground: "#dcc7af",
+
+    normal: (
+        black: "#3d3021",
+        red: "#ffcca1",
+        green: "#f3d4a5",
+        yellow: "#ffe7b0",
+        blue: "#ecd3b4",
+        magenta: "#f2d0b8",
+        cyan: "#ebe0cb",
+        white: "#ebdcc2"
+    ),
+
+    bright: (
+        black: "#dcc7af",
+        red: "#ffd9b9",
+        green: "#ffddaa",
+        yellow: "#fff2d4",
+        blue: "#ffdbab",
+        magenta: "#ffd9be",
+        cyan: "#fae9ca",
+        white: "#fffbf5"
+    ),
+
+    dim: (
+        black: "#3d3021",
+        red: "#ffcca1",
+        green: "#f3d4a5",
+        yellow: "#ffe7b0",
+        blue: "#ecd3b4",
+        magenta: "#f2d0b8",
+        cyan: "#ebe0cb",
+        white: "#ebdcc2"
+    ),
+)

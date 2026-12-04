@@ -1,0 +1,43 @@
+!
+! Quiet Sage
+!
+*.foreground:  #34383a
+*.background:  #dfe8de
+*.cursorColor: #6d512a
+!
+! Black
+*.color0:      #414444
+*.color8:      #313434
+!
+! Red
+*.color1:      #754040
+*.color9:      #593131
+!
+! Green
+*.color2:      #426347
+*.color10:     #324b36
+!
+! Yellow
+*.color3:      #6d512a
+*.color11:     #533e20
+!
+! Blue
+*.color4:      #395977
+*.color12:     #2b445a
+!
+! Magenta
+*.color5:      #6e4a6b
+*.color13:     #543851
+!
+! Cyan
+*.color6:      #29676b
+*.color14:     #1f4e51
+!
+! White
+*.color7:      #54504c
+*.color15:     #403d3a
+!
+! Bold, Italic, Underline
+*.colorBD:     #403d3a
+!*.colorIT:
+!*.colorUL:

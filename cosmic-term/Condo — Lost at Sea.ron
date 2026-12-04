@@ -1,0 +1,41 @@
+(
+    name: "Condo — Lost at Sea",
+    foreground: "#eae8e1",
+    background: "#1c272b",
+    cursor: "#f0764f",
+    bright_foreground: "#eae8e1",
+    dim_foreground: "#68777d",
+
+    normal: (
+        black: "#364247",
+        red: "#fe825c",
+        green: "#7cbd89",
+        yellow: "#c7a92a",
+        blue: "#7caaff",
+        magenta: "#b99bde",
+        cyan: "#41c1ba",
+        white: "#eae8e1"
+    ),
+
+    bright: (
+        black: "#68777d",
+        red: "#ffb797",
+        green: "#a3dbad",
+        yellow: "#f5c076",
+        blue: "#abcdff",
+        magenta: "#dfbbef",
+        cyan: "#82ded2",
+        white: "#faf8f2"
+    ),
+
+    dim: (
+        black: "#364247",
+        red: "#fe825c",
+        green: "#7cbd89",
+        yellow: "#c7a92a",
+        blue: "#7caaff",
+        magenta: "#b99bde",
+        cyan: "#41c1ba",
+        white: "#eae8e1"
+    ),
+)

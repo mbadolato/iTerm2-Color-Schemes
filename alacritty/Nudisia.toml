@@ -1,0 +1,33 @@
+# Colors (Nudisia)
+
+[colors.bright]
+black = '#776766'
+blue = '#303d73'
+cyan = '#184e50'
+green = '#394b19'
+magenta = '#602c56'
+red = '#792635'
+white = '#282129'
+yellow = '#643b12'
+
+[colors.cursor]
+cursor = '#276867'
+text = '#f7efe6'
+
+[colors.normal]
+black = '#29222b'
+blue = '#46538d'
+cyan = '#276867'
+green = '#52652b'
+magenta = '#79416f'
+red = '#a23d47'
+white = '#61504a'
+yellow = '#855619'
+
+[colors.primary]
+background = '#f7efe6'
+foreground = '#382d31'
+
+[colors.selection]
+background = '#664357'
+text = '#f7efe6'

@@ -1,0 +1,41 @@
+(
+    name: "Oatmilk",
+    foreground: "#34383a",
+    background: "#f3ebdd",
+    cursor: "#855b24",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#963f43",
+        green: "#45653c",
+        yellow: "#855b24",
+        blue: "#365d88",
+        magenta: "#79547d",
+        cyan: "#276c69",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#723033",
+        green: "#344d2e",
+        yellow: "#65451b",
+        blue: "#294767",
+        magenta: "#5c405f",
+        cyan: "#1e5250",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#963f43",
+        green: "#45653c",
+        yellow: "#855b24",
+        blue: "#365d88",
+        magenta: "#79547d",
+        cyan: "#276c69",
+        white: "#54504c"
+    ),
+)

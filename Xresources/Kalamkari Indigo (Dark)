@@ -1,0 +1,43 @@
+!
+! Kalamkari Indigo (Dark)
+!
+*.foreground:  #ede3cf
+*.background:  #141c34
+*.cursorColor: #eab84a
+!
+! Black
+*.color0:      #565f7e
+*.color8:      #8d93a8
+!
+! Red
+*.color1:      #ee7a63
+*.color9:      #ee7a63
+!
+! Green
+*.color2:      #a9c47f
+*.color10:     #a9c47f
+!
+! Yellow
+*.color3:      #eac46a
+*.color11:     #eac46a
+!
+! Blue
+*.color4:      #93aaeb
+*.color12:     #93aaeb
+!
+! Magenta
+*.color5:      #de8fb0
+*.color13:     #de8fb0
+!
+! Cyan
+*.color6:      #6ec6b6
+*.color14:     #6ec6b6
+!
+! White
+*.color7:      #adaaa6
+*.color15:     #ede3cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #ede3cf
+!*.colorIT:
+*.colorUL:     #93aaeb

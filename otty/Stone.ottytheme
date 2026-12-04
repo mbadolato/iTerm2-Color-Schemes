@@ -1,0 +1,18 @@
+[meta]
+name = "Stone"
+mode = "dark"
+author = "Kyle Purdon"
+
+[terminal]
+foreground = "#dedcd5"
+background = "#4e4f4e"
+palette = [
+    "#191c1a", "#c29b91", "#aeb59a", "#c3b38d",
+    "#9fafb9", "#b3a2ae", "#9fb5ae", "#c6c5bd",
+    "#979b94", "#d1ada3", "#c1c7ac", "#d4c5a1",
+    "#b3c1ca", "#c4b4bf", "#b2c8c0", "#eceae3",
+]
+cursor = "#d8d3c4"
+cursor-text = "#2b2e2b"
+selection-background = "#b6b8aa"
+selection-foreground = "#2b2e2b"

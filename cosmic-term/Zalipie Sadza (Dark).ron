@@ -1,0 +1,41 @@
+(
+    name: "Zalipie Sadza (Dark)",
+    foreground: "#e6e2da",
+    background: "#1c1b1a",
+    cursor: "#e6e2da",
+    bright_foreground: "#e6e2da",
+    dim_foreground: "#979188",
+
+    normal: (
+        black: "#5e5a54",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#ead06c",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#b3aea6"
+    ),
+
+    bright: (
+        black: "#979188",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#ead06c",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#e6e2da"
+    ),
+
+    dim: (
+        black: "#5e5a54",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#ead06c",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#b3aea6"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Autumn Quilt",
+    foreground: "#f8ead5",
+    background: "#352a45",
+    cursor: "#d0b779",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c9c1b8",
+
+    normal: (
+        black: "#b2a699",
+        red: "#d79e8b",
+        green: "#9cd380",
+        yellow: "#d0b779",
+        blue: "#90a9d8",
+        magenta: "#d17cbc",
+        cyan: "#7fd2be",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c9c1b8",
+        red: "#e3bbae",
+        green: "#bae0a6",
+        yellow: "#decda1",
+        blue: "#b1c3e4",
+        magenta: "#dfa3d0",
+        cyan: "#a5e0d2",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#b2a699",
+        red: "#d79e8b",
+        green: "#9cd380",
+        yellow: "#d0b779",
+        blue: "#90a9d8",
+        magenta: "#d17cbc",
+        cyan: "#7fd2be",
+        white: "#dcd4c7"
+    ),
+)

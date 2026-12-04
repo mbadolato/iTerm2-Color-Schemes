@@ -1,0 +1,41 @@
+(
+    name: "Kalamkari Cotton (Light)",
+    foreground: "#2a2218",
+    background: "#f0e6cc",
+    cursor: "#a3301f",
+    bright_foreground: "#2a2218",
+    dim_foreground: "#5f5545",
+
+    normal: (
+        black: "#a69879",
+        red: "#a3301f",
+        green: "#46672a",
+        yellow: "#745200",
+        blue: "#27408a",
+        magenta: "#892c5a",
+        cyan: "#1d6b63",
+        white: "#595145"
+    ),
+
+    bright: (
+        black: "#5f5545",
+        red: "#a3301f",
+        green: "#46672a",
+        yellow: "#745200",
+        blue: "#27408a",
+        magenta: "#892c5a",
+        cyan: "#1d6b63",
+        white: "#2a2218"
+    ),
+
+    dim: (
+        black: "#a69879",
+        red: "#a3301f",
+        green: "#46672a",
+        yellow: "#745200",
+        blue: "#27408a",
+        magenta: "#892c5a",
+        cyan: "#1d6b63",
+        white: "#595145"
+    ),
+)

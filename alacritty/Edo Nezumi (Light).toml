@@ -1,0 +1,33 @@
+# Colors (Edo Nezumi (Light))
+
+[colors.bright]
+black = '#625c56'
+blue = '#23588a'
+cyan = '#086a73'
+green = '#2f6d34'
+magenta = '#793974'
+red = '#ac3031'
+white = '#3a342f'
+yellow = '#7d5e07'
+
+[colors.cursor]
+cursor = '#ba2b2e'
+text = '#f2f0ec'
+
+[colors.normal]
+black = '#a9a49e'
+blue = '#23588a'
+cyan = '#086a73'
+green = '#2f6d34'
+magenta = '#793974'
+red = '#ac3031'
+white = '#68625c'
+yellow = '#7d5e07'
+
+[colors.primary]
+background = '#f2f0ec'
+foreground = '#3a342f'
+
+[colors.selection]
+background = '#c9dae7'
+text = '#3a342f'

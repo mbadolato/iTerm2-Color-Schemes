@@ -1,0 +1,18 @@
+[meta]
+name = "Aizome Kachi (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#a3bed6"
+background = "#0b1421"
+palette = [
+    "#445160", "#e66e68", "#73bb83", "#dcba5c",
+    "#73a9e1", "#cc8bc5", "#60bfc4", "#788fa7",
+    "#7d8fa2", "#e66e68", "#73bb83", "#dcba5c",
+    "#73a9e1", "#cc8bc5", "#60bfc4", "#a3bed6",
+]
+cursor = "#e9f2f7"
+cursor-text = "#0b1421"
+selection-background = "#1f344e"
+selection-foreground = "#a3bed6"

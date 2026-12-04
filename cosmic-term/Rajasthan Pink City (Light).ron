@@ -1,0 +1,41 @@
+(
+    name: "Rajasthan Pink City (Light)",
+    foreground: "#2a2026",
+    background: "#f6e6df",
+    cursor: "#aa4300",
+    bright_foreground: "#2a2026",
+    dim_foreground: "#615256",
+
+    normal: (
+        black: "#ab9594",
+        red: "#b3203f",
+        green: "#337012",
+        yellow: "#7f5800",
+        blue: "#1d62b0",
+        magenta: "#a3207f",
+        cyan: "#056f64",
+        white: "#5c5458"
+    ),
+
+    bright: (
+        black: "#615256",
+        red: "#b3203f",
+        green: "#337012",
+        yellow: "#7f5800",
+        blue: "#1d62b0",
+        magenta: "#a3207f",
+        cyan: "#056f64",
+        white: "#2a2026"
+    ),
+
+    dim: (
+        black: "#ab9594",
+        red: "#b3203f",
+        green: "#337012",
+        yellow: "#7f5800",
+        blue: "#1d62b0",
+        magenta: "#a3207f",
+        cyan: "#056f64",
+        white: "#5c5458"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (Deep Orchard)
+
+[colors.bright]
+black = '#bec4c4'
+blue = '#bbcede'
+cyan = '#b7d9cf'
+green = '#c7dbb8'
+magenta = '#d5bfd3'
+red = '#e6b8aa'
+white = '#d3d6cf'
+yellow = '#e7d2a8'
+
+[colors.cursor]
+cursor = '#e0c48d'
+text = '#14271d'
+
+[colors.normal]
+black = '#aab1b1'
+blue = '#a5bed3'
+cyan = '#a0cdc0'
+green = '#b5cfa2'
+magenta = '#c8abc5'
+red = '#dea28f'
+white = '#c5c9c0'
+yellow = '#e0c48d'
+
+[colors.primary]
+background = '#14271d'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3c4b41'
+text = '#dedcd3'

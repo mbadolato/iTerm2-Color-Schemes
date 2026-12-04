@@ -1,0 +1,41 @@
+(
+    name: "Ujima Workshop",
+    foreground: "#eeede8",
+    background: "#a84b31",
+    cursor: "#f5e8cb",
+    bright_foreground: "#eeede8",
+    dim_foreground: "#eeefef",
+
+    normal: (
+        black: "#e8eaea",
+        red: "#f9e5e1",
+        green: "#deeeda",
+        yellow: "#f5e8cb",
+        blue: "#e0ebf4",
+        magenta: "#f2e6f1",
+        cyan: "#daedea",
+        white: "#e8eae6"
+    ),
+
+    bright: (
+        black: "#eeefef",
+        red: "#faebe8",
+        green: "#e6f2e3",
+        yellow: "#f7eed7",
+        blue: "#e7f0f7",
+        magenta: "#f5ecf4",
+        cyan: "#e3f1ef",
+        white: "#eeefec"
+    ),
+
+    dim: (
+        black: "#e8eaea",
+        red: "#f9e5e1",
+        green: "#deeeda",
+        yellow: "#f5e8cb",
+        blue: "#e0ebf4",
+        magenta: "#f2e6f1",
+        cyan: "#daedea",
+        white: "#e8eae6"
+    ),
+)

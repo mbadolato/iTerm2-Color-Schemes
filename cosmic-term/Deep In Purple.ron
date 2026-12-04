@@ -1,0 +1,41 @@
+(
+    name: "Deep In Purple",
+    foreground: "#ebdff0",
+    background: "#241650",
+    cursor: "#88ccc5",
+    bright_foreground: "#ebdff0",
+    dim_foreground: "#a295c6",
+
+    normal: (
+        black: "#392968",
+        red: "#ef819b",
+        green: "#a9cb8d",
+        yellow: "#e6ba6f",
+        blue: "#a5a5f4",
+        magenta: "#d88de4",
+        cyan: "#88ccc5",
+        white: "#d1badb"
+    ),
+
+    bright: (
+        black: "#a295c6",
+        red: "#ffa8b9",
+        green: "#c6e4aa",
+        yellow: "#ffdb91",
+        blue: "#c6c1ff",
+        magenta: "#f3b0f6",
+        cyan: "#abe7df",
+        white: "#fff4ec"
+    ),
+
+    dim: (
+        black: "#392968",
+        red: "#ef819b",
+        green: "#a9cb8d",
+        yellow: "#e6ba6f",
+        blue: "#a5a5f4",
+        magenta: "#d88de4",
+        cyan: "#88ccc5",
+        white: "#d1badb"
+    ),
+)

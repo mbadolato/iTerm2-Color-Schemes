@@ -1,0 +1,33 @@
+# Colors (Tanaka — Gate of Hell)
+
+[colors.bright]
+black = '#967069'
+blue = '#c09aeb'
+cyan = '#98d1ec'
+green = '#ced447'
+magenta = '#f383bb'
+red = '#ff843f'
+white = '#fbf1dc'
+yellow = '#fad957'
+
+[colors.cursor]
+cursor = '#ff9044'
+text = '#2c0a0c'
+
+[colors.normal]
+black = '#150405'
+blue = '#9a76d4'
+cyan = '#69aed5'
+green = '#a3b738'
+magenta = '#df4e92'
+red = '#ed4b43'
+white = '#d3c0b1'
+yellow = '#f09c17'
+
+[colors.primary]
+background = '#2c0a0c'
+foreground = '#f0dec9'
+
+[colors.selection]
+background = '#6f1916'
+text = '#f0dec9'

@@ -1,0 +1,17 @@
+[meta]
+name = "Festival of Bytes"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#315c78"
+palette = [
+    "#cdd1d2", "#ebc9c5", "#c5d6b5", "#f0d08a",
+    "#bad3f2", "#d8cbe9", "#acd9de", "#ced2ca",
+    "#d9dcdd", "#f0d6d3", "#d3e0c7", "#f4dba6",
+    "#cbdef5", "#e1d7ee", "#c0e2e6", "#daddd7",
+]
+cursor = "#f0d08a"
+cursor-text = "#315c78"
+selection-background = "#54768a"
+selection-foreground = "#dedcd3"

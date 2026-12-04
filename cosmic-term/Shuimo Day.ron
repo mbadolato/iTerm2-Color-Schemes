@@ -1,0 +1,41 @@
+(
+    name: "Shuimo Day",
+    foreground: "#2a2a28",
+    background: "#f4f3ef",
+    cursor: "#b03a2e",
+    bright_foreground: "#2a2a28",
+    dim_foreground: "#615f59",
+
+    normal: (
+        black: "#adaba4",
+        red: "#b03a2e",
+        green: "#476444",
+        yellow: "#7b5f1b",
+        blue: "#3d5f7a",
+        magenta: "#6e4e6b",
+        cyan: "#2c6565",
+        white: "#6b6963"
+    ),
+
+    bright: (
+        black: "#615f59",
+        red: "#b03a2e",
+        green: "#476444",
+        yellow: "#7b5f1b",
+        blue: "#3d5f7a",
+        magenta: "#6e4e6b",
+        cyan: "#2c6565",
+        white: "#2a2a28"
+    ),
+
+    dim: (
+        black: "#adaba4",
+        red: "#b03a2e",
+        green: "#476444",
+        yellow: "#7b5f1b",
+        blue: "#3d5f7a",
+        magenta: "#6e4e6b",
+        cyan: "#2c6565",
+        white: "#6b6963"
+    ),
+)

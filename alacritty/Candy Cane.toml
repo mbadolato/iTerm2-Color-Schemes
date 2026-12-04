@@ -1,0 +1,33 @@
+# Colors (Candy Cane)
+
+[colors.bright]
+black = '#313434'
+blue = '#294668'
+cyan = '#1d4e52'
+green = '#2f4a2e'
+magenta = '#5c3d5f'
+red = '#6d2c31'
+white = '#403d3a'
+yellow = '#61431c'
+
+[colors.cursor]
+cursor = '#805825'
+text = '#fff5eb'
+
+[colors.normal]
+black = '#414444'
+blue = '#365c89'
+cyan = '#26666c'
+green = '#3e623c'
+magenta = '#79507d'
+red = '#903a41'
+white = '#54504c'
+yellow = '#805825'
+
+[colors.primary]
+background = '#fff5eb'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#365c89'
+text = '#ffffff'

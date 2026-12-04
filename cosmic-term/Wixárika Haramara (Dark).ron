@@ -1,0 +1,41 @@
+(
+    name: "Wixárika Haramara (Dark)",
+    foreground: "#c4c2c8",
+    background: "#121113",
+    cursor: "#f7d23e",
+    bright_foreground: "#c4c2c8",
+    dim_foreground: "#8c8a92",
+
+    normal: (
+        black: "#56545a",
+        red: "#f07e70",
+        green: "#8cd47e",
+        yellow: "#f2cf5a",
+        blue: "#7cb4f2",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#a09ea8"
+    ),
+
+    bright: (
+        black: "#8c8a92",
+        red: "#f07e70",
+        green: "#8cd47e",
+        yellow: "#f2cf5a",
+        blue: "#7cb4f2",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#c4c2c8"
+    ),
+
+    dim: (
+        black: "#56545a",
+        red: "#f07e70",
+        green: "#8cd47e",
+        yellow: "#f2cf5a",
+        blue: "#7cb4f2",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#a09ea8"
+    ),
+)

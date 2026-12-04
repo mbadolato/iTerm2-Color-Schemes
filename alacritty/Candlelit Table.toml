@@ -1,0 +1,33 @@
+# Colors (Candlelit Table)
+
+[colors.bright]
+black = '#c8c0b6'
+blue = '#a3c4e8'
+cyan = '#8ae2cc'
+green = '#b9e28a'
+magenta = '#ebadd6'
+red = '#ebb1b6'
+white = '#e7e1d8'
+yellow = '#e2c48a'
+
+[colors.cursor]
+cursor = '#d5ab58'
+text = '#251522'
+
+[colors.normal]
+black = '#b1a597'
+blue = '#7caade'
+cyan = '#58d5b6'
+green = '#9bd558'
+magenta = '#e28ac4'
+red = '#e39096'
+white = '#dcd4c7'
+yellow = '#d5ab58'
+
+[colors.primary]
+background = '#251522'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#7caade'
+text = '#251522'

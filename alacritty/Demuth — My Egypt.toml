@@ -1,0 +1,33 @@
+# Colors (Demuth — My Egypt)
+
+[colors.bright]
+black = '#656f77'
+blue = '#0467b9'
+cyan = '#057799'
+green = '#547904'
+magenta = '#d70e5d'
+red = '#cb3803'
+white = '#e6e3db'
+yellow = '#986303'
+
+[colors.cursor]
+cursor = '#a2401f'
+text = '#f7f3eb'
+
+[colors.normal]
+black = '#1a1b1c'
+blue = '#0075d3'
+cyan = '#068ab0'
+green = '#648b1f'
+magenta = '#d65072'
+red = '#e44919'
+white = '#b8b5ae'
+yellow = '#b07205'
+
+[colors.primary]
+background = '#f7f3eb'
+foreground = '#1a1b1c'
+
+[colors.selection]
+background = '#abddf3'
+text = '#1a1b1c'

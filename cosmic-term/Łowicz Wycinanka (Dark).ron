@@ -1,0 +1,41 @@
+(
+    name: "Łowicz Wycinanka (Dark)",
+    foreground: "#eeebe4",
+    background: "#171616",
+    cursor: "#f49a48",
+    bright_foreground: "#eeebe4",
+    dim_foreground: "#9a958c",
+
+    normal: (
+        black: "#5e5a55",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#edd660",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#b5b0a8"
+    ),
+
+    bright: (
+        black: "#9a958c",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#edd660",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#eeebe4"
+    ),
+
+    dim: (
+        black: "#5e5a55",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#edd660",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#b5b0a8"
+    ),
+)

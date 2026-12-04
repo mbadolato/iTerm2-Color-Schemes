@@ -1,0 +1,41 @@
+(
+    name: "Las Posadas Lanterns",
+    foreground: "#dedcd3",
+    background: "#63342a",
+    cursor: "#e9ca88",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#bec4c4",
+
+    normal: (
+        black: "#aab1b1",
+        red: "#dea094",
+        green: "#aec9a1",
+        yellow: "#e9ca88",
+        blue: "#a6c3e1",
+        magenta: "#cdaad3",
+        cyan: "#9ccdc8",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#bec4c4",
+        red: "#e6b7ae",
+        green: "#c1d6b8",
+        yellow: "#eed7a5",
+        blue: "#bbd1e8",
+        magenta: "#d9bede",
+        cyan: "#b4d9d5",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#aab1b1",
+        red: "#dea094",
+        green: "#aec9a1",
+        yellow: "#e9ca88",
+        blue: "#a6c3e1",
+        magenta: "#cdaad3",
+        cyan: "#9ccdc8",
+        white: "#c5c9c0"
+    ),
+)

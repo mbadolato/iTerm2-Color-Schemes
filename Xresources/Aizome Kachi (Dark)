@@ -1,0 +1,43 @@
+!
+! Aizome Kachi (Dark)
+!
+*.foreground:  #a3bed6
+*.background:  #0b1421
+*.cursorColor: #e9f2f7
+!
+! Black
+*.color0:      #445160
+*.color8:      #7d8fa2
+!
+! Red
+*.color1:      #e66e68
+*.color9:      #e66e68
+!
+! Green
+*.color2:      #73bb83
+*.color10:     #73bb83
+!
+! Yellow
+*.color3:      #dcba5c
+*.color11:     #dcba5c
+!
+! Blue
+*.color4:      #73a9e1
+*.color12:     #73a9e1
+!
+! Magenta
+*.color5:      #cc8bc5
+*.color13:     #cc8bc5
+!
+! Cyan
+*.color6:      #60bfc4
+*.color14:     #60bfc4
+!
+! White
+*.color7:      #788fa7
+*.color15:     #a3bed6
+!
+! Bold, Italic, Underline
+*.colorBD:     #a3bed6
+!*.colorIT:
+*.colorUL:     #75bfc8

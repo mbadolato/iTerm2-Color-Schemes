@@ -1,0 +1,18 @@
+[meta]
+name = "Gujarat Rann (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#1e2226"
+background = "#f5f7f8"
+palette = [
+    "#a2abb2", "#b0202a", "#2e7a1e", "#7a5800",
+    "#1a5fa8", "#b0206a", "#00756e", "#525a62",
+    "#56616b", "#b0202a", "#2e7a1e", "#7a5800",
+    "#1a5fa8", "#b0206a", "#00756e", "#1e2226",
+]
+cursor = "#b0202a"
+cursor-text = "#f5f7f8"
+selection-background = "#f7dce8"
+selection-foreground = "#1e2226"

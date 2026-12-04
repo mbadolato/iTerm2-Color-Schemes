@@ -1,0 +1,41 @@
+(
+    name: "Tanaka — Electric Dress",
+    foreground: "#eeebdf",
+    background: "#0e0f14",
+    cursor: "#fb4b19",
+    bright_foreground: "#eeebdf",
+    dim_foreground: "#73747c",
+
+    normal: (
+        black: "#050608",
+        red: "#ff2e30",
+        green: "#36b92b",
+        yellow: "#fca601",
+        blue: "#4475f6",
+        magenta: "#fb3a7f",
+        cyan: "#03c3c3",
+        white: "#cdcac3"
+    ),
+
+    bright: (
+        black: "#73747c",
+        red: "#fe7802",
+        green: "#6de850",
+        yellow: "#fdf708",
+        blue: "#6d9ffe",
+        magenta: "#a670f3",
+        cyan: "#60eae2",
+        white: "#f7f5ec"
+    ),
+
+    dim: (
+        black: "#050608",
+        red: "#ff2e30",
+        green: "#36b92b",
+        yellow: "#fca601",
+        blue: "#4475f6",
+        magenta: "#fb3a7f",
+        cyan: "#03c3c3",
+        white: "#cdcac3"
+    ),
+)

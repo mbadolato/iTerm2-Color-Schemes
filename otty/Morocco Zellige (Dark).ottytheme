@@ -1,0 +1,18 @@
+[meta]
+name = "Morocco Zellige (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#f1f0e3"
+background = "#0a4036"
+palette = [
+    "#5e9a89", "#ffa48c", "#9eeba8", "#ffe27a",
+    "#93b8ff", "#f5a3d0", "#6ee3da", "#b5d8cd",
+    "#97cdbe", "#ffa48c", "#9eeba8", "#ffe27a",
+    "#93b8ff", "#f5a3d0", "#6ee3da", "#f1f0e3",
+]
+cursor = "#ffe27a"
+cursor-text = "#0a4036"
+selection-background = "#35466e"
+selection-foreground = "#f1f0e3"

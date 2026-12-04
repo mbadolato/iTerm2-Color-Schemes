@@ -1,0 +1,41 @@
+(
+    name: "Gravy",
+    foreground: "#f8ead5",
+    background: "#35251c",
+    cursor: "#cfa65e",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#98908b",
+
+    normal: (
+        black: "#4b3d35",
+        red: "#d27967",
+        green: "#a0cf5e",
+        yellow: "#cfa65e",
+        blue: "#5e9acf",
+        magenta: "#d470aa",
+        cyan: "#5ecfa9",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#98908b",
+        red: "#e0a195",
+        green: "#bddd8e",
+        yellow: "#ddc18e",
+        blue: "#8eb8dd",
+        magenta: "#e19bc4",
+        cyan: "#8eddc3",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#4b3d35",
+        red: "#d27967",
+        green: "#a0cf5e",
+        yellow: "#cfa65e",
+        blue: "#5e9acf",
+        magenta: "#d470aa",
+        cyan: "#5ecfa9",
+        white: "#dcd4c7"
+    ),
+)

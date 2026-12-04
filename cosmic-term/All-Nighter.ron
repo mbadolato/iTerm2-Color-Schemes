@@ -1,0 +1,41 @@
+(
+    name: "All-Nighter",
+    foreground: "#cbc7bd",
+    background: "#1e1c24",
+    cursor: "#94b8b2",
+    bright_foreground: "#cbc7bd",
+    dim_foreground: "#918a9a",
+
+    normal: (
+        black: "#302d38",
+        red: "#cc9293",
+        green: "#a2b693",
+        yellow: "#c8ad82",
+        blue: "#9daaca",
+        magenta: "#b6a0c5",
+        cyan: "#94b8b2",
+        white: "#bab8b2"
+    ),
+
+    bright: (
+        black: "#918a9a",
+        red: "#e0acab",
+        green: "#b9caa9",
+        yellow: "#ddc49b",
+        blue: "#b6c1df",
+        magenta: "#ccb8d8",
+        cyan: "#afcfc8",
+        white: "#e4dfd3"
+    ),
+
+    dim: (
+        black: "#302d38",
+        red: "#cc9293",
+        green: "#a2b693",
+        yellow: "#c8ad82",
+        blue: "#9daaca",
+        magenta: "#b6a0c5",
+        cyan: "#94b8b2",
+        white: "#bab8b2"
+    ),
+)

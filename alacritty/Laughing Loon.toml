@@ -1,0 +1,33 @@
+# Colors (Laughing Loon)
+
+[colors.bright]
+black = '#848b86'
+blue = '#baced9'
+cyan = '#afd4cd'
+green = '#c2d5aa'
+magenta = '#d0bdd1'
+red = '#e3b2a8'
+white = '#dbe0d5'
+yellow = '#e5d5ad'
+
+[colors.cursor]
+cursor = '#dcc58f'
+text = '#0b250b'
+
+[colors.normal]
+black = '#142017'
+blue = '#a0bccb'
+cyan = '#91c4bb'
+green = '#abc68b'
+magenta = '#bea5c0'
+red = '#d89588'
+white = '#cdd5c5'
+yellow = '#dcc58f'
+
+[colors.primary]
+background = '#0b250b'
+foreground = '#efeadd'
+
+[colors.selection]
+background = '#394c35'
+text = '#efeadd'

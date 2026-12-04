@@ -25,22 +25,22 @@ else
 fi
 
 # 16 color space
-put_template 0  "24/29/2f"
+put_template 0  "1f/23/28"
 put_template 1  "cf/22/2e"
 put_template 2  "11/63/29"
 put_template 3  "4d/2d/00"
 put_template 4  "09/69/da"
 put_template 5  "82/50/df"
 put_template 6  "1b/7c/83"
-put_template 7  "6e/77/81"
-put_template 8  "57/60/6a"
+put_template 7  "59/63/6e"
+put_template 8  "39/3f/46"
 put_template 9  "a4/0e/26"
 put_template 10 "1a/7f/37"
 put_template 11 "63/3c/01"
 put_template 12 "21/8b/ff"
 put_template 13 "a4/75/f9"
 put_template 14 "31/92/aa"
-put_template 15 "8c/95/9f"
+put_template 15 "81/8b/98"
 
 color_foreground="1f/23/28"
 color_background="ff/ff/ff"

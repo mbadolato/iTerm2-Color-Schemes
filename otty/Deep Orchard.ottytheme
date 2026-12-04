@@ -1,0 +1,17 @@
+[meta]
+name = "Deep Orchard"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#14271d"
+palette = [
+    "#aab1b1", "#dea28f", "#b5cfa2", "#e0c48d",
+    "#a5bed3", "#c8abc5", "#a0cdc0", "#c5c9c0",
+    "#bec4c4", "#e6b8aa", "#c7dbb8", "#e7d2a8",
+    "#bbcede", "#d5bfd3", "#b7d9cf", "#d3d6cf",
+]
+cursor = "#e0c48d"
+cursor-text = "#14271d"
+selection-background = "#3c4b41"
+selection-foreground = "#dedcd3"

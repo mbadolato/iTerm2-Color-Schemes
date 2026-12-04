@@ -1,0 +1,33 @@
+# Colors (The Three Musketeers)
+
+[colors.bright]
+black = '#a4a5a8'
+blue = '#bfd5f7'
+cyan = '#aae1d7'
+green = '#cce5a4'
+magenta = '#e9beec'
+red = '#f6b6ba'
+white = '#e7dfd5'
+yellow = '#f6da9f'
+
+[colors.cursor]
+cursor = '#e1a6e5'
+text = '#632335'
+
+[colors.normal]
+black = '#1f2027'
+blue = '#a8c5f4'
+cyan = '#8bd6c8'
+green = '#b9db82'
+magenta = '#e1a6e5'
+red = '#f39ba1'
+white = '#ded3c6'
+yellow = '#f3cc7b'
+
+[colors.primary]
+background = '#632335'
+foreground = '#fff3d9'
+
+[colors.selection]
+background = '#f3cc7b'
+text = '#632335'

@@ -1,0 +1,41 @@
+(
+    name: "KIZZ",
+    foreground: "#eeebdd",
+    background: "#141412",
+    cursor: "#e9685b",
+    bright_foreground: "#eeebdd",
+    dim_foreground: "#77736f",
+
+    normal: (
+        black: "#292723",
+        red: "#e9685b",
+        green: "#91b85c",
+        yellow: "#c6aa75",
+        blue: "#8babc0",
+        magenta: "#b59bbc",
+        cyan: "#93b9ae",
+        white: "#d4d1c8"
+    ),
+
+    bright: (
+        black: "#77736f",
+        red: "#ff8373",
+        green: "#a9cf73",
+        yellow: "#e2c490",
+        blue: "#a5c4da",
+        magenta: "#cfb2d4",
+        cyan: "#b0d5c9",
+        white: "#faf7ec"
+    ),
+
+    dim: (
+        black: "#292723",
+        red: "#e9685b",
+        green: "#91b85c",
+        yellow: "#c6aa75",
+        blue: "#8babc0",
+        magenta: "#b59bbc",
+        cyan: "#93b9ae",
+        white: "#d4d1c8"
+    ),
+)

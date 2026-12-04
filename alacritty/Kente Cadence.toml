@@ -1,0 +1,33 @@
+# Colors (Kente Cadence)
+
+[colors.bright]
+black = '#a9acac'
+blue = '#b4cee5'
+cyan = '#abd7d0'
+green = '#beddb6'
+magenta = '#dab8d7'
+red = '#ecb2a7'
+white = '#d3d6cf'
+yellow = '#ebd196'
+
+[colors.cursor]
+cursor = '#e5c275'
+text = '#58314f'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#9cbedd'
+cyan = '#91cbc1'
+green = '#a9d29f'
+magenta = '#cea2cb'
+red = '#e69a8b'
+white = '#c5c9c0'
+yellow = '#e5c275'
+
+[colors.primary]
+background = '#58314f'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#735369'
+text = '#dedcd3'

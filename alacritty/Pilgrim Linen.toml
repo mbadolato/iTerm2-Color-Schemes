@@ -1,0 +1,33 @@
+# Colors (Pilgrim Linen)
+
+[colors.bright]
+black = '#3d362e'
+blue = '#1d325f'
+cyan = '#1b594a'
+green = '#2b5a1b'
+magenta = '#5f1d53'
+red = '#5f1d27'
+white = '#473d2c'
+yellow = '#5b431c'
+
+[colors.cursor]
+cursor = '#795925'
+text = '#f4efe1'
+
+[colors.normal]
+black = '#51483d'
+blue = '#26437e'
+cyan = '#247762'
+green = '#397824'
+magenta = '#7e266f'
+red = '#7e2634'
+white = '#5e513b'
+yellow = '#795925'
+
+[colors.primary]
+background = '#f4efe1'
+foreground = '#30251f'
+
+[colors.selection]
+background = '#26437e'
+text = '#f4efe1'

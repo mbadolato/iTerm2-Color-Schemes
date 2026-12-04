@@ -1,0 +1,41 @@
+(
+    name: "Pelton — Orbits",
+    foreground: "#d3d2e6",
+    background: "#020c18",
+    cursor: "#eee180",
+    bright_foreground: "#d3d2e6",
+    dim_foreground: "#6f6b85",
+
+    normal: (
+        black: "#122237",
+        red: "#e65d76",
+        green: "#4fb772",
+        yellow: "#e4a429",
+        blue: "#517df4",
+        magenta: "#ac7cec",
+        cyan: "#33c6d9",
+        white: "#d1cee4"
+    ),
+
+    bright: (
+        black: "#6f6b85",
+        red: "#fa919a",
+        green: "#82d79a",
+        yellow: "#eee180",
+        blue: "#8bacfa",
+        magenta: "#cca7fa",
+        cyan: "#85e2ed",
+        white: "#f5f2e2"
+    ),
+
+    dim: (
+        black: "#122237",
+        red: "#e65d76",
+        green: "#4fb772",
+        yellow: "#e4a429",
+        blue: "#517df4",
+        magenta: "#ac7cec",
+        cyan: "#33c6d9",
+        white: "#d1cee4"
+    ),
+)

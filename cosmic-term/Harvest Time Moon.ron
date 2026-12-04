@@ -1,0 +1,41 @@
+(
+    name: "Harvest Time Moon",
+    foreground: "#f8ead5",
+    background: "#17142b",
+    cursor: "#cfad5e",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c6beb4",
+
+    normal: (
+        black: "#aea294",
+        red: "#d79477",
+        green: "#a0cf5e",
+        yellow: "#cfad5e",
+        blue: "#86a5db",
+        magenta: "#db87d4",
+        cyan: "#5ecfb8",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c6beb4",
+        red: "#e3b4a0",
+        green: "#bddd8e",
+        yellow: "#ddc68e",
+        blue: "#aac0e6",
+        magenta: "#e6abe1",
+        cyan: "#8eddcd",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#aea294",
+        red: "#d79477",
+        green: "#a0cf5e",
+        yellow: "#cfad5e",
+        blue: "#86a5db",
+        magenta: "#db87d4",
+        cyan: "#5ecfb8",
+        white: "#dcd4c7"
+    ),
+)

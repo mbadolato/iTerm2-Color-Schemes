@@ -1,0 +1,17 @@
+[meta]
+name = "First Frost"
+mode = "light"
+
+[terminal]
+foreground = "#30251f"
+background = "#edf5f4"
+palette = [
+    "#51483d", "#832131", "#235d18", "#694c1b",
+    "#214983", "#832183", "#175b50", "#5c4f3a",
+    "#3d362e", "#621925", "#1a4612", "#4f3914",
+    "#193762", "#621962", "#11443c", "#453b2c",
+]
+cursor = "#694c1b"
+cursor-text = "#edf5f4"
+selection-background = "#214983"
+selection-foreground = "#edf5f4"

@@ -1,0 +1,41 @@
+(
+    name: "Monet — Plein Soleil",
+    foreground: "#3d3f2e",
+    background: "#ebe9dc",
+    cursor: "#c44a21",
+    bright_foreground: "#3d3f2e",
+    dim_foreground: "#646554",
+
+    normal: (
+        black: "#2e2f22",
+        red: "#ad411c",
+        green: "#556930",
+        yellow: "#9d7b2a",
+        blue: "#3b6692",
+        magenta: "#8e4c5c",
+        cyan: "#387076",
+        white: "#adab9e"
+    ),
+
+    bright: (
+        black: "#646554",
+        red: "#cc572a",
+        green: "#798848",
+        yellow: "#bfa14c",
+        blue: "#5985aa",
+        magenta: "#ae6979",
+        cyan: "#5d9096",
+        white: "#f7f5ec"
+    ),
+
+    dim: (
+        black: "#2e2f22",
+        red: "#ad411c",
+        green: "#556930",
+        yellow: "#9d7b2a",
+        blue: "#3b6692",
+        magenta: "#8e4c5c",
+        cyan: "#387076",
+        white: "#adab9e"
+    ),
+)

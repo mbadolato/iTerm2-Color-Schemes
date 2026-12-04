@@ -1,0 +1,43 @@
+!
+! Morocco Zellige (Dark)
+!
+*.foreground:  #f1f0e3
+*.background:  #0a4036
+*.cursorColor: #ffe27a
+!
+! Black
+*.color0:      #5e9a89
+*.color8:      #97cdbe
+!
+! Red
+*.color1:      #ffa48c
+*.color9:      #ffa48c
+!
+! Green
+*.color2:      #9eeba8
+*.color10:     #9eeba8
+!
+! Yellow
+*.color3:      #ffe27a
+*.color11:     #ffe27a
+!
+! Blue
+*.color4:      #93b8ff
+*.color12:     #93b8ff
+!
+! Magenta
+*.color5:      #f5a3d0
+*.color13:     #f5a3d0
+!
+! Cyan
+*.color6:      #6ee3da
+*.color14:     #6ee3da
+!
+! White
+*.color7:      #b5d8cd
+*.color15:     #f1f0e3
+!
+! Bold, Italic, Underline
+*.colorBD:     #f1f0e3
+!*.colorIT:
+*.colorUL:     #8fc6ff

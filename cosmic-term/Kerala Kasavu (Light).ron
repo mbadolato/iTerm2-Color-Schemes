@@ -1,0 +1,41 @@
+(
+    name: "Kerala Kasavu (Light)",
+    foreground: "#1f2420",
+    background: "#f9f5e8",
+    cursor: "#b0203a",
+    bright_foreground: "#1f2420",
+    dim_foreground: "#5a615a",
+
+    normal: (
+        black: "#a5a797",
+        red: "#b0203a",
+        green: "#3a791e",
+        yellow: "#7a5a00",
+        blue: "#1060a8",
+        magenta: "#9c3a8a",
+        cyan: "#007876",
+        white: "#565c56"
+    ),
+
+    bright: (
+        black: "#5a615a",
+        red: "#b0203a",
+        green: "#3a791e",
+        yellow: "#7a5a00",
+        blue: "#1060a8",
+        magenta: "#9c3a8a",
+        cyan: "#007876",
+        white: "#1f2420"
+    ),
+
+    dim: (
+        black: "#a5a797",
+        red: "#b0203a",
+        green: "#3a791e",
+        yellow: "#7a5a00",
+        blue: "#1060a8",
+        magenta: "#9c3a8a",
+        cyan: "#007876",
+        white: "#565c56"
+    ),
+)

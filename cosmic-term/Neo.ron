@@ -1,0 +1,41 @@
+(
+    name: "Neo",
+    foreground: "#dedcd3",
+    background: "#0a100e",
+    cursor: "#76e596",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#acb3b4",
+
+    normal: (
+        black: "#929b9c",
+        red: "#ed9290",
+        green: "#76e596",
+        yellow: "#d9d88a",
+        blue: "#8dbfd5",
+        magenta: "#bea5cf",
+        cyan: "#77d6bf",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#acb3b4",
+        red: "#f1acab",
+        green: "#97ebaf",
+        yellow: "#e2e1a6",
+        blue: "#a8cedf",
+        magenta: "#cebbdb",
+        cyan: "#98e0ce",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#929b9c",
+        red: "#ed9290",
+        green: "#76e596",
+        yellow: "#d9d88a",
+        blue: "#8dbfd5",
+        magenta: "#bea5cf",
+        cyan: "#77d6bf",
+        white: "#c5c9c0"
+    ),
+)

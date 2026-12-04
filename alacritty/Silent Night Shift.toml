@@ -1,0 +1,33 @@
+# Colors (Silent Night Shift)
+
+[colors.bright]
+black = '#b9bfc0'
+blue = '#b3cee8'
+cyan = '#b4ded7'
+green = '#bddabb'
+magenta = '#e0c1de'
+red = '#eeacae'
+white = '#d3d6cf'
+yellow = '#efd09e'
+
+[colors.cursor]
+cursor = '#eac17f'
+text = '#101d38'
+
+[colors.normal]
+black = '#a3abac'
+blue = '#9bbee1'
+cyan = '#9cd4cb'
+green = '#a8cea6'
+magenta = '#d6add3'
+red = '#e89295'
+white = '#c5c9c0'
+yellow = '#eac17f'
+
+[colors.primary]
+background = '#101d38'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#394357'
+text = '#dedcd3'

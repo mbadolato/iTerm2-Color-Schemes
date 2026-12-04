@@ -1,0 +1,41 @@
+(
+    name: "Pelton — Winter",
+    foreground: "#383e58",
+    background: "#f0ebfc",
+    cursor: "#ab54a3",
+    bright_foreground: "#383e58",
+    dim_foreground: "#7a7f96",
+
+    normal: (
+        black: "#40465e",
+        red: "#ae3e2e",
+        green: "#187760",
+        yellow: "#8e6115",
+        blue: "#3262ac",
+        magenta: "#9a3e92",
+        cyan: "#187482",
+        white: "#bdacaa"
+    ),
+
+    bright: (
+        black: "#7a7f96",
+        red: "#91281a",
+        green: "#11604d",
+        yellow: "#75500f",
+        blue: "#1e4b8f",
+        magenta: "#7f2978",
+        cyan: "#115d68",
+        white: "#f9f7fd"
+    ),
+
+    dim: (
+        black: "#40465e",
+        red: "#ae3e2e",
+        green: "#187760",
+        yellow: "#8e6115",
+        blue: "#3262ac",
+        magenta: "#9a3e92",
+        cyan: "#187482",
+        white: "#bdacaa"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Cranberry Sauce",
+    foreground: "#f8ead5",
+    background: "#50112f",
+    cursor: "#c99f64",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#aa8b9a",
+
+    normal: (
+        black: "#632b46",
+        red: "#d17a88",
+        green: "#8ec964",
+        yellow: "#c99f64",
+        blue: "#7493cf",
+        magenta: "#cf74b8",
+        cyan: "#64c9b0",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#aa8b9a",
+        red: "#dfa2ac",
+        green: "#b0d993",
+        yellow: "#d9bc93",
+        blue: "#9eb3dd",
+        magenta: "#dd9ecd",
+        cyan: "#93d9c8",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#632b46",
+        red: "#d17a88",
+        green: "#8ec964",
+        yellow: "#c99f64",
+        blue: "#7493cf",
+        magenta: "#cf74b8",
+        cyan: "#64c9b0",
+        white: "#dcd4c7"
+    ),
+)

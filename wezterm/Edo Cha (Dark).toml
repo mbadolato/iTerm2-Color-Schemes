@@ -1,0 +1,12 @@
+# Edo Cha (Dark)
+[colors]
+foreground = "#c2bdb5"
+background = "#191410"
+cursor_bg = "#e8605b"
+cursor_border = "#e8605b"
+cursor_fg = "#191410"
+selection_bg = "#2a3741"
+selection_fg = "#c2bdb5"
+
+ansi = ["#57514c","#e66e68","#7aba7c","#dcba5c","#73abda","#c88ec3","#6cbec2","#97918a"]
+brights = ["#938d86","#e66e68","#7aba7c","#dcba5c","#73abda","#c88ec3","#6cbec2","#c2bdb5"]

@@ -1,0 +1,41 @@
+(
+    name: "Aizome Kamenozoki (Light)",
+    foreground: "#213651",
+    background: "#e7f2f7",
+    cursor: "#111f37",
+    bright_foreground: "#213651",
+    dim_foreground: "#4b5e73",
+
+    normal: (
+        black: "#97a7b3",
+        red: "#ac3031",
+        green: "#246e3a",
+        yellow: "#7d5e07",
+        blue: "#255691",
+        magenta: "#793974",
+        cyan: "#086a73",
+        white: "#596b7c"
+    ),
+
+    bright: (
+        black: "#4b5e73",
+        red: "#ac3031",
+        green: "#246e3a",
+        yellow: "#7d5e07",
+        blue: "#255691",
+        magenta: "#793974",
+        cyan: "#086a73",
+        white: "#213651"
+    ),
+
+    dim: (
+        black: "#97a7b3",
+        red: "#ac3031",
+        green: "#246e3a",
+        yellow: "#7d5e07",
+        blue: "#255691",
+        magenta: "#793974",
+        cyan: "#086a73",
+        white: "#596b7c"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (Blue Ribbon Turkey)
+
+[colors.bright]
+black = '#c7bfb6'
+blue = '#a0bbe2'
+cyan = '#91decb'
+green = '#c4e29c'
+magenta = '#e29cd0'
+red = '#e4bba6'
+white = '#e7e1d8'
+yellow = '#e2ca9c'
+
+[colors.cursor]
+cursor = '#d5b371'
+text = '#172c46'
+
+[colors.normal]
+black = '#afa396'
+blue = '#779ed6'
+cyan = '#62d0b5'
+green = '#abd571'
+magenta = '#d571bc'
+red = '#d99e80'
+white = '#dcd4c7'
+yellow = '#d5b371'
+
+[colors.primary]
+background = '#172c46'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#779ed6'
+text = '#172c46'

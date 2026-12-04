@@ -1,0 +1,33 @@
+# Colors (Pelton — Ahmi in Egypt)
+
+[colors.bright]
+black = '#434784'
+blue = '#8bb5fa'
+cyan = '#74d3d8'
+green = '#6bd2a8'
+magenta = '#dd92f4'
+red = '#fa8d87'
+white = '#f6f1e7'
+yellow = '#fccc72'
+
+[colors.cursor]
+cursor = '#eec865'
+text = '#12163b'
+
+[colors.normal]
+black = '#1d1f48'
+blue = '#578ef8'
+cyan = '#2bb3b7'
+green = '#37b085'
+magenta = '#c372db'
+red = '#f44f5d'
+white = '#e2d6c2'
+yellow = '#e9a129'
+
+[colors.primary]
+background = '#12163b'
+foreground = '#eec865'
+
+[colors.selection]
+background = '#303166'
+text = '#eec865'

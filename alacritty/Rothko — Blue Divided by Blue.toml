@@ -1,0 +1,33 @@
+# Colors (Rothko — Blue Divided by Blue)
+
+[colors.bright]
+black = '#9abac7'
+blue = '#accdef'
+cyan = '#c2e3ea'
+green = '#aadedd'
+magenta = '#c9d6ee'
+red = '#a5d1e5'
+white = '#f4fcfe'
+yellow = '#e5f6f8'
+
+[colors.cursor]
+cursor = '#b5e7fe'
+text = '#1b647b'
+
+[colors.normal]
+black = '#003c4d'
+blue = '#8cc3fc'
+cyan = '#a4dce8'
+green = '#7bdad9'
+magenta = '#b5cbf3'
+red = '#7dcaeb'
+white = '#d0e2e6'
+yellow = '#d7f3f6'
+
+[colors.primary]
+background = '#1b647b'
+foreground = '#e4f1f5'
+
+[colors.selection]
+background = '#003f50'
+text = '#e4f1f5'

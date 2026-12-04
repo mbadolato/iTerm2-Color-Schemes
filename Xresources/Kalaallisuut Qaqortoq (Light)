@@ -1,0 +1,43 @@
+!
+! Kalaallisuut Qaqortoq (Light)
+!
+*.foreground:  #43474e
+*.background:  #f3f3f0
+*.cursorColor: #b0222c
+!
+! Black
+*.color0:      #acada8
+*.color8:      #5a5e64
+!
+! Red
+*.color1:      #a3201e
+*.color9:      #a3201e
+!
+! Green
+*.color2:      #2d6b26
+*.color10:     #2d6b26
+!
+! Yellow
+*.color3:      #7a5800
+*.color11:     #7a5800
+!
+! Blue
+*.color4:      #1f55a8
+*.color12:     #1f55a8
+!
+! Magenta
+*.color5:      #8e2a90
+*.color13:     #8e2a90
+!
+! Cyan
+*.color6:      #0a6a78
+*.color14:     #0a6a78
+!
+! White
+*.color7:      #5c6066
+*.color15:     #43474e
+!
+! Bold, Italic, Underline
+*.colorBD:     #43474e
+!*.colorIT:
+*.colorUL:     #1f55a8

@@ -1,0 +1,41 @@
+(
+    name: "Maramureș Zadie (Dark)",
+    foreground: "#c2bcb0",
+    background: "#141312",
+    cursor: "#ebaa4c",
+    bright_foreground: "#c2bcb0",
+    dim_foreground: "#958f85",
+
+    normal: (
+        black: "#56524c",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#9f988e"
+    ),
+
+    bright: (
+        black: "#958f85",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#c2bcb0"
+    ),
+
+    dim: (
+        black: "#56524c",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#9f988e"
+    ),
+)

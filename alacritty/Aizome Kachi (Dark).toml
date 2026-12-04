@@ -1,0 +1,33 @@
+# Colors (Aizome Kachi (Dark))
+
+[colors.bright]
+black = '#7d8fa2'
+blue = '#73a9e1'
+cyan = '#60bfc4'
+green = '#73bb83'
+magenta = '#cc8bc5'
+red = '#e66e68'
+white = '#a3bed6'
+yellow = '#dcba5c'
+
+[colors.cursor]
+cursor = '#e9f2f7'
+text = '#0b1421'
+
+[colors.normal]
+black = '#445160'
+blue = '#73a9e1'
+cyan = '#60bfc4'
+green = '#73bb83'
+magenta = '#cc8bc5'
+red = '#e66e68'
+white = '#788fa7'
+yellow = '#dcba5c'
+
+[colors.primary]
+background = '#0b1421'
+foreground = '#a3bed6'
+
+[colors.selection]
+background = '#1f344e'
+text = '#a3bed6'

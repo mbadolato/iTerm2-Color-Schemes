@@ -1,0 +1,17 @@
+[meta]
+name = "Clearsight Light"
+mode = "light"
+
+[terminal]
+foreground = "#232933"
+background = "#f2f0eb"
+palette = [
+    "#232933", "#a42643", "#006f57", "#876200",
+    "#006eac", "#613883", "#006a56", "#737b87",
+    "#737b87", "#900a33", "#005c48", "#725200",
+    "#005c91", "#502771", "#005746", "#4f5661",
+]
+cursor = "#0465af"
+cursor-text = "#f2f0eb"
+selection-background = "#d4dfe8"
+selection-foreground = "#232933"

@@ -1,0 +1,43 @@
+!
+! Łowicz Wycinanka (Dark)
+!
+*.foreground:  #eeebe4
+*.background:  #171616
+*.cursorColor: #f49a48
+!
+! Black
+*.color0:      #5e5a55
+*.color8:      #9a958c
+!
+! Red
+*.color1:      #f07e70
+*.color9:      #f07e70
+!
+! Green
+*.color2:      #95d27e
+*.color10:     #95d27e
+!
+! Yellow
+*.color3:      #edd660
+*.color11:     #edd660
+!
+! Blue
+*.color4:      #7fb0f5
+*.color12:     #7fb0f5
+!
+! Magenta
+*.color5:      #d795d8
+*.color13:     #d795d8
+!
+! Cyan
+*.color6:      #6dcfd8
+*.color14:     #6dcfd8
+!
+! White
+*.color7:      #b5b0a8
+*.color15:     #eeebe4
+!
+! Bold, Italic, Underline
+*.colorBD:     #eeebe4
+!*.colorIT:
+*.colorUL:     #80bef5

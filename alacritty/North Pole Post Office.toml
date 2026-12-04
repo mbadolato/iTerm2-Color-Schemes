@@ -1,0 +1,33 @@
+# Colors (North Pole Post Office)
+
+[colors.bright]
+black = '#313434'
+blue = '#294668'
+cyan = '#1c4b50'
+green = '#2f4a2e'
+magenta = '#593b5c'
+red = '#732e34'
+white = '#403d3a'
+yellow = '#5c3f1b'
+
+[colors.cursor]
+cursor = '#795323'
+text = '#bfdcd7'
+
+[colors.normal]
+black = '#414444'
+blue = '#365c89'
+cyan = '#256369'
+green = '#3e623c'
+magenta = '#754d79'
+red = '#973d44'
+white = '#54504c'
+yellow = '#795323'
+
+[colors.primary]
+background = '#bfdcd7'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#365c89'
+text = '#ffffff'

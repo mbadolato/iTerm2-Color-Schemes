@@ -1,0 +1,33 @@
+# Colors (Rajasthan Pink City (Light))
+
+[colors.bright]
+black = '#615256'
+blue = '#1d62b0'
+cyan = '#056f64'
+green = '#337012'
+magenta = '#a3207f'
+red = '#b3203f'
+white = '#2a2026'
+yellow = '#7f5800'
+
+[colors.cursor]
+cursor = '#aa4300'
+text = '#f6e6df'
+
+[colors.normal]
+black = '#ab9594'
+blue = '#1d62b0'
+cyan = '#056f64'
+green = '#337012'
+magenta = '#a3207f'
+red = '#b3203f'
+white = '#5c5458'
+yellow = '#7f5800'
+
+[colors.primary]
+background = '#f6e6df'
+foreground = '#2a2026'
+
+[colors.selection]
+background = '#cfe0f2'
+text = '#2a2026'

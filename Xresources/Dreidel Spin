@@ -1,0 +1,43 @@
+!
+! Dreidel Spin
+!
+*.foreground:  #dedcd3
+*.background:  #29487b
+*.cursorColor: #f7e4bd
+!
+! Black
+*.color0:      #d5d8d9
+*.color8:      #dfe1e2
+!
+! Red
+*.color1:      #efd3cf
+*.color9:      #f3dedb
+!
+! Green
+*.color2:      #d8e3cd
+*.color10:     #e1ead9
+!
+! Yellow
+*.color3:      #f7e4bd
+*.color11:     #f9eacd
+!
+! Blue
+*.color4:      #b0ccf1
+*.color12:     #c3d8f4
+!
+! Magenta
+*.color5:      #d3c6e7
+*.color13:     #ded4ed
+!
+! Cyan
+*.color6:      #b5dde1
+*.color14:     #c7e5e8
+!
+! White
+*.color7:      #d8dbd5
+*.color15:     #e1e4df
+!
+! Bold, Italic, Underline
+*.colorBD:     #e1e4df
+!*.colorIT:
+!*.colorUL:

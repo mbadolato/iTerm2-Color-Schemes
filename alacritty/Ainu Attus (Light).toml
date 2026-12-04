@@ -1,0 +1,33 @@
+# Colors (Ainu Attus (Light))
+
+[colors.bright]
+black = '#57575d'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#34384a'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#b0281c'
+text = '#eee6d4'
+
+[colors.normal]
+black = '#a8a08e'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#55576a'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#eee6d4'
+foreground = '#34384a'
+
+[colors.selection]
+background = '#d0d5e4'
+text = '#34384a'

@@ -1,0 +1,18 @@
+[meta]
+name = "Kerala Backwaters (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#f0eadb"
+background = "#0f2219"
+palette = [
+    "#55655b", "#f27560", "#a8d67a", "#edcb5e",
+    "#6cb8f5", "#ec8eba", "#4fd1cc", "#b0b6ae",
+    "#8b988c", "#f27560", "#a8d67a", "#edcb5e",
+    "#6cb8f5", "#ec8eba", "#4fd1cc", "#f0eadb",
+]
+cursor = "#e3b84a"
+cursor-text = "#0f2219"
+selection-background = "#26443a"
+selection-foreground = "#f0eadb"

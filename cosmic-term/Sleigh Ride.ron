@@ -1,0 +1,41 @@
+(
+    name: "Sleigh Ride",
+    foreground: "#dedcd3",
+    background: "#142f48",
+    cursor: "#f0cf83",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c8cdcd",
+
+    normal: (
+        black: "#b7bdbd",
+        red: "#f2a8ae",
+        green: "#b1d49f",
+        yellow: "#f0cf83",
+        blue: "#a6c9eb",
+        magenta: "#dcabe1",
+        cyan: "#98d5ca",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c8cdcd",
+        red: "#f5bdc1",
+        green: "#c4deb6",
+        yellow: "#f4dba1",
+        blue: "#bbd6f0",
+        magenta: "#e4bfe8",
+        cyan: "#b1dfd7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#b7bdbd",
+        red: "#f2a8ae",
+        green: "#b1d49f",
+        yellow: "#f0cf83",
+        blue: "#a6c9eb",
+        magenta: "#dcabe1",
+        cyan: "#98d5ca",
+        white: "#c5c9c0"
+    ),
+)

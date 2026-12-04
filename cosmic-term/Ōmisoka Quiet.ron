@@ -1,0 +1,41 @@
+(
+    name: "Ōmisoka Quiet",
+    foreground: "#dedcd3",
+    background: "#252f39",
+    cursor: "#e9ca88",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c9cece",
+
+    normal: (
+        black: "#b8bebe",
+        red: "#e4b0a6",
+        green: "#aec9a1",
+        yellow: "#e9ca88",
+        blue: "#a6c3e1",
+        magenta: "#d2b2d7",
+        cyan: "#9ccdc8",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c9cece",
+        red: "#eac3bb",
+        green: "#c1d6b8",
+        yellow: "#eed7a5",
+        blue: "#bbd1e8",
+        magenta: "#ddc4e1",
+        cyan: "#b4d9d5",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#b8bebe",
+        red: "#e4b0a6",
+        green: "#aec9a1",
+        yellow: "#e9ca88",
+        blue: "#a6c3e1",
+        magenta: "#d2b2d7",
+        cyan: "#9ccdc8",
+        white: "#c5c9c0"
+    ),
+)

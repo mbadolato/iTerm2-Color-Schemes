@@ -1,0 +1,41 @@
+(
+    name: "Monet — Soleil Couchant",
+    foreground: "#dcdab1",
+    background: "#0a1844",
+    cursor: "#f18156",
+    bright_foreground: "#dcdab1",
+    dim_foreground: "#677493",
+
+    normal: (
+        black: "#071027",
+        red: "#e4734f",
+        green: "#95b162",
+        yellow: "#caa647",
+        blue: "#54a2cd",
+        magenta: "#c987a6",
+        cyan: "#60afa5",
+        white: "#c7c6a9"
+    ),
+
+    bright: (
+        black: "#677493",
+        red: "#f99e65",
+        green: "#c8ce89",
+        yellow: "#e2d284",
+        blue: "#81cae1",
+        magenta: "#eaafb7",
+        cyan: "#93d0ba",
+        white: "#f3efd9"
+    ),
+
+    dim: (
+        black: "#071027",
+        red: "#e4734f",
+        green: "#95b162",
+        yellow: "#caa647",
+        blue: "#54a2cd",
+        magenta: "#c987a6",
+        cyan: "#60afa5",
+        white: "#c7c6a9"
+    ),
+)

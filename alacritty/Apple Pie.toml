@@ -1,0 +1,33 @@
+# Colors (Apple Pie)
+
+[colors.bright]
+black = '#1a1713'
+blue = '#193462'
+cyan = '#14513d'
+green = '#295114'
+magenta = '#621937'
+red = '#621f19'
+white = '#473d2c'
+yellow = '#624019'
+
+[colors.cursor]
+cursor = '#835521'
+text = '#f1dab6'
+
+[colors.normal]
+black = '#221f19'
+blue = '#214583'
+cyan = '#1b6c51'
+green = '#366c1b'
+magenta = '#832149'
+red = '#832921'
+white = '#5e513b'
+yellow = '#835521'
+
+[colors.primary]
+background = '#f1dab6'
+foreground = '#30251f'
+
+[colors.selection]
+background = '#214583'
+text = '#f1dab6'

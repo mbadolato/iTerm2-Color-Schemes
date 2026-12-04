@@ -1,0 +1,33 @@
+# Colors (De Amaral — Moya F)
+
+[colors.bright]
+black = '#536753'
+blue = '#3ea56a'
+cyan = '#98d4a4'
+green = '#4fd24d'
+magenta = '#9aac9b'
+red = '#81a857'
+white = '#e8f1e9'
+yellow = '#badfad'
+
+[colors.cursor]
+cursor = '#47ab44'
+text = '#001501'
+
+[colors.normal]
+black = '#000a00'
+blue = '#438c60'
+cyan = '#8fbb97'
+green = '#5ab757'
+magenta = '#899789'
+red = '#749156'
+white = '#b1c4b2'
+yellow = '#abc7a2'
+
+[colors.primary]
+background = '#001501'
+foreground = '#cad9cb'
+
+[colors.selection]
+background = '#0d3812'
+text = '#cad9cb'

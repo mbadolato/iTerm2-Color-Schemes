@@ -1,0 +1,17 @@
+[meta]
+name = "Ōmisoka Quiet"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#252f39"
+palette = [
+    "#b8bebe", "#e4b0a6", "#aec9a1", "#e9ca88",
+    "#a6c3e1", "#d2b2d7", "#9ccdc8", "#c5c9c0",
+    "#c9cece", "#eac3bb", "#c1d6b8", "#eed7a5",
+    "#bbd1e8", "#ddc4e1", "#b4d9d5", "#d3d6cf",
+]
+cursor = "#e9ca88"
+cursor-text = "#252f39"
+selection-background = "#4a5258"
+selection-foreground = "#dedcd3"

@@ -1,0 +1,43 @@
+!
+! Penumbra Dark+
+!
+*.foreground:  #999999
+*.background:  #1d2024
+*.cursorColor: #efe8dd
+!
+! Black
+*.color0:      #131418
+*.color8:      #5b5d62
+!
+! Red
+*.color1:      #cd6584
+*.color9:      #cd6584
+!
+! Green
+*.color2:      #81a026
+*.color10:     #81a026
+!
+! Yellow
+*.color3:      #c68237
+*.color11:     #c68237
+!
+! Blue
+*.color4:      #008ccd
+*.color12:     #008ccd
+!
+! Magenta
+*.color5:      #917bbf
+*.color13:     #917bbf
+!
+! Cyan
+*.color6:      #009989
+*.color14:     #009989
+!
+! White
+*.color7:      #efe8dd
+*.color15:     #fff6e9
+!
+! Bold, Italic, Underline
+*.colorBD:     #bab8b4
+!*.colorIT:
+*.colorUL:     #008ccd

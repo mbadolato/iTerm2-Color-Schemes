@@ -1,0 +1,41 @@
+(
+    name: "Condo — Green and Purple Head",
+    foreground: "#eae3db",
+    background: "#270c3e",
+    cursor: "#6abd4b",
+    bright_foreground: "#eae3db",
+    dim_foreground: "#72649e",
+
+    normal: (
+        black: "#442761",
+        red: "#f87453",
+        green: "#67b948",
+        yellow: "#bf9e3d",
+        blue: "#949ae5",
+        magenta: "#bc87e2",
+        cyan: "#49b98f",
+        white: "#eae3db"
+    ),
+
+    bright: (
+        black: "#72649e",
+        red: "#ffae89",
+        green: "#a1d862",
+        yellow: "#dec274",
+        blue: "#b3c0ff",
+        magenta: "#e7aaf5",
+        cyan: "#6ddcc0",
+        white: "#f9f4ee"
+    ),
+
+    dim: (
+        black: "#442761",
+        red: "#f87453",
+        green: "#67b948",
+        yellow: "#bf9e3d",
+        blue: "#949ae5",
+        magenta: "#bc87e2",
+        cyan: "#49b98f",
+        white: "#eae3db"
+    ),
+)

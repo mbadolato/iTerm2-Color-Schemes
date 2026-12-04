@@ -1,0 +1,33 @@
+# Colors (Comma Club)
+
+[colors.bright]
+black = '#8b97ac'
+blue = '#bfd3f5'
+cyan = '#b6e8dd'
+green = '#abe0bb'
+magenta = '#dec0e6'
+red = '#f4b4aa'
+white = '#fff6e5'
+yellow = '#f9deaa'
+
+[colors.cursor]
+cursor = '#e6c58b'
+text = '#101b30'
+
+[colors.normal]
+black = '#202d43'
+blue = '#9cb5df'
+cyan = '#8ecac6'
+green = '#86c5a3'
+magenta = '#c3a3cf'
+red = '#df9692'
+white = '#cecbbf'
+yellow = '#e6c58b'
+
+[colors.primary]
+background = '#101b30'
+foreground = '#ece4d2'
+
+[colors.selection]
+background = '#354764'
+text = '#fff6e5'

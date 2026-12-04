@@ -1,0 +1,33 @@
+# Colors (De Amaral — Lienzo B)
+
+[colors.bright]
+black = '#c6ab99'
+blue = '#e1b48b'
+cyan = '#f5ddc1'
+green = '#ffcc9d'
+magenta = '#fec0b0'
+red = '#ffb297'
+white = '#fff9f3'
+yellow = '#ffe8c8'
+
+[colors.cursor]
+cursor = '#fbe0c1'
+text = '#824717'
+
+[colors.normal]
+black = '#2a1b11'
+blue = '#ccae94'
+cyan = '#e4d5c3'
+green = '#edc5a2'
+magenta = '#e6bcb2'
+red = '#f6a88d'
+white = '#efdac3'
+yellow = '#fddcae'
+
+[colors.primary]
+background = '#824717'
+foreground = '#feeddb'
+
+[colors.selection]
+background = '#4a2a12'
+text = '#feeddb'

@@ -1,0 +1,12 @@
+# Switch
+[colors]
+foreground = "#34383a"
+background = "#eff1de"
+cursor_bg = "#36553e"
+cursor_border = "#36553e"
+cursor_fg = "#eff1de"
+selection_bg = "#33516a"
+selection_fg = "#ffffff"
+
+ansi = ["#414444","#823541","#36553e","#654a24","#33516a","#634462","#225657","#524e4b"]
+brights = ["#313434","#632831","#29412f","#4d381b","#273e51","#4b344a","#1a4142","#3e3b39"]

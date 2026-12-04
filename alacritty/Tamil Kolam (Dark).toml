@@ -1,0 +1,33 @@
+# Colors (Tamil Kolam (Dark))
+
+[colors.bright]
+black = '#8d9592'
+blue = '#7aa8f5'
+cyan = '#45c6d6'
+green = '#9cd86a'
+magenta = '#d98ae0'
+red = '#ee6e80'
+white = '#f2efe6'
+yellow = '#ebc35a'
+
+[colors.cursor]
+cursor = '#ebc35a'
+text = '#181c1c'
+
+[colors.normal]
+black = '#59615f'
+blue = '#7aa8f5'
+cyan = '#45c6d6'
+green = '#9cd86a'
+magenta = '#d98ae0'
+red = '#ee6e80'
+white = '#b4b8b4'
+yellow = '#ebc35a'
+
+[colors.primary]
+background = '#181c1c'
+foreground = '#f2efe6'
+
+[colors.selection]
+background = '#2a3e44'
+text = '#f2efe6'

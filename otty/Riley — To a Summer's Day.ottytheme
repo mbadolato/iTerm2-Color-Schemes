@@ -1,0 +1,17 @@
+[meta]
+name = "Riley — To a Summer's Day"
+mode = "dark"
+
+[terminal]
+foreground = "#ede5e9"
+background = "#111119"
+palette = [
+    "#313142", "#dc9da1", "#98ba9e", "#c7ad70",
+    "#9ab1da", "#afa9dd", "#88bac6", "#ede5e9",
+    "#616174", "#f5bdc0", "#b9d7be", "#e2cb98",
+    "#bacff3", "#ccc7f5", "#acd6e1", "#f9f3f4",
+]
+cursor = "#eda9ad"
+cursor-text = "#111119"
+selection-background = "#2f3147"
+selection-foreground = "#ede5e9"

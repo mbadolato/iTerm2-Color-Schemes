@@ -1,0 +1,33 @@
+# Colors (Pelton — Messengers)
+
+[colors.bright]
+black = '#6c8492'
+blue = '#95bdf4'
+cyan = '#a5d3e6'
+green = '#9dd1c0'
+magenta = '#c0b5ea'
+red = '#eeac94'
+white = '#f6f5ee'
+yellow = '#eae19b'
+
+[colors.cursor]
+cursor = '#dfcb74'
+text = '#0b2737'
+
+[colors.normal]
+black = '#203b4d'
+blue = '#6899e2'
+cyan = '#7bb4ce'
+green = '#74b3a2'
+magenta = '#9f94d2'
+red = '#d48871'
+white = '#c5d8de'
+yellow = '#ceb75e'
+
+[colors.primary]
+background = '#0b2737'
+foreground = '#cadbe2'
+
+[colors.selection]
+background = '#24475c'
+text = '#cadbe2'

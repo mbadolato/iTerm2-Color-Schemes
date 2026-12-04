@@ -1,0 +1,33 @@
+# Colors (Tinsel Town)
+
+[colors.bright]
+black = '#d2d5d6'
+blue = '#c2d7ed'
+cyan = '#b4ded7'
+green = '#c1dcbf'
+magenta = '#e6cee4'
+red = '#f4cbcb'
+white = '#d3d6cf'
+yellow = '#efd09e'
+
+[colors.cursor]
+cursor = '#eac180'
+text = '#123d32'
+
+[colors.normal]
+black = '#c4c8c9'
+blue = '#afcbe7'
+cyan = '#9cd4cb'
+green = '#add1ab'
+magenta = '#debedc'
+red = '#f0babb'
+white = '#c5c9c0'
+yellow = '#eac180'
+
+[colors.primary]
+background = '#123d32'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3b5d52'
+text = '#dedcd3'

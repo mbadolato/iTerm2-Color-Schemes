@@ -1,0 +1,33 @@
+# Colors (Open Sky)
+
+[colors.bright]
+black = '#313434'
+blue = '#283e58'
+cyan = '#1d4145'
+green = '#2e4128'
+magenta = '#4c344d'
+red = '#5d2e32'
+white = '#3f3c39'
+yellow = '#4f3819'
+
+[colors.cursor]
+cursor = '#684a21'
+text = '#eaf2f7'
+
+[colors.normal]
+black = '#414444'
+blue = '#345174'
+cyan = '#26565b'
+green = '#3c5635'
+magenta = '#644565'
+red = '#7b3c42'
+white = '#534f4b'
+yellow = '#684a21'
+
+[colors.primary]
+background = '#eaf2f7'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#345174'
+text = '#ffffff'

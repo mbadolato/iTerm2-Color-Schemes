@@ -1,0 +1,33 @@
+# Colors (Champagne)
+
+[colors.bright]
+black = '#313434'
+blue = '#284056'
+cyan = '#1e4c4f'
+green = '#2d4a37'
+magenta = '#51364e'
+red = '#632836'
+white = '#403d3a'
+yellow = '#593f1d'
+
+[colors.cursor]
+cursor = '#755326'
+text = '#f1dfc8'
+
+[colors.normal]
+black = '#414444'
+blue = '#355471'
+cyan = '#286468'
+green = '#3b6248'
+magenta = '#6b4766'
+red = '#823547'
+white = '#54504c'
+yellow = '#755326'
+
+[colors.primary]
+background = '#f1dfc8'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#355471'
+text = '#ffffff'

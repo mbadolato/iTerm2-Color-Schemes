@@ -1,0 +1,41 @@
+(
+    name: "Kerala Backwaters (Dark)",
+    foreground: "#f0eadb",
+    background: "#0f2219",
+    cursor: "#e3b84a",
+    bright_foreground: "#f0eadb",
+    dim_foreground: "#8b988c",
+
+    normal: (
+        black: "#55655b",
+        red: "#f27560",
+        green: "#a8d67a",
+        yellow: "#edcb5e",
+        blue: "#6cb8f5",
+        magenta: "#ec8eba",
+        cyan: "#4fd1cc",
+        white: "#b0b6ae"
+    ),
+
+    bright: (
+        black: "#8b988c",
+        red: "#f27560",
+        green: "#a8d67a",
+        yellow: "#edcb5e",
+        blue: "#6cb8f5",
+        magenta: "#ec8eba",
+        cyan: "#4fd1cc",
+        white: "#f0eadb"
+    ),
+
+    dim: (
+        black: "#55655b",
+        red: "#f27560",
+        green: "#a8d67a",
+        yellow: "#edcb5e",
+        blue: "#6cb8f5",
+        magenta: "#ec8eba",
+        cyan: "#4fd1cc",
+        white: "#b0b6ae"
+    ),
+)

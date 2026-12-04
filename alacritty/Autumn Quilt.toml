@@ -1,0 +1,33 @@
+# Colors (Autumn Quilt)
+
+[colors.bright]
+black = '#c9c1b8'
+blue = '#b1c3e4'
+cyan = '#a5e0d2'
+green = '#bae0a6'
+magenta = '#dfa3d0'
+red = '#e3bbae'
+white = '#e7e1d8'
+yellow = '#decda1'
+
+[colors.cursor]
+cursor = '#d0b779'
+text = '#352a45'
+
+[colors.normal]
+black = '#b2a699'
+blue = '#90a9d8'
+cyan = '#7fd2be'
+green = '#9cd380'
+magenta = '#d17cbc'
+red = '#d79e8b'
+white = '#dcd4c7'
+yellow = '#d0b779'
+
+[colors.primary]
+background = '#352a45'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#90a9d8'
+text = '#352a45'

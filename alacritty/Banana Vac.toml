@@ -1,0 +1,33 @@
+# Colors (Banana Vac)
+
+[colors.bright]
+black = '#b8b8ba'
+blue = '#bfd5f7'
+cyan = '#aae1d7'
+green = '#cce5a4'
+magenta = '#e9beec'
+red = '#f7bbbf'
+white = '#e7dfd5'
+yellow = '#f6da9f'
+
+[colors.cursor]
+cursor = '#e1a6e5'
+text = '#164979'
+
+[colors.normal]
+black = '#1f2027'
+blue = '#a8c5f4'
+cyan = '#8bd6c8'
+green = '#b9db82'
+magenta = '#e1a6e5'
+red = '#f4a2a7'
+white = '#ded3c6'
+yellow = '#f3cc7b'
+
+[colors.primary]
+background = '#164979'
+foreground = '#fff3d9'
+
+[colors.selection]
+background = '#f3cc7b'
+text = '#164979'

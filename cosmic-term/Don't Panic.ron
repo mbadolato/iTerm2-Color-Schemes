@@ -1,0 +1,41 @@
+(
+    name: "Don't Panic",
+    foreground: "#d2e7c7",
+    background: "#0d1930",
+    cursor: "#72ccc0",
+    bright_foreground: "#d2e7c7",
+    dim_foreground: "#8293ab",
+
+    normal: (
+        black: "#23314b",
+        red: "#f18d87",
+        green: "#add867",
+        yellow: "#eacb64",
+        blue: "#83adf0",
+        magenta: "#df95ce",
+        cyan: "#72ccc0",
+        white: "#becfc6"
+    ),
+
+    bright: (
+        black: "#8293ab",
+        red: "#ffb1a1",
+        green: "#cdf68c",
+        yellow: "#ffe598",
+        blue: "#b0ccff",
+        magenta: "#f6b8e5",
+        cyan: "#a0eadb",
+        white: "#f1f5db"
+    ),
+
+    dim: (
+        black: "#23314b",
+        red: "#f18d87",
+        green: "#add867",
+        yellow: "#eacb64",
+        blue: "#83adf0",
+        magenta: "#df95ce",
+        cyan: "#72ccc0",
+        white: "#becfc6"
+    ),
+)

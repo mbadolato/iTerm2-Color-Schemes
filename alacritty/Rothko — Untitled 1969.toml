@@ -1,0 +1,33 @@
+# Colors (Rothko — Untitled 1969)
+
+[colors.bright]
+black = '#5e5b5c'
+blue = '#8c8c9d'
+cyan = '#c1c1c9'
+green = '#b2b2b2'
+magenta = '#bc9bad'
+red = '#c28698'
+white = '#f0eeee'
+yellow = '#ddcfce'
+
+[colors.cursor]
+cursor = '#b78090'
+text = '#060505'
+
+[colors.normal]
+black = '#010101'
+blue = '#797986'
+cyan = '#adadb3'
+green = '#9e9e9e'
+magenta = '#a38a97'
+red = '#a57785'
+white = '#c1bcbd'
+yellow = '#c5bbba'
+
+[colors.primary]
+background = '#060505'
+foreground = '#d7d3d4'
+
+[colors.selection]
+background = '#2b1b22'
+text = '#d7d3d4'

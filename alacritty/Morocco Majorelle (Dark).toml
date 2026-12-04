@@ -1,0 +1,33 @@
+# Colors (Morocco Majorelle (Dark))
+
+[colors.bright]
+black = '#9aa4e0'
+blue = '#8fb0ff'
+cyan = '#4fe0d4'
+green = '#86e0a0'
+magenta = '#ff8fbf'
+red = '#ff7a8a'
+white = '#f4eedd'
+yellow = '#f6c945'
+
+[colors.cursor]
+cursor = '#f6c945'
+text = '#161f66'
+
+[colors.normal]
+black = '#6471bc'
+blue = '#8fb0ff'
+cyan = '#4fe0d4'
+green = '#86e0a0'
+magenta = '#ff8fbf'
+red = '#ff7a8a'
+white = '#bfc6ee'
+yellow = '#f6c945'
+
+[colors.primary]
+background = '#161f66'
+foreground = '#f4eedd'
+
+[colors.selection]
+background = '#2c3b92'
+text = '#f4eedd'

@@ -1,0 +1,41 @@
+(
+    name: "Bingo",
+    foreground: "#241a22",
+    background: "#e87e20",
+    cursor: "#4d1d4d",
+    bright_foreground: "#241a22",
+    dim_foreground: "#181417",
+
+    normal: (
+        black: "#211b20",
+        red: "#5a1727",
+        green: "#1a361e",
+        yellow: "#48290a",
+        blue: "#102f60",
+        magenta: "#4d1d4d",
+        cyan: "#043638",
+        white: "#3a2e26"
+    ),
+
+    bright: (
+        black: "#181417",
+        red: "#42111c",
+        green: "#132716",
+        yellow: "#351e07",
+        blue: "#0c2246",
+        magenta: "#381538",
+        cyan: "#032729",
+        white: "#2a221c"
+    ),
+
+    dim: (
+        black: "#211b20",
+        red: "#5a1727",
+        green: "#1a361e",
+        yellow: "#48290a",
+        blue: "#102f60",
+        magenta: "#4d1d4d",
+        cyan: "#043638",
+        white: "#3a2e26"
+    ),
+)

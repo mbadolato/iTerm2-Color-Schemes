@@ -1,0 +1,17 @@
+[meta]
+name = "Dogbody"
+mode = "dark"
+
+[terminal]
+foreground = "#efeadd"
+background = "#13251c"
+palette = [
+    "#101b15", "#d58b7c", "#9cb58c", "#dbb573",
+    "#8ca7b0", "#b09aab", "#8cb6a2", "#c8c5ad",
+    "#868c88", "#e0aa9f", "#b7c9ab", "#e5c999",
+    "#abbfc5", "#c5b5c2", "#abcabb", "#d7d5c3",
+]
+cursor = "#dbb573"
+cursor-text = "#13251c"
+selection-background = "#3f4c43"
+selection-foreground = "#efeadd"

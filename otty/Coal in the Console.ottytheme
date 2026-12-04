@@ -1,0 +1,17 @@
+[meta]
+name = "Coal in the Console"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#18191b"
+palette = [
+    "#9fa7a8", "#e89194", "#a8cea6", "#eac17f",
+    "#9bbee1", "#d6add3", "#9cd4cb", "#c5c9c0",
+    "#b6bcbd", "#eeabae", "#bddabb", "#efd09e",
+    "#b3cee8", "#e0c1de", "#b4ded7", "#d3d6cf",
+]
+cursor = "#eac17f"
+cursor-text = "#18191b"
+selection-background = "#404040"
+selection-foreground = "#dedcd3"

@@ -1,0 +1,41 @@
+(
+    name: "Tanaka — The Void",
+    foreground: "#edded0",
+    background: "#0f3243",
+    cursor: "#e24942",
+    bright_foreground: "#edded0",
+    dim_foreground: "#5e8aa2",
+
+    normal: (
+        black: "#310c10",
+        red: "#f66d67",
+        green: "#63b376",
+        yellow: "#d18e35",
+        blue: "#6ea1e2",
+        magenta: "#d87da2",
+        cyan: "#5cadb6",
+        white: "#d6c4b4"
+    ),
+
+    bright: (
+        black: "#5e8aa2",
+        red: "#ffa697",
+        green: "#8cd59b",
+        yellow: "#efb656",
+        blue: "#94c6f9",
+        magenta: "#f3a6ca",
+        cyan: "#89cfd3",
+        white: "#f9f0e8"
+    ),
+
+    dim: (
+        black: "#310c10",
+        red: "#f66d67",
+        green: "#63b376",
+        yellow: "#d18e35",
+        blue: "#6ea1e2",
+        magenta: "#d87da2",
+        cyan: "#5cadb6",
+        white: "#d6c4b4"
+    ),
+)

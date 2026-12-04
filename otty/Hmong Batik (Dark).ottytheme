@@ -1,0 +1,18 @@
+[meta]
+name = "Hmong Batik (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#c6cad4"
+background = "#111522"
+palette = [
+    "#525a72", "#f07e80", "#98d47a", "#f2d152",
+    "#86aef5", "#e08ada", "#6dcfd8", "#9aa2b8",
+    "#878fa6", "#f07e80", "#98d47a", "#f2d152",
+    "#86aef5", "#e08ada", "#6dcfd8", "#c6cad4",
+]
+cursor = "#ff85c2"
+cursor-text = "#111522"
+selection-background = "#283454"
+selection-foreground = "#c6cad4"

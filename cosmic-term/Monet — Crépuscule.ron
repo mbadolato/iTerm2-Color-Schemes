@@ -1,0 +1,41 @@
+(
+    name: "Monet — Crépuscule",
+    foreground: "#d7d0e4",
+    background: "#340321",
+    cursor: "#fd9057",
+    bright_foreground: "#d7d0e4",
+    dim_foreground: "#836f8c",
+
+    normal: (
+        black: "#110a22",
+        red: "#e66e68",
+        green: "#a6a266",
+        yellow: "#d8953d",
+        blue: "#8693d6",
+        magenta: "#c67bb6",
+        cyan: "#7b9bc3",
+        white: "#d5bfb3"
+    ),
+
+    bright: (
+        black: "#836f8c",
+        red: "#ff996a",
+        green: "#bcc490",
+        yellow: "#efcc83",
+        blue: "#c1b4ec",
+        magenta: "#f2a3c1",
+        cyan: "#9bc4e1",
+        white: "#f8ece1"
+    ),
+
+    dim: (
+        black: "#110a22",
+        red: "#e66e68",
+        green: "#a6a266",
+        yellow: "#d8953d",
+        blue: "#8693d6",
+        magenta: "#c67bb6",
+        cyan: "#7b9bc3",
+        white: "#d5bfb3"
+    ),
+)

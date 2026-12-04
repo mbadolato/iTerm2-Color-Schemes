@@ -1,0 +1,43 @@
+!
+! Shaker Plaster (Light)
+!
+*.foreground:  #34302c
+*.background:  #f5f3ee
+*.cursorColor: #1f3f7a
+!
+! Black
+*.color0:      #aba69c
+*.color8:      #625e58
+!
+! Red
+*.color1:      #a3201e
+*.color9:      #a3201e
+!
+! Green
+*.color2:      #2d6b26
+*.color10:     #2d6b26
+!
+! Yellow
+*.color3:      #7a5800
+*.color11:     #7a5800
+!
+! Blue
+*.color4:      #1f55a8
+*.color12:     #1f55a8
+!
+! Magenta
+*.color5:      #8e2a90
+*.color13:     #8e2a90
+!
+! Cyan
+*.color6:      #0a6a78
+*.color14:     #0a6a78
+!
+! White
+*.color7:      #5e5a54
+*.color15:     #34302c
+!
+! Bold, Italic, Underline
+*.colorBD:     #34302c
+!*.colorIT:
+*.colorUL:     #1f5a9a

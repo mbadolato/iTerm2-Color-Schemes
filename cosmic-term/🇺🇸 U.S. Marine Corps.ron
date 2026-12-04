@@ -1,0 +1,41 @@
+(
+    name: "🇺🇸 U.S. Marine Corps",
+    foreground: "#fff0d8",
+    background: "#990000",
+    cursor: "#b7ddda",
+    bright_foreground: "#fff0d8",
+    dim_foreground: "#d1b5b2",
+
+    normal: (
+        black: "#300b0d",
+        red: "#f5aca1",
+        green: "#bddaa3",
+        yellow: "#f5d16d",
+        blue: "#b6c9ef",
+        magenta: "#e7b1d6",
+        cyan: "#b7ddda",
+        white: "#ead6c5"
+    ),
+
+    bright: (
+        black: "#d1b5b2",
+        red: "#ffd0bc",
+        green: "#dfedc8",
+        yellow: "#ffe8a1",
+        blue: "#d5e0ff",
+        magenta: "#f9d6ef",
+        cyan: "#d6f3ec",
+        white: "#fffaef"
+    ),
+
+    dim: (
+        black: "#300b0d",
+        red: "#f5aca1",
+        green: "#bddaa3",
+        yellow: "#f5d16d",
+        blue: "#b6c9ef",
+        magenta: "#e7b1d6",
+        cyan: "#b7ddda",
+        white: "#ead6c5"
+    ),
+)

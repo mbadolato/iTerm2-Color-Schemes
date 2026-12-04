@@ -1,0 +1,33 @@
+# Colors (Stranger Theme Hawkins)
+
+[colors.bright]
+black = '#9e8766'
+blue = '#9fbfdf'
+cyan = '#a6deee'
+green = '#c1dcaa'
+magenta = '#d2accb'
+red = '#dd7f88'
+white = '#ffffff'
+yellow = '#ffe9a9'
+
+[colors.cursor]
+cursor = '#e8dcc8'
+text = '#2c2218'
+
+[colors.normal]
+black = '#544a40'
+blue = '#81a1c1'
+cyan = '#88c0d0'
+green = '#a3be8c'
+magenta = '#b48ead'
+red = '#bf616a'
+white = '#e8dcc8'
+yellow = '#ebcb8b'
+
+[colors.primary]
+background = '#2c2218'
+foreground = '#e8dcc8'
+
+[colors.selection]
+background = '#4d4339'
+text = '#e8dcc8'

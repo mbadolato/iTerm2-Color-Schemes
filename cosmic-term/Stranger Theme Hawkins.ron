@@ -1,0 +1,41 @@
+(
+    name: "Stranger Theme Hawkins",
+    foreground: "#e8dcc8",
+    background: "#2c2218",
+    cursor: "#e8dcc8",
+    bright_foreground: "#e8dcc8",
+    dim_foreground: "#9e8766",
+
+    normal: (
+        black: "#544a40",
+        red: "#bf616a",
+        green: "#a3be8c",
+        yellow: "#ebcb8b",
+        blue: "#81a1c1",
+        magenta: "#b48ead",
+        cyan: "#88c0d0",
+        white: "#e8dcc8"
+    ),
+
+    bright: (
+        black: "#9e8766",
+        red: "#dd7f88",
+        green: "#c1dcaa",
+        yellow: "#ffe9a9",
+        blue: "#9fbfdf",
+        magenta: "#d2accb",
+        cyan: "#a6deee",
+        white: "#ffffff"
+    ),
+
+    dim: (
+        black: "#544a40",
+        red: "#bf616a",
+        green: "#a3be8c",
+        yellow: "#ebcb8b",
+        blue: "#81a1c1",
+        magenta: "#b48ead",
+        cyan: "#88c0d0",
+        white: "#e8dcc8"
+    ),
+)

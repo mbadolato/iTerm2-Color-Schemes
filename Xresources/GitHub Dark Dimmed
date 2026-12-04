@@ -1,13 +1,13 @@
 !
 ! GitHub Dark Dimmed
 !
-*.foreground:  #adbac7
-*.background:  #22272e
+*.foreground:  #d1d7e0
+*.background:  #212830
 *.cursorColor: #539bf5
 !
 ! Black
-*.color0:      #545d68
-*.color8:      #636e7b
+*.color0:      #2f3742
+*.color8:      #656c76
 !
 ! Red
 *.color1:      #f47067
@@ -34,10 +34,10 @@
 *.color14:     #56d4dd
 !
 ! White
-*.color7:      #909dab
+*.color7:      #f0f6fc
 *.color15:     #cdd9e5
 !
 ! Bold, Italic, Underline
-*.colorBD:     #adbac7
+*.colorBD:     #d1d7e0
 !*.colorIT:
 !*.colorUL:

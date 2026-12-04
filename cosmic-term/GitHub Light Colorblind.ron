@@ -1,41 +1,41 @@
 (
     name: "GitHub Light Colorblind",
-    foreground: "#24292f",
+    foreground: "#1f2328",
     background: "#ffffff",
     cursor: "#0969da",
-    bright_foreground: "#24292f",
-    dim_foreground: "#57606a",
+    bright_foreground: "#1f2328",
+    dim_foreground: "#393f46",
 
     normal: (
-        black: "#24292f",
-        red: "#b35900",
+        black: "#1f2328",
+        red: "#bc4c00",
         green: "#0550ae",
         yellow: "#4d2d00",
         blue: "#0969da",
         magenta: "#8250df",
         cyan: "#1b7c83",
-        white: "#6e7781"
+        white: "#59636e"
     ),
 
     bright: (
-        black: "#57606a",
-        red: "#8a4600",
+        black: "#393f46",
+        red: "#953800",
         green: "#0969da",
         yellow: "#633c01",
         blue: "#218bff",
         magenta: "#a475f9",
         cyan: "#3192aa",
-        white: "#8c959f"
+        white: "#818b98"
     ),
 
     dim: (
-        black: "#24292f",
-        red: "#b35900",
+        black: "#1f2328",
+        red: "#bc4c00",
         green: "#0550ae",
         yellow: "#4d2d00",
         blue: "#0969da",
         magenta: "#8250df",
         cyan: "#1b7c83",
-        white: "#6e7781"
+        white: "#59636e"
     ),
 )

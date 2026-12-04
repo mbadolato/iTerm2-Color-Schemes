@@ -1,0 +1,41 @@
+(
+    name: "Pilgrim Hat",
+    foreground: "#f8ead5",
+    background: "#171920",
+    cursor: "#cfad5e",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#838487",
+
+    normal: (
+        black: "#313239",
+        red: "#d06161",
+        green: "#7acf5e",
+        yellow: "#cfad5e",
+        blue: "#6182d0",
+        magenta: "#cf5ebc",
+        cyan: "#5ecfb3",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#838487",
+        red: "#de9090",
+        green: "#a2dd8e",
+        yellow: "#ddc68e",
+        blue: "#90a8de",
+        magenta: "#dd8ed0",
+        cyan: "#8eddca",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#313239",
+        red: "#d06161",
+        green: "#7acf5e",
+        yellow: "#cfad5e",
+        blue: "#6182d0",
+        magenta: "#cf5ebc",
+        cyan: "#5ecfb3",
+        white: "#dcd4c7"
+    ),
+)

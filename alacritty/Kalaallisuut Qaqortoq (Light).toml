@@ -1,0 +1,33 @@
+# Colors (Kalaallisuut Qaqortoq (Light))
+
+[colors.bright]
+black = '#5a5e64'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#43474e'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#b0222c'
+text = '#f3f3f0'
+
+[colors.normal]
+black = '#acada8'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#5c6066'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f3f3f0'
+foreground = '#43474e'
+
+[colors.selection]
+background = '#d4dcea'
+text = '#43474e'

@@ -1,0 +1,12 @@
+# Tinsel Town
+[colors]
+foreground = "#dedcd3"
+background = "#123d32"
+cursor_bg = "#eac180"
+cursor_border = "#eac180"
+cursor_fg = "#123d32"
+selection_bg = "#3b5d52"
+selection_fg = "#dedcd3"
+
+ansi = ["#c4c8c9","#f0babb","#add1ab","#eac180","#afcbe7","#debedc","#9cd4cb","#c5c9c0"]
+brights = ["#d2d5d6","#f4cbcb","#c1dcbf","#efd09e","#c2d7ed","#e6cee4","#b4ded7","#d3d6cf"]

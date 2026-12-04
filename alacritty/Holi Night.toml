@@ -1,0 +1,33 @@
+# Colors (Holi Night)
+
+[colors.bright]
+black = '#98919c'
+blue = '#72aaf6'
+cyan = '#4fd0c2'
+green = '#93d38c'
+magenta = '#f2669c'
+red = '#ff5468'
+white = '#ece4da'
+yellow = '#f5c842'
+
+[colors.cursor]
+cursor = '#ff8a3d'
+text = '#1d1c1b'
+
+[colors.normal]
+black = '#5f5a5e'
+blue = '#72aaf6'
+cyan = '#4fd0c2'
+green = '#93d38c'
+magenta = '#f2669c'
+red = '#ff5468'
+white = '#b6aeb7'
+yellow = '#f5c842'
+
+[colors.primary]
+background = '#1d1c1b'
+foreground = '#ece4da'
+
+[colors.selection]
+background = '#3b2d46'
+text = '#ece4da'

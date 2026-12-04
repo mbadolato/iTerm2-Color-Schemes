@@ -1,0 +1,41 @@
+(
+    name: "Dreidel Spin",
+    foreground: "#dedcd3",
+    background: "#29487b",
+    cursor: "#f7e4bd",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#dfe1e2",
+
+    normal: (
+        black: "#d5d8d9",
+        red: "#efd3cf",
+        green: "#d8e3cd",
+        yellow: "#f7e4bd",
+        blue: "#b0ccf1",
+        magenta: "#d3c6e7",
+        cyan: "#b5dde1",
+        white: "#d8dbd5"
+    ),
+
+    bright: (
+        black: "#dfe1e2",
+        red: "#f3dedb",
+        green: "#e1ead9",
+        yellow: "#f9eacd",
+        blue: "#c3d8f4",
+        magenta: "#ded4ed",
+        cyan: "#c7e5e8",
+        white: "#e1e4df"
+    ),
+
+    dim: (
+        black: "#d5d8d9",
+        red: "#efd3cf",
+        green: "#d8e3cd",
+        yellow: "#f7e4bd",
+        blue: "#b0ccf1",
+        magenta: "#d3c6e7",
+        cyan: "#b5dde1",
+        white: "#d8dbd5"
+    ),
+)

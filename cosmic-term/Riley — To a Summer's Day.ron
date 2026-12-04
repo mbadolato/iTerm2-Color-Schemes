@@ -1,0 +1,41 @@
+(
+    name: "Riley — To a Summer's Day",
+    foreground: "#ede5e9",
+    background: "#111119",
+    cursor: "#eda9ad",
+    bright_foreground: "#ede5e9",
+    dim_foreground: "#616174",
+
+    normal: (
+        black: "#313142",
+        red: "#dc9da1",
+        green: "#98ba9e",
+        yellow: "#c7ad70",
+        blue: "#9ab1da",
+        magenta: "#afa9dd",
+        cyan: "#88bac6",
+        white: "#ede5e9"
+    ),
+
+    bright: (
+        black: "#616174",
+        red: "#f5bdc0",
+        green: "#b9d7be",
+        yellow: "#e2cb98",
+        blue: "#bacff3",
+        magenta: "#ccc7f5",
+        cyan: "#acd6e1",
+        white: "#f9f3f4"
+    ),
+
+    dim: (
+        black: "#313142",
+        red: "#dc9da1",
+        green: "#98ba9e",
+        yellow: "#c7ad70",
+        blue: "#9ab1da",
+        magenta: "#afa9dd",
+        cyan: "#88bac6",
+        white: "#ede5e9"
+    ),
+)

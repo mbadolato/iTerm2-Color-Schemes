@@ -1,12 +1,12 @@
 # GitHub Dark Dimmed
 [colors]
-foreground = "#adbac7"
-background = "#22272e"
+foreground = "#d1d7e0"
+background = "#212830"
 cursor_bg = "#539bf5"
 cursor_border = "#539bf5"
 cursor_fg = "#93dbff"
-selection_bg = "#adbac7"
-selection_fg = "#22272e"
+selection_bg = "#d1d7e0"
+selection_fg = "#212830"
 
-ansi = ["#545d68","#f47067","#57ab5a","#c69026","#539bf5","#b083f0","#39c5cf","#909dab"]
-brights = ["#636e7b","#ff938a","#6bc46d","#daaa3f","#6cb6ff","#dcbdfb","#56d4dd","#cdd9e5"]
+ansi = ["#2f3742","#f47067","#57ab5a","#c69026","#539bf5","#b083f0","#39c5cf","#f0f6fc"]
+brights = ["#656c76","#ff938a","#6bc46d","#daaa3f","#6cb6ff","#dcbdfb","#56d4dd","#cdd9e5"]

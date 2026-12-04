@@ -1,0 +1,33 @@
+# Colors (Midnight Commit)
+
+[colors.bright]
+black = '#b3babb'
+blue = '#bacef4'
+cyan = '#b5e4e1'
+green = '#cadcb4'
+magenta = '#e1c0f1'
+red = '#f4b7c1'
+white = '#d3d6cf'
+yellow = '#f3dda6'
+
+[colors.cursor]
+cursor = '#efd28a'
+text = '#141322'
+
+[colors.normal]
+black = '#9ba4a5'
+blue = '#a4bff0'
+cyan = '#9ddcd7'
+green = '#b9d19c'
+magenta = '#d8aced'
+red = '#f1a0ae'
+white = '#c5c9c0'
+yellow = '#efd28a'
+
+[colors.primary]
+background = '#141322'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3c3b45'
+text = '#dedcd3'

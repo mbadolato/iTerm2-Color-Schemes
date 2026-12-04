@@ -1,0 +1,41 @@
+(
+    name: "Wake Up Bell",
+    foreground: "#232b24",
+    background: "#f5e6bd",
+    cursor: "#835f1c",
+    bright_foreground: "#232b24",
+    dim_foreground: "#231f17",
+
+    normal: (
+        black: "#302a20",
+        red: "#9b4b3f",
+        green: "#436440",
+        yellow: "#835f1c",
+        blue: "#396a89",
+        magenta: "#7f5a78",
+        cyan: "#346d69",
+        white: "#665646"
+    ),
+
+    bright: (
+        black: "#231f17",
+        red: "#71372e",
+        green: "#31492f",
+        yellow: "#604514",
+        blue: "#2a4d64",
+        magenta: "#5d4258",
+        cyan: "#26504d",
+        white: "#4a3f33"
+    ),
+
+    dim: (
+        black: "#302a20",
+        red: "#9b4b3f",
+        green: "#436440",
+        yellow: "#835f1c",
+        blue: "#396a89",
+        magenta: "#7f5a78",
+        cyan: "#346d69",
+        white: "#665646"
+    ),
+)

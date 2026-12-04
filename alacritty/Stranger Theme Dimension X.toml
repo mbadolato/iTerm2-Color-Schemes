@@ -1,0 +1,33 @@
+# Colors (Stranger Theme Dimension X)
+
+[colors.bright]
+black = '#9a7c7c'
+blue = '#e496fb'
+cyan = '#9dd3ce'
+green = '#adcc9c'
+magenta = '#ff73c8'
+red = '#ff8989'
+white = '#ffffff'
+yellow = '#efb884'
+
+[colors.cursor]
+cursor = '#e8d5d5'
+text = '#1e1a1a'
+
+[colors.normal]
+black = '#464242'
+blue = '#c678dd'
+cyan = '#7fb5b0'
+green = '#8fae7e'
+magenta = '#ff55aa'
+red = '#ff6b6b'
+white = '#e8d5d5'
+yellow = '#d19a66'
+
+[colors.primary]
+background = '#1e1a1a'
+foreground = '#e8d5d5'
+
+[colors.selection]
+background = '#523535'
+text = '#e8d5d5'

@@ -1,0 +1,33 @@
+# Colors (Wuxing Night)
+
+[colors.bright]
+black = '#979284'
+blue = '#7ea8f2'
+cyan = '#45bfc8'
+green = '#8cc88e'
+magenta = '#c59be3'
+red = '#e8705f'
+white = '#e6dcc8'
+yellow = '#e8be52'
+
+[colors.cursor]
+cursor = '#d9a93f'
+text = '#171b26'
+
+[colors.normal]
+black = '#5c5f6b'
+blue = '#7ea8f2'
+cyan = '#45bfc8'
+green = '#8cc88e'
+magenta = '#c59be3'
+red = '#e8705f'
+white = '#b9b09e'
+yellow = '#e8be52'
+
+[colors.primary]
+background = '#171b26'
+foreground = '#e6dcc8'
+
+[colors.selection]
+background = '#2d3754'
+text = '#e6dcc8'

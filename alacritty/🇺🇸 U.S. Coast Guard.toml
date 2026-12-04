@@ -1,0 +1,33 @@
+# Colors (🇺🇸 U.S. Coast Guard)
+
+[colors.bright]
+black = '#63737b'
+blue = '#06416d'
+cyan = '#0a4950'
+green = '#254b37'
+magenta = '#5d3268'
+red = '#8c1926'
+white = '#092b40'
+yellow = '#6b3c0c'
+
+[colors.cursor]
+cursor = '#17666d'
+text = '#f7fafc'
+
+[colors.normal]
+black = '#172b3a'
+blue = '#145b90'
+cyan = '#17666d'
+green = '#37654c'
+magenta = '#794a83'
+red = '#b42d35'
+white = '#4a6375'
+yellow = '#8c541b'
+
+[colors.primary]
+background = '#f7fafc'
+foreground = '#183a50'
+
+[colors.selection]
+background = '#092b40'
+text = '#ffffff'

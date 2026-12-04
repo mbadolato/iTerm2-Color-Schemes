@@ -1,0 +1,33 @@
+# Colors (Podhale Kłobuk (Dark))
+
+[colors.bright]
+black = '#968e82'
+blue = '#7fb0f5'
+cyan = '#6dcfd8'
+green = '#95d27e'
+magenta = '#d795d8'
+red = '#f07e70'
+white = '#ece5d8'
+yellow = '#e2b95e'
+
+[colors.cursor]
+cursor = '#f05c74'
+text = '#161413'
+
+[colors.normal]
+black = '#5c5650'
+blue = '#7fb0f5'
+cyan = '#6dcfd8'
+green = '#95d27e'
+magenta = '#d795d8'
+red = '#f07e70'
+white = '#b2aaa0'
+yellow = '#e2b95e'
+
+[colors.primary]
+background = '#161413'
+foreground = '#ece5d8'
+
+[colors.selection]
+background = '#3e2228'
+text = '#ece5d8'

@@ -1,0 +1,33 @@
+# Colors (Santa Syntax)
+
+[colors.bright]
+black = '#e0e3e3'
+blue = '#d3e4f5'
+cyan = '#c8e9e3'
+green = '#d5e8cb'
+magenta = '#f0dcf3'
+red = '#fadbde'
+white = '#e1e3de'
+yellow = '#f5e1af'
+
+[colors.cursor]
+cursor = '#f2d796'
+text = '#b51f2a'
+
+[colors.normal]
+black = '#d6dada'
+blue = '#c5dcf2'
+cyan = '#b7e2da'
+green = '#c8e1bb'
+magenta = '#ebd1ef'
+red = '#f8cfd3'
+white = '#d7dad3'
+yellow = '#f2d796'
+
+[colors.primary]
+background = '#b51f2a'
+foreground = '#dfddd4'
+
+[colors.selection]
+background = '#bd454c'
+text = '#dfddd4'

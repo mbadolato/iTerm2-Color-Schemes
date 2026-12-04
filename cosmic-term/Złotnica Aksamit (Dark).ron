@@ -1,0 +1,41 @@
+(
+    name: "Złotnica Aksamit (Dark)",
+    foreground: "#c6cbc4",
+    background: "#10201a",
+    cursor: "#e8c35e",
+    bright_foreground: "#c6cbc4",
+    dim_foreground: "#89978f",
+
+    normal: (
+        black: "#52625a",
+        red: "#f08080",
+        green: "#8fd496",
+        yellow: "#e8c35e",
+        blue: "#8db4f0",
+        magenta: "#da9ad8",
+        cyan: "#74d0d0",
+        white: "#98a49d"
+    ),
+
+    bright: (
+        black: "#89978f",
+        red: "#f08080",
+        green: "#8fd496",
+        yellow: "#e8c35e",
+        blue: "#8db4f0",
+        magenta: "#da9ad8",
+        cyan: "#74d0d0",
+        white: "#c6cbc4"
+    ),
+
+    dim: (
+        black: "#52625a",
+        red: "#f08080",
+        green: "#8fd496",
+        yellow: "#e8c35e",
+        blue: "#8db4f0",
+        magenta: "#da9ad8",
+        cyan: "#74d0d0",
+        white: "#98a49d"
+    ),
+)

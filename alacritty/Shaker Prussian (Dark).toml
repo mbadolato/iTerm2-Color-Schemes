@@ -1,0 +1,33 @@
+# Colors (Shaker Prussian (Dark))
+
+[colors.bright]
+black = '#909aa2'
+blue = '#82aef0'
+cyan = '#6cccd0'
+green = '#8cc878'
+magenta = '#de8ad0'
+red = '#f07e6e'
+white = '#b8bec2'
+yellow = '#eecc5a'
+
+[colors.cursor]
+cursor = '#eeeae0'
+text = '#0f1c28'
+
+[colors.normal]
+black = '#4e5c68'
+blue = '#82aef0'
+cyan = '#6cccd0'
+green = '#8cc878'
+magenta = '#de8ad0'
+red = '#f07e6e'
+white = '#98a2aa'
+yellow = '#eecc5a'
+
+[colors.primary]
+background = '#0f1c28'
+foreground = '#b8bec2'
+
+[colors.selection]
+background = '#2a4258'
+text = '#b8bec2'

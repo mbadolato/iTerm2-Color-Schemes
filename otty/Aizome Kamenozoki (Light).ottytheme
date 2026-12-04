@@ -1,0 +1,18 @@
+[meta]
+name = "Aizome Kamenozoki (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#213651"
+background = "#e7f2f7"
+palette = [
+    "#97a7b3", "#ac3031", "#246e3a", "#7d5e07",
+    "#255691", "#793974", "#086a73", "#596b7c",
+    "#4b5e73", "#ac3031", "#246e3a", "#7d5e07",
+    "#255691", "#793974", "#086a73", "#213651",
+]
+cursor = "#111f37"
+cursor-text = "#e7f2f7"
+selection-background = "#bdd8ec"
+selection-foreground = "#213651"

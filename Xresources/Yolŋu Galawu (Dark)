@@ -1,0 +1,43 @@
+!
+! Yolŋu Galawu (Dark)
+!
+*.foreground:  #ac9f90
+*.background:  #1f1712
+*.cursorColor: #ead072
+!
+! Black
+*.color0:      #5e5348
+*.color8:      #9b8e7e
+!
+! Red
+*.color1:      #f07e6e
+*.color9:      #f07e6e
+!
+! Green
+*.color2:      #8cc878
+*.color10:     #8cc878
+!
+! Yellow
+*.color3:      #f0cc5a
+*.color11:     #f0cc5a
+!
+! Blue
+*.color4:      #82aef0
+*.color12:     #82aef0
+!
+! Magenta
+*.color5:      #de8ad0
+*.color13:     #de8ad0
+!
+! Cyan
+*.color6:      #6cccd0
+*.color14:     #6cccd0
+!
+! White
+*.color7:      #a89c8e
+*.color15:     #ac9f90
+!
+! Bold, Italic, Underline
+*.colorBD:     #ac9f90
+!*.colorIT:
+*.colorUL:     #f4a652

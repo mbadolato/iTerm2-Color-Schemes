@@ -1,0 +1,33 @@
+# Colors (Zalipie Wapno (Light))
+
+[colors.bright]
+black = '#615f5a'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#242220'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#242220'
+text = '#f2f4f3'
+
+[colors.normal]
+black = '#a6a8a4'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#55534f'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f2f4f3'
+foreground = '#242220'
+
+[colors.selection]
+background = '#d2dcf0'
+text = '#242220'

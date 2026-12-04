@@ -1,0 +1,41 @@
+(
+    name: "Cornucopia",
+    foreground: "#f8ead5",
+    background: "#281809",
+    cursor: "#cfaf5e",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c8c1b7",
+
+    normal: (
+        black: "#b1a698",
+        red: "#dc9688",
+        green: "#96cf5e",
+        yellow: "#cfaf5e",
+        blue: "#8ba9dd",
+        magenta: "#dc8bdc",
+        cyan: "#5ecfa9",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c8c1b7",
+        red: "#e7b6ac",
+        green: "#b6dd8e",
+        yellow: "#ddc78e",
+        blue: "#aec3e7",
+        magenta: "#e7aee7",
+        cyan: "#8eddc3",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#b1a698",
+        red: "#dc9688",
+        green: "#96cf5e",
+        yellow: "#cfaf5e",
+        blue: "#8ba9dd",
+        magenta: "#dc8bdc",
+        cyan: "#5ecfa9",
+        white: "#dcd4c7"
+    ),
+)

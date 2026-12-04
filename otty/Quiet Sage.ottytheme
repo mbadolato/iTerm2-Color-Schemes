@@ -1,0 +1,17 @@
+[meta]
+name = "Quiet Sage"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#dfe8de"
+palette = [
+    "#414444", "#754040", "#426347", "#6d512a",
+    "#395977", "#6e4a6b", "#29676b", "#54504c",
+    "#313434", "#593131", "#324b36", "#533e20",
+    "#2b445a", "#543851", "#1f4e51", "#403d3a",
+]
+cursor = "#6d512a"
+cursor-text = "#dfe8de"
+selection-background = "#395977"
+selection-foreground = "#ffffff"

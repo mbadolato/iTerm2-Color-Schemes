@@ -1,0 +1,33 @@
+# Colors (Mayflower)
+
+[colors.bright]
+black = '#8f9ca4'
+blue = '#8abde2'
+cyan = '#8ae2d3'
+green = '#afe28a'
+magenta = '#e7a0cf'
+red = '#e4a995'
+white = '#e7e1d8'
+yellow = '#e2c48a'
+
+[colors.cursor]
+cursor = '#d5ab58'
+text = '#173344'
+
+[colors.normal]
+black = '#314959'
+blue = '#58a1d5'
+cyan = '#58d5c0'
+green = '#8cd558'
+magenta = '#dd77ba'
+red = '#d98468'
+white = '#dcd4c7'
+yellow = '#d5ab58'
+
+[colors.primary]
+background = '#173344'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#58a1d5'
+text = '#173344'

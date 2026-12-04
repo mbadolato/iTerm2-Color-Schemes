@@ -1,0 +1,41 @@
+(
+    name: "Pelton — Ahmi in Egypt",
+    foreground: "#eec865",
+    background: "#12163b",
+    cursor: "#eec865",
+    bright_foreground: "#eec865",
+    dim_foreground: "#434784",
+
+    normal: (
+        black: "#1d1f48",
+        red: "#f44f5d",
+        green: "#37b085",
+        yellow: "#e9a129",
+        blue: "#578ef8",
+        magenta: "#c372db",
+        cyan: "#2bb3b7",
+        white: "#e2d6c2"
+    ),
+
+    bright: (
+        black: "#434784",
+        red: "#fa8d87",
+        green: "#6bd2a8",
+        yellow: "#fccc72",
+        blue: "#8bb5fa",
+        magenta: "#dd92f4",
+        cyan: "#74d3d8",
+        white: "#f6f1e7"
+    ),
+
+    dim: (
+        black: "#1d1f48",
+        red: "#f44f5d",
+        green: "#37b085",
+        yellow: "#e9a129",
+        blue: "#578ef8",
+        magenta: "#c372db",
+        cyan: "#2bb3b7",
+        white: "#e2d6c2"
+    ),
+)

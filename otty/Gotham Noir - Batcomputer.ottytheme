@@ -1,0 +1,17 @@
+[meta]
+name = "Gotham Noir - Batcomputer"
+mode = "dark"
+
+[terminal]
+foreground = "#dce0e5"
+background = "#101215"
+palette = [
+    "#101215", "#ee6b78", "#56cca0", "#f5d042",
+    "#72b4f5", "#bc9bf0", "#5ecad6", "#dce0e5",
+    "#828a96", "#f68e99", "#73dcb5", "#fae06c",
+    "#94c8fa", "#ceb4f5", "#7fdae3", "#eff2f6",
+]
+cursor = "#f5d042"
+cursor-text = "#0e1013"
+selection-background = "#2b3440"
+selection-foreground = "#eff2f6"

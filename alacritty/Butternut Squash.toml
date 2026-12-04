@@ -1,0 +1,33 @@
+# Colors (Butternut Squash)
+
+[colors.bright]
+black = '#3d362e'
+blue = '#203e5b'
+cyan = '#1e5647'
+green = '#35551d'
+magenta = '#5b2051'
+red = '#5b3220'
+white = '#473d2c'
+yellow = '#59441f'
+
+[colors.cursor]
+cursor = '#775a29'
+text = '#f8e5ca'
+
+[colors.normal]
+black = '#51483d'
+blue = '#2a5279'
+cyan = '#28725f'
+green = '#467127'
+magenta = '#792a6c'
+red = '#79422a'
+white = '#5e513b'
+yellow = '#775a29'
+
+[colors.primary]
+background = '#f8e5ca'
+foreground = '#30251f'
+
+[colors.selection]
+background = '#2a5279'
+text = '#f8e5ca'

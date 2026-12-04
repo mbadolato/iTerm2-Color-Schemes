@@ -1,0 +1,33 @@
+# Colors (Shuimo Night)
+
+[colors.bright]
+black = '#918f89'
+blue = '#8faac2'
+cyan = '#71abaa'
+green = '#8aa886'
+magenta = '#b491b0'
+red = '#d75e51'
+white = '#c8c6c0'
+yellow = '#c9a24e'
+
+[colors.cursor]
+cursor = '#d75e51'
+text = '#171716'
+
+[colors.normal]
+black = '#55544f'
+blue = '#8faac2'
+cyan = '#71abaa'
+green = '#8aa886'
+magenta = '#b491b0'
+red = '#d75e51'
+white = '#8e8c86'
+yellow = '#c9a24e'
+
+[colors.primary]
+background = '#171716'
+foreground = '#c8c6c0'
+
+[colors.selection]
+background = '#2c333a'
+text = '#c8c6c0'

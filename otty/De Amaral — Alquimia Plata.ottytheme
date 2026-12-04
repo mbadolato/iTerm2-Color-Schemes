@@ -1,0 +1,17 @@
+[meta]
+name = "De Amaral — Alquimia Plata"
+mode = "dark"
+
+[terminal]
+foreground = "#d8d4c6"
+background = "#1e1b06"
+palette = [
+    "#131103", "#a67e44", "#93a958", "#d9ba70",
+    "#748c67", "#94928a", "#afb18d", "#c3beab",
+    "#6d6a53", "#c48e3c", "#a3c050", "#f6cd66",
+    "#82a271", "#a9a69b", "#c4c796", "#f1efe6",
+]
+cursor = "#b38c15"
+cursor-text = "#1e1b06"
+selection-background = "#423b11"
+selection-foreground = "#d8d4c6"

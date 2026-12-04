@@ -1,0 +1,41 @@
+(
+    name: "Ainu Kaparamip (Dark)",
+    foreground: "#b0b4c0",
+    background: "#141a2d",
+    cursor: "#ee705e",
+    bright_foreground: "#b0b4c0",
+    dim_foreground: "#959bb0",
+
+    normal: (
+        black: "#545b74",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#9aa0b6"
+    ),
+
+    bright: (
+        black: "#959bb0",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#b0b4c0"
+    ),
+
+    dim: (
+        black: "#545b74",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#9aa0b6"
+    ),
+)

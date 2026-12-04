@@ -1,0 +1,33 @@
+# Colors (Umoja Afterglow)
+
+[colors.bright]
+black = '#c1c7c8'
+blue = '#b4cee5'
+cyan = '#abd7d0'
+green = '#beddb6'
+magenta = '#dbbcda'
+red = '#eeb9ae'
+white = '#d3d6cf'
+yellow = '#ebd196'
+
+[colors.cursor]
+cursor = '#e5c275'
+text = '#172b24'
+
+[colors.normal]
+black = '#aeb5b6'
+blue = '#9cbedd'
+cyan = '#91cbc1'
+green = '#a9d29f'
+magenta = '#d0a7ce'
+red = '#e8a395'
+white = '#c5c9c0'
+yellow = '#e5c275'
+
+[colors.primary]
+background = '#172b24'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3f4e47'
+text = '#dedcd3'

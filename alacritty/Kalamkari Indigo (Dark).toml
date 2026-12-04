@@ -1,0 +1,33 @@
+# Colors (Kalamkari Indigo (Dark))
+
+[colors.bright]
+black = '#8d93a8'
+blue = '#93aaeb'
+cyan = '#6ec6b6'
+green = '#a9c47f'
+magenta = '#de8fb0'
+red = '#ee7a63'
+white = '#ede3cf'
+yellow = '#eac46a'
+
+[colors.cursor]
+cursor = '#eab84a'
+text = '#141c34'
+
+[colors.normal]
+black = '#565f7e'
+blue = '#93aaeb'
+cyan = '#6ec6b6'
+green = '#a9c47f'
+magenta = '#de8fb0'
+red = '#ee7a63'
+white = '#adaaa6'
+yellow = '#eac46a'
+
+[colors.primary]
+background = '#141c34'
+foreground = '#ede3cf'
+
+[colors.selection]
+background = '#2c3b5e'
+text = '#ede3cf'

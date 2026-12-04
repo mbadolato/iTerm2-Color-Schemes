@@ -1,0 +1,33 @@
+# Colors (Łowicz Wycinanka (Dark))
+
+[colors.bright]
+black = '#9a958c'
+blue = '#7fb0f5'
+cyan = '#6dcfd8'
+green = '#95d27e'
+magenta = '#d795d8'
+red = '#f07e70'
+white = '#eeebe4'
+yellow = '#edd660'
+
+[colors.cursor]
+cursor = '#f49a48'
+text = '#171616'
+
+[colors.normal]
+black = '#5e5a55'
+blue = '#7fb0f5'
+cyan = '#6dcfd8'
+green = '#95d27e'
+magenta = '#d795d8'
+red = '#f07e70'
+white = '#b5b0a8'
+yellow = '#edd660'
+
+[colors.primary]
+background = '#171616'
+foreground = '#eeebe4'
+
+[colors.selection]
+background = '#3a3128'
+text = '#eeebe4'

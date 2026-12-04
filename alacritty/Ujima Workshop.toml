@@ -1,0 +1,33 @@
+# Colors (Ujima Workshop)
+
+[colors.bright]
+black = '#eeefef'
+blue = '#e7f0f7'
+cyan = '#e3f1ef'
+green = '#e6f2e3'
+magenta = '#f5ecf4'
+red = '#faebe8'
+white = '#eeefec'
+yellow = '#f7eed7'
+
+[colors.cursor]
+cursor = '#f5e8cb'
+text = '#a84b31'
+
+[colors.normal]
+black = '#e8eaea'
+blue = '#e0ebf4'
+cyan = '#daedea'
+green = '#deeeda'
+magenta = '#f2e6f1'
+red = '#f9e5e1'
+white = '#e8eae6'
+yellow = '#f5e8cb'
+
+[colors.primary]
+background = '#a84b31'
+foreground = '#eeede8'
+
+[colors.selection]
+background = '#b66b56'
+text = '#eeede8'

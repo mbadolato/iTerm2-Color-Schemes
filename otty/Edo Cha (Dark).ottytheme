@@ -1,0 +1,18 @@
+[meta]
+name = "Edo Cha (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#c2bdb5"
+background = "#191410"
+palette = [
+    "#57514c", "#e66e68", "#7aba7c", "#dcba5c",
+    "#73abda", "#c88ec3", "#6cbec2", "#97918a",
+    "#938d86", "#e66e68", "#7aba7c", "#dcba5c",
+    "#73abda", "#c88ec3", "#6cbec2", "#c2bdb5",
+]
+cursor = "#e8605b"
+cursor-text = "#191410"
+selection-background = "#2a3741"
+selection-foreground = "#c2bdb5"

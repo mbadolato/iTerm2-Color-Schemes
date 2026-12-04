@@ -1,0 +1,41 @@
+(
+    name: "🇺🇸 U.S. Navy",
+    foreground: "#e5eced",
+    background: "#03285c",
+    cursor: "#85ccd0",
+    bright_foreground: "#e5eced",
+    dim_foreground: "#94acb4",
+
+    normal: (
+        black: "#081c26",
+        red: "#eb9c91",
+        green: "#a6ccad",
+        yellow: "#e6c475",
+        blue: "#9cbce8",
+        magenta: "#c9acd6",
+        cyan: "#85ccd0",
+        white: "#c7d9dc"
+    ),
+
+    bright: (
+        black: "#94acb4",
+        red: "#ffbcae",
+        green: "#cbe5c7",
+        yellow: "#ffe2a1",
+        blue: "#c5dcfa",
+        magenta: "#e6c9ed",
+        cyan: "#b5e8e6",
+        white: "#fff7e4"
+    ),
+
+    dim: (
+        black: "#081c26",
+        red: "#eb9c91",
+        green: "#a6ccad",
+        yellow: "#e6c475",
+        blue: "#9cbce8",
+        magenta: "#c9acd6",
+        cyan: "#85ccd0",
+        white: "#c7d9dc"
+    ),
+)

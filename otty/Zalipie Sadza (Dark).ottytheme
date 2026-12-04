@@ -1,0 +1,18 @@
+[meta]
+name = "Zalipie Sadza (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#e6e2da"
+background = "#1c1b1a"
+palette = [
+    "#5e5a54", "#f07e70", "#95d27e", "#ead06c",
+    "#7fb0f5", "#d795d8", "#6dcfd8", "#b3aea6",
+    "#979188", "#f07e70", "#95d27e", "#ead06c",
+    "#7fb0f5", "#d795d8", "#6dcfd8", "#e6e2da",
+]
+cursor = "#e6e2da"
+cursor-text = "#1c1b1a"
+selection-background = "#2d3954"
+selection-foreground = "#e6e2da"

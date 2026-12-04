@@ -1,0 +1,33 @@
+# Colors (Gujarat Navratri (Dark))
+
+[colors.bright]
+black = '#938b9c'
+blue = '#6fb8f5'
+cyan = '#4fd1c9'
+green = '#7fdc78'
+magenta = '#f28ac0'
+red = '#ff7068'
+white = '#f2ece4'
+yellow = '#f5cf4a'
+
+[colors.cursor]
+cursor = '#e8f0f5'
+text = '#18141f'
+
+[colors.normal]
+black = '#5e5768'
+blue = '#6fb8f5'
+cyan = '#4fd1c9'
+green = '#7fdc78'
+magenta = '#f28ac0'
+red = '#ff7068'
+white = '#b8b0bc'
+yellow = '#f5cf4a'
+
+[colors.primary]
+background = '#18141f'
+foreground = '#f2ece4'
+
+[colors.selection]
+background = '#382e4c'
+text = '#f2ece4'

@@ -1,0 +1,33 @@
+# Colors (Tanaka — Late Clarity)
+
+[colors.bright]
+black = '#687284'
+blue = '#2d86c8'
+cyan = '#4a89a8'
+green = '#568c81'
+magenta = '#9f6c9a'
+red = '#e23726'
+white = '#fef9f5'
+yellow = '#cda609'
+
+[colors.cursor]
+cursor = '#1762b6'
+text = '#f9f6f4'
+
+[colors.normal]
+black = '#0e2043'
+blue = '#1762b6'
+cyan = '#2b6b89'
+green = '#396f64'
+magenta = '#804f7c'
+red = '#ac2f3b'
+white = '#bdb3ac'
+yellow = '#826401'
+
+[colors.primary]
+background = '#f9f6f4'
+foreground = '#122955'
+
+[colors.selection]
+background = '#f8e8ab'
+text = '#122955'

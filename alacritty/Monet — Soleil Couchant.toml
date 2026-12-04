@@ -1,0 +1,33 @@
+# Colors (Monet — Soleil Couchant)
+
+[colors.bright]
+black = '#677493'
+blue = '#81cae1'
+cyan = '#93d0ba'
+green = '#c8ce89'
+magenta = '#eaafb7'
+red = '#f99e65'
+white = '#f3efd9'
+yellow = '#e2d284'
+
+[colors.cursor]
+cursor = '#f18156'
+text = '#0a1844'
+
+[colors.normal]
+black = '#071027'
+blue = '#54a2cd'
+cyan = '#60afa5'
+green = '#95b162'
+magenta = '#c987a6'
+red = '#e4734f'
+white = '#c7c6a9'
+yellow = '#caa647'
+
+[colors.primary]
+background = '#0a1844'
+foreground = '#dcdab1'
+
+[colors.selection]
+background = '#334628'
+text = '#dcdab1'

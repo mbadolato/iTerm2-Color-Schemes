@@ -1,0 +1,33 @@
+# Colors (Peru Kulli (Dark))
+
+[colors.bright]
+black = '#caabcf'
+blue = '#80bdfb'
+cyan = '#73dfdf'
+green = '#93e195'
+magenta = '#f19fd6'
+red = '#ff7e76'
+white = '#f8ece0'
+yellow = '#f4d660'
+
+[colors.cursor]
+cursor = '#f4d660'
+text = '#480f50'
+
+[colors.normal]
+black = '#916a97'
+blue = '#80bdfb'
+cyan = '#73dfdf'
+green = '#93e195'
+magenta = '#f19fd6'
+red = '#ff7e76'
+white = '#d7c8da'
+yellow = '#f4d660'
+
+[colors.primary]
+background = '#480f50'
+foreground = '#f8ece0'
+
+[colors.selection]
+background = '#374573'
+text = '#f8ece0'

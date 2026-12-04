@@ -1,0 +1,18 @@
+[meta]
+name = "Maya Corte (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#c8cada"
+background = "#13162a"
+palette = [
+    "#535973", "#f07e70", "#8cd47e", "#f2cf5a",
+    "#7cb4f2", "#e08ada", "#6dcfd8", "#9a9fb8",
+    "#888eaa", "#f07e70", "#8cd47e", "#f2cf5a",
+    "#7cb4f2", "#e08ada", "#6dcfd8", "#c8cada",
+]
+cursor = "#f0cf5c"
+cursor-text = "#13162a"
+selection-background = "#2c3760"
+selection-foreground = "#c8cada"

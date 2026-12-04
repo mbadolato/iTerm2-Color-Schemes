@@ -1,0 +1,33 @@
+# Colors (Sugarplum Syntax)
+
+[colors.bright]
+black = '#aeb5b6'
+blue = '#b3cee8'
+cyan = '#b4ded7'
+green = '#bddabb'
+magenta = '#e0c1de'
+red = '#eeabae'
+white = '#d3d6cf'
+yellow = '#efd09e'
+
+[colors.cursor]
+cursor = '#eac17f'
+text = '#422946'
+
+[colors.normal]
+black = '#959e9f'
+blue = '#9bbee1'
+cyan = '#9cd4cb'
+green = '#a8cea6'
+magenta = '#d6add3'
+red = '#e89194'
+white = '#c5c9c0'
+yellow = '#eac17f'
+
+[colors.primary]
+background = '#422946'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#614d62'
+text = '#dedcd3'

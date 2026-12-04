@@ -1,0 +1,41 @@
+(
+    name: "Penumbra Dark++",
+    foreground: "#a9a9a9",
+    background: "#101317",
+    cursor: "#eee8dd",
+    bright_foreground: "#a9a9a9",
+    dim_foreground: "#575b62",
+
+    normal: (
+        black: "#07080b",
+        red: "#e27092",
+        green: "#8eb02a",
+        yellow: "#da8f3e",
+        blue: "#009be2",
+        magenta: "#a088d3",
+        cyan: "#00aa98",
+        white: "#eee8dd"
+    ),
+
+    bright: (
+        black: "#575b62",
+        red: "#e27092",
+        green: "#8eb02a",
+        yellow: "#da8f3e",
+        blue: "#009be2",
+        magenta: "#a088d3",
+        cyan: "#00aa98",
+        white: "#fff6e9"
+    ),
+
+    dim: (
+        black: "#07080b",
+        red: "#e27092",
+        green: "#8eb02a",
+        yellow: "#da8f3e",
+        blue: "#009be2",
+        magenta: "#a088d3",
+        cyan: "#00aa98",
+        white: "#eee8dd"
+    ),
+)

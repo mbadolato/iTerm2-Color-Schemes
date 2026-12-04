@@ -1,0 +1,33 @@
+# Colors (Podhale Sukno (Light))
+
+[colors.bright]
+black = '#625c54'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#1c1a18'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#b0102e'
+text = '#f5f1e8'
+
+[colors.normal]
+black = '#a9a296'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#55504a'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f5f1e8'
+foreground = '#1c1a18'
+
+[colors.selection]
+background = '#f0d6d6'
+text = '#1c1a18'

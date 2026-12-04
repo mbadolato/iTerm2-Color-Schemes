@@ -1,0 +1,41 @@
+(
+    name: "Snowglobe Stories",
+    foreground: "#34383a",
+    background: "#e6f2f1",
+    cursor: "#69481e",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#84353c",
+        green: "#375635",
+        yellow: "#69481e",
+        blue: "#2f5078",
+        magenta: "#654368",
+        cyan: "#20565b",
+        white: "#524e4b"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#64282e",
+        green: "#2a4128",
+        yellow: "#503717",
+        blue: "#243d5b",
+        magenta: "#4d334f",
+        cyan: "#184145",
+        white: "#3e3b39"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#84353c",
+        green: "#375635",
+        yellow: "#69481e",
+        blue: "#2f5078",
+        magenta: "#654368",
+        cyan: "#20565b",
+        white: "#524e4b"
+    ),
+)

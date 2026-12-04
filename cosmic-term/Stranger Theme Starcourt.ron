@@ -1,0 +1,41 @@
+(
+    name: "Stranger Theme Starcourt",
+    foreground: "#eaeaea",
+    background: "#1a1a2e",
+    cursor: "#eaeaea",
+    bright_foreground: "#eaeaea",
+    dim_foreground: "#8c77c3",
+
+    normal: (
+        black: "#424256",
+        red: "#ff6b6b",
+        green: "#00fa9a",
+        yellow: "#ffd700",
+        blue: "#ba55d3",
+        magenta: "#ff1493",
+        cyan: "#00ced1",
+        white: "#eaeaea"
+    ),
+
+    bright: (
+        black: "#8c77c3",
+        red: "#ff8989",
+        green: "#1effb8",
+        yellow: "#fff51e",
+        blue: "#d873f1",
+        magenta: "#ff32b1",
+        cyan: "#1eecef",
+        white: "#ffffff"
+    ),
+
+    dim: (
+        black: "#424256",
+        red: "#ff6b6b",
+        green: "#00fa9a",
+        yellow: "#ffd700",
+        blue: "#ba55d3",
+        magenta: "#ff1493",
+        cyan: "#00ced1",
+        white: "#eaeaea"
+    ),
+)

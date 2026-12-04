@@ -1,0 +1,17 @@
+[meta]
+name = "Monet — Crépuscule"
+mode = "dark"
+
+[terminal]
+foreground = "#d7d0e4"
+background = "#340321"
+palette = [
+    "#110a22", "#e66e68", "#a6a266", "#d8953d",
+    "#8693d6", "#c67bb6", "#7b9bc3", "#d5bfb3",
+    "#836f8c", "#ff996a", "#bcc490", "#efcc83",
+    "#c1b4ec", "#f2a3c1", "#9bc4e1", "#f8ece1",
+]
+cursor = "#fd9057"
+cursor-text = "#340321"
+selection-background = "#632d25"
+selection-foreground = "#d7d0e4"

@@ -1,0 +1,41 @@
+(
+    name: "North Pole Post Office",
+    foreground: "#34383a",
+    background: "#bfdcd7",
+    cursor: "#795323",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#973d44",
+        green: "#3e623c",
+        yellow: "#795323",
+        blue: "#365c89",
+        magenta: "#754d79",
+        cyan: "#256369",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#732e34",
+        green: "#2f4a2e",
+        yellow: "#5c3f1b",
+        blue: "#294668",
+        magenta: "#593b5c",
+        cyan: "#1c4b50",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#973d44",
+        green: "#3e623c",
+        yellow: "#795323",
+        blue: "#365c89",
+        magenta: "#754d79",
+        cyan: "#256369",
+        white: "#54504c"
+    ),
+)

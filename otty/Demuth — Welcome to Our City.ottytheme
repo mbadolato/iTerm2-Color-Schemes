@@ -1,0 +1,17 @@
+[meta]
+name = "Demuth — Welcome to Our City"
+mode = "light"
+
+[terminal]
+foreground = "#251f0f"
+background = "#eed49f"
+palette = [
+    "#251f0f", "#ab2913", "#65581c", "#7f5001",
+    "#5d321e", "#822c2b", "#6c584e", "#ae976a",
+    "#6c5945", "#951701", "#574803", "#6b4202",
+    "#5a2101", "#800214", "#634636", "#ddc492",
+]
+cursor = "#b54226"
+cursor-text = "#eed49f"
+selection-background = "#dbb879"
+selection-foreground = "#251f0f"

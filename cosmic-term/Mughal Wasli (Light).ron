@@ -1,0 +1,41 @@
+(
+    name: "Mughal Wasli (Light)",
+    foreground: "#221f2b",
+    background: "#f7f1e3",
+    cursor: "#2b3ba6",
+    bright_foreground: "#221f2b",
+    dim_foreground: "#5f5666",
+
+    normal: (
+        black: "#a99e96",
+        red: "#b0301e",
+        green: "#1e6e55",
+        yellow: "#7a5800",
+        blue: "#2b3ba6",
+        magenta: "#992d82",
+        cyan: "#136a8f",
+        white: "#57505a"
+    ),
+
+    bright: (
+        black: "#5f5666",
+        red: "#b0301e",
+        green: "#1e6e55",
+        yellow: "#7a5800",
+        blue: "#2b3ba6",
+        magenta: "#992d82",
+        cyan: "#136a8f",
+        white: "#221f2b"
+    ),
+
+    dim: (
+        black: "#a99e96",
+        red: "#b0301e",
+        green: "#1e6e55",
+        yellow: "#7a5800",
+        blue: "#2b3ba6",
+        magenta: "#992d82",
+        cyan: "#136a8f",
+        white: "#57505a"
+    ),
+)

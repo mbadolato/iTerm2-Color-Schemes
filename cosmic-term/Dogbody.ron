@@ -1,0 +1,41 @@
+(
+    name: "Dogbody",
+    foreground: "#efeadd",
+    background: "#13251c",
+    cursor: "#dbb573",
+    bright_foreground: "#efeadd",
+    dim_foreground: "#868c88",
+
+    normal: (
+        black: "#101b15",
+        red: "#d58b7c",
+        green: "#9cb58c",
+        yellow: "#dbb573",
+        blue: "#8ca7b0",
+        magenta: "#b09aab",
+        cyan: "#8cb6a2",
+        white: "#c8c5ad"
+    ),
+
+    bright: (
+        black: "#868c88",
+        red: "#e0aa9f",
+        green: "#b7c9ab",
+        yellow: "#e5c999",
+        blue: "#abbfc5",
+        magenta: "#c5b5c2",
+        cyan: "#abcabb",
+        white: "#d7d5c3"
+    ),
+
+    dim: (
+        black: "#101b15",
+        red: "#d58b7c",
+        green: "#9cb58c",
+        yellow: "#dbb573",
+        blue: "#8ca7b0",
+        magenta: "#b09aab",
+        cyan: "#8cb6a2",
+        white: "#c8c5ad"
+    ),
+)

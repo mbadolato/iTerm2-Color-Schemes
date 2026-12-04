@@ -1,0 +1,18 @@
+[meta]
+name = "Podhale Sukno (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#1c1a18"
+background = "#f5f1e8"
+palette = [
+    "#a9a296", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#55504a",
+    "#625c54", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#1c1a18",
+]
+cursor = "#b0102e"
+cursor-text = "#f5f1e8"
+selection-background = "#f0d6d6"
+selection-foreground = "#1c1a18"

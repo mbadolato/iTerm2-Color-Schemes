@@ -1,0 +1,41 @@
+(
+    name: "Pecan Pie",
+    foreground: "#f8ead5",
+    background: "#21170e",
+    cursor: "#d5a158",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c8bfb6",
+
+    normal: (
+        black: "#b0a496",
+        red: "#df927f",
+        green: "#92d558",
+        yellow: "#d5a158",
+        blue: "#6bacda",
+        magenta: "#e28abd",
+        cyan: "#58d5ab",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c8bfb6",
+        red: "#e9b3a5",
+        green: "#b3e28a",
+        yellow: "#e2bd8a",
+        blue: "#97c5e5",
+        magenta: "#ebadd1",
+        cyan: "#8ae2c4",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#b0a496",
+        red: "#df927f",
+        green: "#92d558",
+        yellow: "#d5a158",
+        blue: "#6bacda",
+        magenta: "#e28abd",
+        cyan: "#58d5ab",
+        white: "#dcd4c7"
+    ),
+)

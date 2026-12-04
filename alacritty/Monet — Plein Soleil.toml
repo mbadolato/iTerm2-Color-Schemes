@@ -1,0 +1,33 @@
+# Colors (Monet — Plein Soleil)
+
+[colors.bright]
+black = '#646554'
+blue = '#5985aa'
+cyan = '#5d9096'
+green = '#798848'
+magenta = '#ae6979'
+red = '#cc572a'
+white = '#f7f5ec'
+yellow = '#bfa14c'
+
+[colors.cursor]
+cursor = '#c44a21'
+text = '#ebe9dc'
+
+[colors.normal]
+black = '#2e2f22'
+blue = '#3b6692'
+cyan = '#387076'
+green = '#556930'
+magenta = '#8e4c5c'
+red = '#ad411c'
+white = '#adab9e'
+yellow = '#9d7b2a'
+
+[colors.primary]
+background = '#ebe9dc'
+foreground = '#3d3f2e'
+
+[colors.selection]
+background = '#bad6e4'
+text = '#3d3f2e'

@@ -1,0 +1,41 @@
+(
+    name: "Jingle Bells",
+    foreground: "#34383a",
+    background: "#e8c76a",
+    cursor: "#6f4c20",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#8b383f",
+        green: "#3a5b38",
+        yellow: "#6f4c20",
+        blue: "#32557f",
+        magenta: "#6b476e",
+        cyan: "#225b61",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#6a2b30",
+        green: "#2c452b",
+        yellow: "#543a18",
+        blue: "#264161",
+        magenta: "#513654",
+        cyan: "#1a454a",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#8b383f",
+        green: "#3a5b38",
+        yellow: "#6f4c20",
+        blue: "#32557f",
+        magenta: "#6b476e",
+        cyan: "#225b61",
+        white: "#54504c"
+    ),
+)

@@ -1,0 +1,43 @@
+!
+! Las Posadas Lanterns
+!
+*.foreground:  #dedcd3
+*.background:  #63342a
+*.cursorColor: #e9ca88
+!
+! Black
+*.color0:      #aab1b1
+*.color8:      #bec4c4
+!
+! Red
+*.color1:      #dea094
+*.color9:      #e6b7ae
+!
+! Green
+*.color2:      #aec9a1
+*.color10:     #c1d6b8
+!
+! Yellow
+*.color3:      #e9ca88
+*.color11:     #eed7a5
+!
+! Blue
+*.color4:      #a6c3e1
+*.color12:     #bbd1e8
+!
+! Magenta
+*.color5:      #cdaad3
+*.color13:     #d9bede
+!
+! Cyan
+*.color6:      #9ccdc8
+*.color14:     #b4d9d5
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

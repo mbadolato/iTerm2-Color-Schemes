@@ -1,0 +1,17 @@
+[meta]
+name = "De Amaral — Moya F"
+mode = "dark"
+
+[terminal]
+foreground = "#cad9cb"
+background = "#001501"
+palette = [
+    "#000a00", "#749156", "#5ab757", "#abc7a2",
+    "#438c60", "#899789", "#8fbb97", "#b1c4b2",
+    "#536753", "#81a857", "#4fd24d", "#badfad",
+    "#3ea56a", "#9aac9b", "#98d4a4", "#e8f1e9",
+]
+cursor = "#47ab44"
+cursor-text = "#001501"
+selection-background = "#0d3812"
+selection-foreground = "#cad9cb"

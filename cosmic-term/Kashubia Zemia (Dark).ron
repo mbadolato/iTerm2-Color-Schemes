@@ -1,0 +1,41 @@
+(
+    name: "Kashubia Zemia (Dark)",
+    foreground: "#eee8dc",
+    background: "#1c1814",
+    cursor: "#959fff",
+    bright_foreground: "#eee8dc",
+    dim_foreground: "#9a9184",
+
+    normal: (
+        black: "#625a50",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#e6c35c",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#b8b0a4"
+    ),
+
+    bright: (
+        black: "#9a9184",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#e6c35c",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#eee8dc"
+    ),
+
+    dim: (
+        black: "#625a50",
+        red: "#f07e70",
+        green: "#95d27e",
+        yellow: "#e6c35c",
+        blue: "#7fb0f5",
+        magenta: "#d795d8",
+        cyan: "#6dcfd8",
+        white: "#b8b0a4"
+    ),
+)

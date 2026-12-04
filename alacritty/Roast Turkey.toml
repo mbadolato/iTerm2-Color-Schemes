@@ -1,0 +1,33 @@
+# Colors (Roast Turkey)
+
+[colors.bright]
+black = '#928b88'
+blue = '#93bcd9'
+cyan = '#93d9c8'
+green = '#c1d993'
+magenta = '#db99bf'
+red = '#d9a193'
+white = '#e7e1d8'
+yellow = '#d9c193'
+
+[colors.cursor]
+cursor = '#c9a764'
+text = '#2d211b'
+
+[colors.normal]
+black = '#443934'
+blue = '#649fc9'
+cyan = '#64c9b0'
+green = '#a7c964'
+magenta = '#cc6da4'
+red = '#c97864'
+white = '#dcd4c7'
+yellow = '#c9a764'
+
+[colors.primary]
+background = '#2d211b'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#649fc9'
+text = '#2d211b'

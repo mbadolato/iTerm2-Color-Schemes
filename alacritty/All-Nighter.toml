@@ -1,0 +1,33 @@
+# Colors (All-Nighter)
+
+[colors.bright]
+black = '#918a9a'
+blue = '#b6c1df'
+cyan = '#afcfc8'
+green = '#b9caa9'
+magenta = '#ccb8d8'
+red = '#e0acab'
+white = '#e4dfd3'
+yellow = '#ddc49b'
+
+[colors.cursor]
+cursor = '#94b8b2'
+text = '#1e1c24'
+
+[colors.normal]
+black = '#302d38'
+blue = '#9daaca'
+cyan = '#94b8b2'
+green = '#a2b693'
+magenta = '#b6a0c5'
+red = '#cc9293'
+white = '#bab8b2'
+yellow = '#c8ad82'
+
+[colors.primary]
+background = '#1e1c24'
+foreground = '#cbc7bd'
+
+[colors.selection]
+background = '#46404f'
+text = '#e4dfd3'

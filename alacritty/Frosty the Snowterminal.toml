@@ -1,0 +1,33 @@
+# Colors (Frosty the Snowterminal)
+
+[colors.bright]
+black = '#313434'
+blue = '#264160'
+cyan = '#1a454a'
+green = '#2c452b'
+magenta = '#513554'
+red = '#6a2b30'
+white = '#403d3a'
+yellow = '#543a18'
+
+[colors.cursor]
+cursor = '#873d0f'
+text = '#f2f8fa'
+
+[colors.normal]
+black = '#414444'
+blue = '#32557e'
+cyan = '#225b61'
+green = '#3a5b38'
+magenta = '#6a466e'
+red = '#8b383f'
+white = '#54504c'
+yellow = '#6f4c20'
+
+[colors.primary]
+background = '#f2f8fa'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#32557e'
+text = '#ffffff'

@@ -1,0 +1,41 @@
+(
+    name: "Gujarat Navratri (Dark)",
+    foreground: "#f2ece4",
+    background: "#18141f",
+    cursor: "#e8f0f5",
+    bright_foreground: "#f2ece4",
+    dim_foreground: "#938b9c",
+
+    normal: (
+        black: "#5e5768",
+        red: "#ff7068",
+        green: "#7fdc78",
+        yellow: "#f5cf4a",
+        blue: "#6fb8f5",
+        magenta: "#f28ac0",
+        cyan: "#4fd1c9",
+        white: "#b8b0bc"
+    ),
+
+    bright: (
+        black: "#938b9c",
+        red: "#ff7068",
+        green: "#7fdc78",
+        yellow: "#f5cf4a",
+        blue: "#6fb8f5",
+        magenta: "#f28ac0",
+        cyan: "#4fd1c9",
+        white: "#f2ece4"
+    ),
+
+    dim: (
+        black: "#5e5768",
+        red: "#ff7068",
+        green: "#7fdc78",
+        yellow: "#f5cf4a",
+        blue: "#6fb8f5",
+        magenta: "#f28ac0",
+        cyan: "#4fd1c9",
+        white: "#b8b0bc"
+    ),
+)

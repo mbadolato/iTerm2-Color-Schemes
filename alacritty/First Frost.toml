@@ -1,0 +1,33 @@
+# Colors (First Frost)
+
+[colors.bright]
+black = '#3d362e'
+blue = '#193762'
+cyan = '#11443c'
+green = '#1a4612'
+magenta = '#621962'
+red = '#621925'
+white = '#453b2c'
+yellow = '#4f3914'
+
+[colors.cursor]
+cursor = '#694c1b'
+text = '#edf5f4'
+
+[colors.normal]
+black = '#51483d'
+blue = '#214983'
+cyan = '#175b50'
+green = '#235d18'
+magenta = '#832183'
+red = '#832131'
+white = '#5c4f3a'
+yellow = '#694c1b'
+
+[colors.primary]
+background = '#edf5f4'
+foreground = '#30251f'
+
+[colors.selection]
+background = '#214983'
+text = '#edf5f4'

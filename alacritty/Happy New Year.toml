@@ -1,0 +1,33 @@
+# Colors (Happy New Year)
+
+[colors.bright]
+black = '#b3babb'
+blue = '#bcd2f4'
+cyan = '#b2e4e1'
+green = '#cddeb3'
+magenta = '#e5bdf0'
+red = '#f4b5c0'
+white = '#d3d6cf'
+yellow = '#f6dfa7'
+
+[colors.cursor]
+cursor = '#f3d58b'
+text = '#161323'
+
+[colors.normal]
+black = '#9ba4a5'
+blue = '#a7c4f0'
+cyan = '#9adcd7'
+green = '#bdd49b'
+magenta = '#dda8eb'
+red = '#f09eac'
+white = '#c5c9c0'
+yellow = '#f3d58b'
+
+[colors.primary]
+background = '#161323'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3e3b46'
+text = '#dedcd3'

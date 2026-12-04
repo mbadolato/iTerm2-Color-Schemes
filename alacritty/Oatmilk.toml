@@ -1,0 +1,33 @@
+# Colors (Oatmilk)
+
+[colors.bright]
+black = '#313434'
+blue = '#294767'
+cyan = '#1e5250'
+green = '#344d2e'
+magenta = '#5c405f'
+red = '#723033'
+white = '#403d3a'
+yellow = '#65451b'
+
+[colors.cursor]
+cursor = '#855b24'
+text = '#f3ebdd'
+
+[colors.normal]
+black = '#414444'
+blue = '#365d88'
+cyan = '#276c69'
+green = '#45653c'
+magenta = '#79547d'
+red = '#963f43'
+white = '#54504c'
+yellow = '#855b24'
+
+[colors.primary]
+background = '#f3ebdd'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#365d88'
+text = '#ffffff'

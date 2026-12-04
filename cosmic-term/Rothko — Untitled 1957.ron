@@ -1,0 +1,41 @@
+(
+    name: "Rothko — Untitled 1957",
+    foreground: "#cad8cf",
+    background: "#012f1c",
+    cursor: "#00ae64",
+    bright_foreground: "#cad8cf",
+    dim_foreground: "#637f6f",
+
+    normal: (
+        black: "#022214",
+        red: "#7c9781",
+        green: "#3bb974",
+        yellow: "#a7c8aa",
+        blue: "#44a080",
+        magenta: "#769f6d",
+        cyan: "#87bbaa",
+        white: "#b1c3b7"
+    ),
+
+    bright: (
+        black: "#637f6f",
+        red: "#89ae90",
+        green: "#00d47b",
+        yellow: "#b4e0b9",
+        blue: "#31ba91",
+        magenta: "#80b774",
+        cyan: "#8dd4bd",
+        white: "#e8f1eb"
+    ),
+
+    dim: (
+        black: "#022214",
+        red: "#7c9781",
+        green: "#3bb974",
+        yellow: "#a7c8aa",
+        blue: "#44a080",
+        magenta: "#769f6d",
+        cyan: "#87bbaa",
+        white: "#b1c3b7"
+    ),
+)

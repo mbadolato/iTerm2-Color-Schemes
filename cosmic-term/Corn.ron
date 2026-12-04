@@ -1,0 +1,41 @@
+(
+    name: "Corn",
+    foreground: "#30251f",
+    background: "#f8df86",
+    cursor: "#795c2a",
+    bright_foreground: "#30251f",
+    dim_foreground: "#1a170e",
+
+    normal: (
+        black: "#231f13",
+        red: "#793e2a",
+        green: "#4d6a25",
+        yellow: "#795c2a",
+        blue: "#2a4279",
+        magenta: "#792a76",
+        cyan: "#266d4f",
+        white: "#5e513b"
+    ),
+
+    bright: (
+        black: "#1a170e",
+        red: "#5b2f20",
+        green: "#3a501c",
+        yellow: "#5b4520",
+        blue: "#20325b",
+        magenta: "#5b2059",
+        cyan: "#1d523b",
+        white: "#473d2c"
+    ),
+
+    dim: (
+        black: "#231f13",
+        red: "#793e2a",
+        green: "#4d6a25",
+        yellow: "#795c2a",
+        blue: "#2a4279",
+        magenta: "#792a76",
+        cyan: "#266d4f",
+        white: "#5e513b"
+    ),
+)

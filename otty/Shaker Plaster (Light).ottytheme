@@ -1,0 +1,18 @@
+[meta]
+name = "Shaker Plaster (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#34302c"
+background = "#f5f3ee"
+palette = [
+    "#aba69c", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#5e5a54",
+    "#625e58", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#34302c",
+]
+cursor = "#1f3f7a"
+cursor-text = "#f5f3ee"
+selection-background = "#d4deea"
+selection-foreground = "#34302c"

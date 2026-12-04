@@ -1,0 +1,43 @@
+!
+! Festival of Bytes
+!
+*.foreground:  #dedcd3
+*.background:  #315c78
+*.cursorColor: #f0d08a
+!
+! Black
+*.color0:      #cdd1d2
+*.color8:      #d9dcdd
+!
+! Red
+*.color1:      #ebc9c5
+*.color9:      #f0d6d3
+!
+! Green
+*.color2:      #c5d6b5
+*.color10:     #d3e0c7
+!
+! Yellow
+*.color3:      #f0d08a
+*.color11:     #f4dba6
+!
+! Blue
+*.color4:      #bad3f2
+*.color12:     #cbdef5
+!
+! Magenta
+*.color5:      #d8cbe9
+*.color13:     #e1d7ee
+!
+! Cyan
+*.color6:      #acd9de
+*.color14:     #c0e2e6
+!
+! White
+*.color7:      #ced2ca
+*.color15:     #daddd7
+!
+! Bold, Italic, Underline
+*.colorBD:     #daddd7
+!*.colorIT:
+!*.colorUL:

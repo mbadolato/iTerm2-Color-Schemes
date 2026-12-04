@@ -1,0 +1,41 @@
+(
+    name: "Condo — The Fallen Butler",
+    foreground: "#e3e1db",
+    background: "#221227",
+    cursor: "#efa187",
+    bright_foreground: "#e3e1db",
+    dim_foreground: "#75657c",
+
+    normal: (
+        black: "#3c2b42",
+        red: "#eb7e63",
+        green: "#88b24b",
+        yellow: "#c49a4a",
+        blue: "#7ba4d9",
+        magenta: "#b590d0",
+        cyan: "#74adb0",
+        white: "#e3e1db"
+    ),
+
+    bright: (
+        black: "#75657c",
+        red: "#ffad8d",
+        green: "#b7d176",
+        yellow: "#e2bf7d",
+        blue: "#a3c7f6",
+        magenta: "#d5b5ee",
+        cyan: "#9ecfd1",
+        white: "#f6f5f1"
+    ),
+
+    dim: (
+        black: "#3c2b42",
+        red: "#eb7e63",
+        green: "#88b24b",
+        yellow: "#c49a4a",
+        blue: "#7ba4d9",
+        magenta: "#b590d0",
+        cyan: "#74adb0",
+        white: "#e3e1db"
+    ),
+)

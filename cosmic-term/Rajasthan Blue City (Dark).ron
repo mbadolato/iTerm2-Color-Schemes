@@ -1,0 +1,41 @@
+(
+    name: "Rajasthan Blue City (Dark)",
+    foreground: "#f2eadf",
+    background: "#13273c",
+    cursor: "#ff9f45",
+    bright_foreground: "#f2eadf",
+    dim_foreground: "#939ea7",
+
+    normal: (
+        black: "#5a6f85",
+        red: "#f2707a",
+        green: "#8fd47a",
+        yellow: "#f2c75c",
+        blue: "#6cc0ff",
+        magenta: "#e486d9",
+        cyan: "#4fd6c8",
+        white: "#b7b9b6"
+    ),
+
+    bright: (
+        black: "#939ea7",
+        red: "#f2707a",
+        green: "#8fd47a",
+        yellow: "#f2c75c",
+        blue: "#6cc0ff",
+        magenta: "#e486d9",
+        cyan: "#4fd6c8",
+        white: "#f2eadf"
+    ),
+
+    dim: (
+        black: "#5a6f85",
+        red: "#f2707a",
+        green: "#8fd47a",
+        yellow: "#f2c75c",
+        blue: "#6cc0ff",
+        magenta: "#e486d9",
+        cyan: "#4fd6c8",
+        white: "#b7b9b6"
+    ),
+)

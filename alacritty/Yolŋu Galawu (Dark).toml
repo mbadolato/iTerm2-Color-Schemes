@@ -1,0 +1,33 @@
+# Colors (Yolŋu Galawu (Dark))
+
+[colors.bright]
+black = '#9b8e7e'
+blue = '#82aef0'
+cyan = '#6cccd0'
+green = '#8cc878'
+magenta = '#de8ad0'
+red = '#f07e6e'
+white = '#ac9f90'
+yellow = '#f0cc5a'
+
+[colors.cursor]
+cursor = '#ead072'
+text = '#1f1712'
+
+[colors.normal]
+black = '#5e5348'
+blue = '#82aef0'
+cyan = '#6cccd0'
+green = '#8cc878'
+magenta = '#de8ad0'
+red = '#f07e6e'
+white = '#a89c8e'
+yellow = '#f0cc5a'
+
+[colors.primary]
+background = '#1f1712'
+foreground = '#ac9f90'
+
+[colors.selection]
+background = '#493326'
+text = '#ac9f90'

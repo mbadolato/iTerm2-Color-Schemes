@@ -1,0 +1,33 @@
+# Colors (Kuumba Canvas)
+
+[colors.bright]
+black = '#313434'
+blue = '#294668'
+cyan = '#1d4d51'
+green = '#2f4a2e'
+magenta = '#5a3b5d'
+red = '#742f34'
+white = '#403d3a'
+yellow = '#5d411b'
+
+[colors.cursor]
+cursor = '#7b5524'
+text = '#ecd5ba'
+
+[colors.normal]
+black = '#414444'
+blue = '#365c89'
+cyan = '#26656b'
+green = '#3e623c'
+magenta = '#774e7b'
+red = '#993e45'
+white = '#54504c'
+yellow = '#7b5524'
+
+[colors.primary]
+background = '#ecd5ba'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#365c89'
+text = '#ffffff'

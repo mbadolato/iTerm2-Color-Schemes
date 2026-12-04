@@ -1,0 +1,17 @@
+[meta]
+name = "Tanaka — Thanks Sam"
+mode = "dark"
+
+[terminal]
+foreground = "#f4f2e9"
+background = "#0d216a"
+palette = [
+    "#060f3e", "#ff5b37", "#66b27c", "#f6ae2f",
+    "#5f8df3", "#f46286", "#7cb7d6", "#cecbbc",
+    "#6f87b1", "#ff8a3f", "#8ed690", "#ffdd30",
+    "#91b7fe", "#ff8d9d", "#b6daf1", "#f3f2ec",
+]
+cursor = "#ffd335"
+cursor-text = "#0d216a"
+selection-background = "#901f17"
+selection-foreground = "#f4f2e9"

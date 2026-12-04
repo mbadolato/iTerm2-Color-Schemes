@@ -1,0 +1,41 @@
+(
+    name: "Banana Buggies",
+    foreground: "#fff3d9",
+    background: "#245b70",
+    cursor: "#e9bfec",
+    bright_foreground: "#fff3d9",
+    dim_foreground: "#cccccd",
+
+    normal: (
+        black: "#1f2027",
+        red: "#f7bec1",
+        green: "#b9db82",
+        yellow: "#f3cc7b",
+        blue: "#b5cef6",
+        magenta: "#e9bfec",
+        cyan: "#94d9cc",
+        white: "#ded3c6"
+    ),
+
+    bright: (
+        black: "#cccccd",
+        red: "#f9d0d2",
+        green: "#cce5a4",
+        yellow: "#f6da9f",
+        blue: "#c9dbf8",
+        magenta: "#efd0f1",
+        cyan: "#b1e3da",
+        white: "#e7dfd5"
+    ),
+
+    dim: (
+        black: "#1f2027",
+        red: "#f7bec1",
+        green: "#b9db82",
+        yellow: "#f3cc7b",
+        blue: "#b5cef6",
+        magenta: "#e9bfec",
+        cyan: "#94d9cc",
+        white: "#ded3c6"
+    ),
+)

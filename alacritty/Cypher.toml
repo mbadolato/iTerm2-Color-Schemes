@@ -1,0 +1,33 @@
+# Colors (Cypher)
+
+[colors.bright]
+black = '#8c8f8f'
+blue = '#b3cbd8'
+cyan = '#a7d3c3'
+green = '#c4d7a7'
+magenta = '#d7b7c4'
+red = '#f0b0a5'
+white = '#d3d6cf'
+yellow = '#e6cfa6'
+
+[colors.cursor]
+cursor = '#b2ca8b'
+text = '#3b1c1f'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#9bbacc'
+cyan = '#8bc5b0'
+green = '#b2ca8b'
+magenta = '#caa0b2'
+red = '#eb9789'
+white = '#c5c9c0'
+yellow = '#dec08a'
+
+[colors.primary]
+background = '#3b1c1f'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#5c4243'
+text = '#dedcd3'

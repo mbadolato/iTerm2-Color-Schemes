@@ -1,0 +1,17 @@
+[meta]
+name = "Umoja Afterglow"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#172b24"
+palette = [
+    "#aeb5b6", "#e8a395", "#a9d29f", "#e5c275",
+    "#9cbedd", "#d0a7ce", "#91cbc1", "#c5c9c0",
+    "#c1c7c8", "#eeb9ae", "#beddb6", "#ebd196",
+    "#b4cee5", "#dbbcda", "#abd7d0", "#d3d6cf",
+]
+cursor = "#e5c275"
+cursor-text = "#172b24"
+selection-background = "#3f4e47"
+selection-foreground = "#dedcd3"

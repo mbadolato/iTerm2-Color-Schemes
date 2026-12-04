@@ -1,0 +1,33 @@
+# Colors (Kerala Backwaters (Dark))
+
+[colors.bright]
+black = '#8b988c'
+blue = '#6cb8f5'
+cyan = '#4fd1cc'
+green = '#a8d67a'
+magenta = '#ec8eba'
+red = '#f27560'
+white = '#f0eadb'
+yellow = '#edcb5e'
+
+[colors.cursor]
+cursor = '#e3b84a'
+text = '#0f2219'
+
+[colors.normal]
+black = '#55655b'
+blue = '#6cb8f5'
+cyan = '#4fd1cc'
+green = '#a8d67a'
+magenta = '#ec8eba'
+red = '#f27560'
+white = '#b0b6ae'
+yellow = '#edcb5e'
+
+[colors.primary]
+background = '#0f2219'
+foreground = '#f0eadb'
+
+[colors.selection]
+background = '#26443a'
+text = '#f0eadb'

@@ -1,0 +1,33 @@
+# Colors (Oxocarbon Grey)
+
+[colors.bright]
+black = '#6e747d'
+blue = '#7189b3'
+cyan = '#3ddbd9'
+green = '#42be65'
+magenta = '#ff7eb6'
+red = '#ee5396'
+white = '#dde1e6'
+yellow = '#be95ff'
+
+[colors.cursor]
+cursor = '#dde1e6'
+text = '#1b1c1f'
+
+[colors.normal]
+black = '#33353b'
+blue = '#78a9ff'
+cyan = '#08bdba'
+green = '#42be65'
+magenta = '#ff7eb6'
+red = '#ee5396'
+white = '#aeb4be'
+yellow = '#be95ff'
+
+[colors.primary]
+background = '#1b1c1f'
+foreground = '#dde1e6'
+
+[colors.selection]
+background = '#2e384c'
+text = '#ffffff'

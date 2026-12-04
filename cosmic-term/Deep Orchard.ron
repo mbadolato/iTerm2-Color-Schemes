@@ -1,0 +1,41 @@
+(
+    name: "Deep Orchard",
+    foreground: "#dedcd3",
+    background: "#14271d",
+    cursor: "#e0c48d",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#bec4c4",
+
+    normal: (
+        black: "#aab1b1",
+        red: "#dea28f",
+        green: "#b5cfa2",
+        yellow: "#e0c48d",
+        blue: "#a5bed3",
+        magenta: "#c8abc5",
+        cyan: "#a0cdc0",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#bec4c4",
+        red: "#e6b8aa",
+        green: "#c7dbb8",
+        yellow: "#e7d2a8",
+        blue: "#bbcede",
+        magenta: "#d5bfd3",
+        cyan: "#b7d9cf",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#aab1b1",
+        red: "#dea28f",
+        green: "#b5cfa2",
+        yellow: "#e0c48d",
+        blue: "#a5bed3",
+        magenta: "#c8abc5",
+        cyan: "#a0cdc0",
+        white: "#c5c9c0"
+    ),
+)

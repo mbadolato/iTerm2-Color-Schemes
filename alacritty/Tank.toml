@@ -1,0 +1,33 @@
+# Colors (Tank)
+
+[colors.bright]
+black = '#acb3b4'
+blue = '#b1d1e0'
+cyan = '#abdacd'
+green = '#bcd4b2'
+magenta = '#d2c3d4'
+red = '#e7b9a9'
+white = '#d3d6cf'
+yellow = '#e4d0a6'
+
+[colors.cursor]
+cursor = '#a7c69a'
+text = '#172c30'
+
+[colors.normal]
+black = '#929b9c'
+blue = '#98c2d6'
+cyan = '#91cebd'
+green = '#a7c69a'
+magenta = '#c4b0c7'
+red = '#dfa38e'
+white = '#c5c9c0'
+yellow = '#dbc18a'
+
+[colors.primary]
+background = '#172c30'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3f4f51'
+text = '#dedcd3'

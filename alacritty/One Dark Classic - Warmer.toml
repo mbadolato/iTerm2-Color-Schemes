@@ -1,0 +1,33 @@
+# Colors (One Dark Classic - Warmer)
+
+[colors.bright]
+black = '#5a5b5e'
+blue = '#57a5e5'
+cyan = '#51a8b3'
+green = '#8fb573'
+magenta = '#bb70d2'
+red = '#de5d68'
+white = '#a7aab0'
+yellow = '#dbb671'
+
+[colors.cursor]
+cursor = '#a7aab0'
+text = '#232326'
+
+[colors.normal]
+black = '#101012'
+blue = '#57a5e5'
+cyan = '#51a8b3'
+green = '#8fb573'
+magenta = '#bb70d2'
+red = '#de5d68'
+white = '#a7aab0'
+yellow = '#dbb671'
+
+[colors.primary]
+background = '#232326'
+foreground = '#a7aab0'
+
+[colors.selection]
+background = '#37383d'
+text = '#a7aab0'

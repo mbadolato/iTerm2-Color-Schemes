@@ -1,0 +1,33 @@
+# Colors (Pelton — Winter)
+
+[colors.bright]
+black = '#7a7f96'
+blue = '#1e4b8f'
+cyan = '#115d68'
+green = '#11604d'
+magenta = '#7f2978'
+red = '#91281a'
+white = '#f9f7fd'
+yellow = '#75500f'
+
+[colors.cursor]
+cursor = '#ab54a3'
+text = '#f0ebfc'
+
+[colors.normal]
+black = '#40465e'
+blue = '#3262ac'
+cyan = '#187482'
+green = '#187760'
+magenta = '#9a3e92'
+red = '#ae3e2e'
+white = '#bdacaa'
+yellow = '#8e6115'
+
+[colors.primary]
+background = '#f0ebfc'
+foreground = '#383e58'
+
+[colors.selection]
+background = '#ecc6e7'
+text = '#383e58'

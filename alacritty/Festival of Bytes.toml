@@ -1,0 +1,33 @@
+# Colors (Festival of Bytes)
+
+[colors.bright]
+black = '#d9dcdd'
+blue = '#cbdef5'
+cyan = '#c0e2e6'
+green = '#d3e0c7'
+magenta = '#e1d7ee'
+red = '#f0d6d3'
+white = '#daddd7'
+yellow = '#f4dba6'
+
+[colors.cursor]
+cursor = '#f0d08a'
+text = '#315c78'
+
+[colors.normal]
+black = '#cdd1d2'
+blue = '#bad3f2'
+cyan = '#acd9de'
+green = '#c5d6b5'
+magenta = '#d8cbe9'
+red = '#ebc9c5'
+white = '#ced2ca'
+yellow = '#f0d08a'
+
+[colors.primary]
+background = '#315c78'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#54768a'
+text = '#dedcd3'

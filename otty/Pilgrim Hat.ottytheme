@@ -1,0 +1,17 @@
+[meta]
+name = "Pilgrim Hat"
+mode = "dark"
+
+[terminal]
+foreground = "#f8ead5"
+background = "#171920"
+palette = [
+    "#313239", "#d06161", "#7acf5e", "#cfad5e",
+    "#6182d0", "#cf5ebc", "#5ecfb3", "#dcd4c7",
+    "#838487", "#de9090", "#a2dd8e", "#ddc68e",
+    "#90a8de", "#dd8ed0", "#8eddca", "#e7e1d8",
+]
+cursor = "#cfad5e"
+cursor-text = "#171920"
+selection-background = "#6182d0"
+selection-foreground = "#171920"

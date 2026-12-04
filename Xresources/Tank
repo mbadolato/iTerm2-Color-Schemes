@@ -1,0 +1,43 @@
+!
+! Tank
+!
+*.foreground:  #dedcd3
+*.background:  #172c30
+*.cursorColor: #a7c69a
+!
+! Black
+*.color0:      #929b9c
+*.color8:      #acb3b4
+!
+! Red
+*.color1:      #dfa38e
+*.color9:      #e7b9a9
+!
+! Green
+*.color2:      #a7c69a
+*.color10:     #bcd4b2
+!
+! Yellow
+*.color3:      #dbc18a
+*.color11:     #e4d0a6
+!
+! Blue
+*.color4:      #98c2d6
+*.color12:     #b1d1e0
+!
+! Magenta
+*.color5:      #c4b0c7
+*.color13:     #d2c3d4
+!
+! Cyan
+*.color6:      #91cebd
+*.color14:     #abdacd
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

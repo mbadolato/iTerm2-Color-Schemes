@@ -1,0 +1,41 @@
+(
+    name: "Demuth — Buildings Lancaster",
+    foreground: "#0e2f86",
+    background: "#a0dffb",
+    cursor: "#c73a33",
+    bright_foreground: "#0e2f86",
+    dim_foreground: "#4f5d6c",
+
+    normal: (
+        black: "#2d232a",
+        red: "#b70120",
+        green: "#5e5418",
+        yellow: "#755704",
+        blue: "#00459b",
+        magenta: "#711b2b",
+        cyan: "#04628b",
+        white: "#6aa0b9"
+    ),
+
+    bright: (
+        black: "#4f5d6c",
+        red: "#99011a",
+        green: "#504600",
+        yellow: "#614804",
+        blue: "#003983",
+        magenta: "#69001f",
+        cyan: "#025174",
+        white: "#93cee9"
+    ),
+
+    dim: (
+        black: "#2d232a",
+        red: "#b70120",
+        green: "#5e5418",
+        yellow: "#755704",
+        blue: "#00459b",
+        magenta: "#711b2b",
+        cyan: "#04628b",
+        white: "#6aa0b9"
+    ),
+)

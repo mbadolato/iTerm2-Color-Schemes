@@ -17,13 +17,13 @@ hi Normal guifg=#3760bf guibg=#e1e2e7
 hi Comment guifg=#a1a6c5
 hi Constant guifg=#8c6c3e
 hi Identifier guifg=#2e7de9
-hi Statement guifg=#f52a65
-hi PreProc guifg=#9854f1
-hi Type guifg=#587539
-hi Special guifg=#007197
-hi Underlined guifg=#2e7de9 gui=underline
+hi Statement guifg=#ff4774
+hi PreProc guifg=#a463ff
+hi Type guifg=#5c8524
+hi Special guifg=#007ea8
+hi Underlined guifg=#358aff gui=underline
 hi Error guifg=#f52a65 guibg=#e1e2e7
-hi Todo guifg=#8c6c3e guibg=#e1e2e7
+hi Todo guifg=#a27629 guibg=#e1e2e7
 
 " Additional groups for better compatibility
 hi String guifg=#587539
@@ -34,27 +34,27 @@ hi Float guifg=#8c6c3e
 
 hi Function guifg=#2e7de9
 
-hi Conditional guifg=#f52a65
-hi Repeat guifg=#f52a65
-hi Label guifg=#f52a65
+hi Conditional guifg=#ff4774
+hi Repeat guifg=#ff4774
+hi Label guifg=#ff4774
 hi Operator guifg=#6172b0
-hi Keyword guifg=#f52a65
+hi Keyword guifg=#ff4774
 hi Exception guifg=#f52a65
 
-hi Include guifg=#9854f1
-hi Define guifg=#9854f1
-hi Macro guifg=#9854f1
-hi PreCondit guifg=#9854f1
+hi Include guifg=#a463ff
+hi Define guifg=#a463ff
+hi Macro guifg=#a463ff
+hi PreCondit guifg=#a463ff
 
-hi StorageClass guifg=#587539
-hi Structure guifg=#587539
-hi Typedef guifg=#587539
+hi StorageClass guifg=#5c8524
+hi Structure guifg=#5c8524
+hi Typedef guifg=#5c8524
 
-hi SpecialChar guifg=#007197
-hi Tag guifg=#007197
+hi SpecialChar guifg=#007ea8
+hi Tag guifg=#007ea8
 hi Delimiter guifg=#6172b0
 hi SpecialComment guifg=#a1a6c5
-hi Debug guifg=#8c6c3e
+hi Debug guifg=#a27629
 
 hi Ignore guifg=#e1e2e7
 
@@ -67,8 +67,8 @@ hi CursorColumn guibg=#99a7df
 hi Visual guibg=#99a7df
 
 " Search highlighting
-hi Search guibg=#8c6c3e guifg=#e1e2e7
-hi IncSearch guibg=#8c6c3e guifg=#e1e2e7
+hi Search guibg=#a27629 guifg=#e1e2e7
+hi IncSearch guibg=#a27629 guifg=#e1e2e7
 
 " Line numbers
 hi LineNr guifg=#a1a6c5

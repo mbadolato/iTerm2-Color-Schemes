@@ -1,0 +1,41 @@
+(
+    name: "Apoc",
+    foreground: "#dedcd3",
+    background: "#252b1b",
+    cursor: "#a5c18a",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#909393",
+
+    normal: (
+        black: "#151b1b",
+        red: "#d59b88",
+        green: "#a5c18a",
+        yellow: "#d7bf80",
+        blue: "#a0bac9",
+        magenta: "#bea4c0",
+        cyan: "#8fc4ad",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#909393",
+        red: "#dfb3a5",
+        green: "#bbd0a6",
+        yellow: "#e1ce9e",
+        blue: "#b7cbd6",
+        magenta: "#cebacf",
+        cyan: "#aad2c1",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#d59b88",
+        green: "#a5c18a",
+        yellow: "#d7bf80",
+        blue: "#a0bac9",
+        magenta: "#bea4c0",
+        cyan: "#8fc4ad",
+        white: "#c5c9c0"
+    ),
+)

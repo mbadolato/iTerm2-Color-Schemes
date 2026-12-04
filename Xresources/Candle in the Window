@@ -1,0 +1,43 @@
+!
+! Candle in the Window
+!
+*.foreground:  #dedcd3
+*.background:  #21243b
+*.cursorColor: #f0d08a
+!
+! Black
+*.color0:      #151b1b
+*.color8:      #8c8f8f
+!
+! Red
+*.color1:      #dda19a
+*.color9:      #e5b8b2
+!
+! Green
+*.color2:      #b7cca4
+*.color10:     #c8d8ba
+!
+! Yellow
+*.color3:      #f0d08a
+*.color11:     #f4dba6
+!
+! Blue
+*.color4:      #a8c7ef
+*.color12:     #bdd4f3
+!
+! Magenta
+*.color5:      #c5b3df
+*.color13:     #d3c5e7
+!
+! Cyan
+*.color6:      #a2d4da
+*.color14:     #b8dee3
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

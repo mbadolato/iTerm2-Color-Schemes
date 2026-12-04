@@ -1,0 +1,33 @@
+# Colors (Stranger Theme Upside Down)
+
+[colors.bright]
+black = '#7a8495'
+blue = '#7fcdff'
+cyan = '#74d4e0'
+green = '#b6e197'
+magenta = '#e496fb'
+red = '#fe8a93'
+white = '#ffffff'
+yellow = '#ffde99'
+
+[colors.cursor]
+cursor = '#f8f8f2'
+text = '#0d1117'
+
+[colors.normal]
+black = '#35393f'
+blue = '#61afef'
+cyan = '#56b6c2'
+green = '#98c379'
+magenta = '#c678dd'
+red = '#e06c75'
+white = '#f8f8f2'
+yellow = '#e5c07b'
+
+[colors.primary]
+background = '#0d1117'
+foreground = '#f8f8f2'
+
+[colors.selection]
+background = '#2a3c4a'
+text = '#f8f8f2'

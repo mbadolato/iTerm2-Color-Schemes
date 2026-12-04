@@ -1,0 +1,33 @@
+# Colors (De Amaral — Cenit 2)
+
+[colors.bright]
+black = '#785b55'
+blue = '#bc866a'
+cyan = '#e4b89b'
+green = '#dea757'
+magenta = '#f37f78'
+red = '#ff5c33'
+white = '#f8ece3'
+yellow = '#ffca61'
+
+[colors.cursor]
+cursor = '#ee5e23'
+text = '#290602'
+
+[colors.normal]
+black = '#1a0201'
+blue = '#9f7661'
+cyan = '#c8a690'
+green = '#bf965d'
+magenta = '#cd7670'
+red = '#d95737'
+white = '#d1b8a5'
+yellow = '#e1b767'
+
+[colors.primary]
+background = '#290602'
+foreground = '#e4d0c1'
+
+[colors.selection]
+background = '#561f14'
+text = '#e4d0c1'

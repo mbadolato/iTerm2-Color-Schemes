@@ -1,0 +1,33 @@
+# Colors (The Waterfront)
+
+[colors.bright]
+black = '#9a9fa3'
+blue = '#bdd2e0'
+cyan = '#acd0cd'
+green = '#c5d4ac'
+magenta = '#d2c0d7'
+red = '#e2b6aa'
+white = '#dde0da'
+yellow = '#e0cda4'
+
+[colors.cursor]
+cursor = '#d4bb82'
+text = '#26363e'
+
+[colors.normal]
+black = '#16232a'
+blue = '#a4c2d5'
+cyan = '#8dbfba'
+green = '#afc48d'
+magenta = '#c1a9c8'
+red = '#d79b8b'
+white = '#d0d4cc'
+yellow = '#d4bb82'
+
+[colors.primary]
+background = '#26363e'
+foreground = '#efeadd'
+
+[colors.selection]
+background = '#4e5a5e'
+text = '#efeadd'

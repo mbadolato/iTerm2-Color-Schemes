@@ -1,0 +1,18 @@
+[meta]
+name = "Stranger Theme Upside Down"
+mode = "dark"
+author = "Stranger Theme (https://github.com/stranger-theme/stranger-theme)"
+
+[terminal]
+foreground = "#f8f8f2"
+background = "#0d1117"
+palette = [
+    "#35393f", "#e06c75", "#98c379", "#e5c07b",
+    "#61afef", "#c678dd", "#56b6c2", "#f8f8f2",
+    "#7a8495", "#fe8a93", "#b6e197", "#ffde99",
+    "#7fcdff", "#e496fb", "#74d4e0", "#ffffff",
+]
+cursor = "#f8f8f2"
+cursor-text = "#0d1117"
+selection-background = "#2a3c4a"
+selection-foreground = "#f8f8f2"

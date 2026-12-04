@@ -1,0 +1,33 @@
+# Colors (Snowglobe Stories)
+
+[colors.bright]
+black = '#313434'
+blue = '#243d5b'
+cyan = '#184145'
+green = '#2a4128'
+magenta = '#4d334f'
+red = '#64282e'
+white = '#3e3b39'
+yellow = '#503717'
+
+[colors.cursor]
+cursor = '#69481e'
+text = '#e6f2f1'
+
+[colors.normal]
+black = '#414444'
+blue = '#2f5078'
+cyan = '#20565b'
+green = '#375635'
+magenta = '#654368'
+red = '#84353c'
+white = '#524e4b'
+yellow = '#69481e'
+
+[colors.primary]
+background = '#e6f2f1'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2f5078'
+text = '#ffffff'

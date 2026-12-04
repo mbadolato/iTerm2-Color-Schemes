@@ -1,0 +1,33 @@
+# Colors (Mazao Morning)
+
+[colors.bright]
+black = '#313434'
+blue = '#243e5d'
+cyan = '#194347'
+green = '#2b4329'
+magenta = '#4e3451'
+red = '#66292e'
+white = '#3f3c39'
+yellow = '#513718'
+
+[colors.cursor]
+cursor = '#6a491f'
+text = '#e3c17b'
+
+[colors.normal]
+black = '#414444'
+blue = '#30527a'
+cyan = '#21585d'
+green = '#385836'
+magenta = '#67446b'
+red = '#86363d'
+white = '#534f4b'
+yellow = '#6a491f'
+
+[colors.primary]
+background = '#e3c17b'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#30527a'
+text = '#ffffff'

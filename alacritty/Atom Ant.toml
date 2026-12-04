@@ -1,0 +1,33 @@
+# Colors (Atom Ant)
+
+[colors.bright]
+black = '#d2d2d4'
+blue = '#d0e0f9'
+cyan = '#bae7df'
+green = '#d0e7aa'
+magenta = '#f1d6f3'
+red = '#fad5d8'
+white = '#e7dfd5'
+yellow = '#f6dba2'
+
+[colors.cursor]
+cursor = '#ecc7ef'
+text = '#a52b31'
+
+[colors.normal]
+black = '#1f2027'
+blue = '#bed4f7'
+cyan = '#a1ded3'
+green = '#bede8b'
+magenta = '#ecc7ef'
+red = '#f8c6c9'
+white = '#ded3c6'
+yellow = '#f3ce7f'
+
+[colors.primary]
+background = '#a52b31'
+foreground = '#fff3d9'
+
+[colors.selection]
+background = '#f3ce7f'
+text = '#a52b31'

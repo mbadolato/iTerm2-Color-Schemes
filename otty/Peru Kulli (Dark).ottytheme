@@ -1,0 +1,18 @@
+[meta]
+name = "Peru Kulli (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#f8ece0"
+background = "#480f50"
+palette = [
+    "#916a97", "#ff7e76", "#93e195", "#f4d660",
+    "#80bdfb", "#f19fd6", "#73dfdf", "#d7c8da",
+    "#caabcf", "#ff7e76", "#93e195", "#f4d660",
+    "#80bdfb", "#f19fd6", "#73dfdf", "#f8ece0",
+]
+cursor = "#f4d660"
+cursor-text = "#480f50"
+selection-background = "#374573"
+selection-foreground = "#f8ece0"

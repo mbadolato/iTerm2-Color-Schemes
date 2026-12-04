@@ -1,0 +1,17 @@
+[meta]
+name = "Condo — Untitled 1983"
+mode = "dark"
+
+[terminal]
+foreground = "#f0dfc0"
+background = "#141005"
+palette = [
+    "#363021", "#f57055", "#93a958", "#e18528",
+    "#919bca", "#e27a8c", "#7aa9a8", "#f0dfc0",
+    "#686350", "#ffa889", "#bfc97c", "#f5b25a",
+    "#b5bfe8", "#faa3c4", "#a2cac9", "#fff4e0",
+]
+cursor = "#f2823b"
+cursor-text = "#141005"
+selection-background = "#4a241c"
+selection-foreground = "#f0dfc0"

@@ -1,0 +1,33 @@
+# Colors (Returning Light)
+
+[colors.bright]
+black = '#313434'
+blue = '#243e5c'
+cyan = '#1d4e52'
+green = '#2f4a2e'
+magenta = '#513654'
+red = '#66292e'
+white = '#403d3a'
+yellow = '#5b3f1b'
+
+[colors.cursor]
+cursor = '#785323'
+text = '#f4e7cb'
+
+[colors.normal]
+black = '#414444'
+blue = '#305279'
+cyan = '#26666c'
+green = '#3e623c'
+magenta = '#6b476e'
+red = '#86363d'
+white = '#54504c'
+yellow = '#785323'
+
+[colors.primary]
+background = '#f4e7cb'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#305279'
+text = '#ffffff'

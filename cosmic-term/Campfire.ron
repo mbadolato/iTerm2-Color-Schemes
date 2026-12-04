@@ -1,0 +1,41 @@
+(
+    name: "Campfire",
+    foreground: "#efeadd",
+    background: "#0b0000",
+    cursor: "#edb96a",
+    bright_foreground: "#efeadd",
+    dim_foreground: "#7e7671",
+
+    normal: (
+        black: "#24160e",
+        red: "#e49376",
+        green: "#b6c292",
+        yellow: "#edb96a",
+        blue: "#9eb4d0",
+        magenta: "#c7b1b2",
+        cyan: "#a8c9c7",
+        white: "#d8c9ae"
+    ),
+
+    bright: (
+        black: "#7e7671",
+        red: "#ebb09b",
+        green: "#cad2af",
+        yellow: "#f2cc92",
+        blue: "#b8c8dd",
+        magenta: "#d6c6c7",
+        cyan: "#bfd8d6",
+        white: "#e3d8c4"
+    ),
+
+    dim: (
+        black: "#24160e",
+        red: "#e49376",
+        green: "#b6c292",
+        yellow: "#edb96a",
+        blue: "#9eb4d0",
+        magenta: "#c7b1b2",
+        cyan: "#a8c9c7",
+        white: "#d8c9ae"
+    ),
+)

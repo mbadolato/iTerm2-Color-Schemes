@@ -1,0 +1,17 @@
+[meta]
+name = "🇺🇸 U.S. Air Force"
+mode = "dark"
+
+[terminal]
+foreground = "#eef4fd"
+background = "#00308f"
+palette = [
+    "#0a1a3d", "#f1a5af", "#bcdaac", "#f0d18e",
+    "#a8c8f2", "#d0b7ec", "#a3dad9", "#d9e1eb",
+    "#a1b7d8", "#ffc6cf", "#dbefc9", "#ffe6af",
+    "#cde3ff", "#eddcff", "#c9f1ee", "#ffffff",
+]
+cursor = "#a3dad9"
+cursor-text = "#00308f"
+selection-background = "#ffffff"
+selection-foreground = "#00308f"

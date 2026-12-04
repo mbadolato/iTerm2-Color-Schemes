@@ -1,0 +1,12 @@
+# Fleegle
+[colors]
+foreground = "#241a22"
+background = "#d1b184"
+cursor_bg = "#6e296e"
+cursor_border = "#6e296e"
+cursor_fg = "#d1b184"
+selection_bg = "#163f82"
+selection_fg = "#fff9ee"
+
+ansi = ["#211b20","#812138","#254e2b","#683a0e","#163f82","#6e296e","#064e50","#4c3c32"]
+brights = ["#181417","#5e1829","#1b391f","#4c2a0a","#102e5f","#501e50","#04393a","#372c25"]

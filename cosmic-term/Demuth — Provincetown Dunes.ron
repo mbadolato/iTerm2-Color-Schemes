@@ -1,0 +1,41 @@
+(
+    name: "Demuth — Provincetown Dunes",
+    foreground: "#3d1a52",
+    background: "#fde4e7",
+    cursor: "#d33c36",
+    bright_foreground: "#3d1a52",
+    dim_foreground: "#746278",
+
+    normal: (
+        black: "#3d1a52",
+        red: "#cb1325",
+        green: "#6c6332",
+        yellow: "#915d01",
+        blue: "#1d4fd3",
+        magenta: "#aa3791",
+        cyan: "#7057bb",
+        white: "#c0a6a9"
+    ),
+
+    bright: (
+        black: "#746278",
+        red: "#b0041c",
+        green: "#5f5402",
+        yellow: "#7b4e01",
+        blue: "#0032df",
+        magenta: "#a10186",
+        cyan: "#663ac1",
+        white: "#ecd4d7"
+    ),
+
+    dim: (
+        black: "#3d1a52",
+        red: "#cb1325",
+        green: "#6c6332",
+        yellow: "#915d01",
+        blue: "#1d4fd3",
+        magenta: "#aa3791",
+        cyan: "#7057bb",
+        white: "#c0a6a9"
+    ),
+)

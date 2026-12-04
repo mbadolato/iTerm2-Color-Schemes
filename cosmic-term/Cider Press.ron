@@ -1,0 +1,41 @@
+(
+    name: "Cider Press",
+    foreground: "#f8ead5",
+    background: "#3c2b16",
+    cursor: "#d5a758",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c1b7ac",
+
+    normal: (
+        black: "#a69889",
+        red: "#d88765",
+        green: "#a1d558",
+        yellow: "#d5a758",
+        blue: "#90b2e3",
+        magenta: "#dc74b9",
+        cyan: "#7edfbe",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c1b7ac",
+        red: "#e4ab93",
+        green: "#bde28a",
+        yellow: "#e2c18a",
+        blue: "#b1c9eb",
+        magenta: "#e79ece",
+        cyan: "#a5e9d2",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#a69889",
+        red: "#d88765",
+        green: "#a1d558",
+        yellow: "#d5a758",
+        blue: "#90b2e3",
+        magenta: "#dc74b9",
+        cyan: "#7edfbe",
+        white: "#dcd4c7"
+    ),
+)

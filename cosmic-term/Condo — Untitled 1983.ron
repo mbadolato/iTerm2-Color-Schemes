@@ -1,0 +1,41 @@
+(
+    name: "Condo — Untitled 1983",
+    foreground: "#f0dfc0",
+    background: "#141005",
+    cursor: "#f2823b",
+    bright_foreground: "#f0dfc0",
+    dim_foreground: "#686350",
+
+    normal: (
+        black: "#363021",
+        red: "#f57055",
+        green: "#93a958",
+        yellow: "#e18528",
+        blue: "#919bca",
+        magenta: "#e27a8c",
+        cyan: "#7aa9a8",
+        white: "#f0dfc0"
+    ),
+
+    bright: (
+        black: "#686350",
+        red: "#ffa889",
+        green: "#bfc97c",
+        yellow: "#f5b25a",
+        blue: "#b5bfe8",
+        magenta: "#faa3c4",
+        cyan: "#a2cac9",
+        white: "#fff4e0"
+    ),
+
+    dim: (
+        black: "#363021",
+        red: "#f57055",
+        green: "#93a958",
+        yellow: "#e18528",
+        blue: "#919bca",
+        magenta: "#e27a8c",
+        cyan: "#7aa9a8",
+        white: "#f0dfc0"
+    ),
+)

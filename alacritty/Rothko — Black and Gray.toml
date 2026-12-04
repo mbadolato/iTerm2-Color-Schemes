@@ -1,0 +1,33 @@
+# Colors (Rothko — Black and Gray)
+
+[colors.bright]
+black = '#807b73'
+blue = '#8da8cf'
+cyan = '#b0c5db'
+green = '#b4b2ab'
+magenta = '#a1a6b2'
+red = '#c79c80'
+white = '#edeef2'
+yellow = '#dcd1be'
+
+[colors.cursor]
+cursor = '#7c94b7'
+text = '#2e2922'
+
+[colors.normal]
+black = '#221f19'
+blue = '#7f94b1'
+cyan = '#a0b0c1'
+green = '#a09e99'
+magenta = '#8e929b'
+red = '#ab8b75'
+white = '#babec5'
+yellow = '#c5bcae'
+
+[colors.primary]
+background = '#2e2922'
+foreground = '#d1d4da'
+
+[colors.selection]
+background = '#574a33'
+text = '#d1d4da'

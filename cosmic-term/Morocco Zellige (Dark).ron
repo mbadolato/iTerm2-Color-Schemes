@@ -1,0 +1,41 @@
+(
+    name: "Morocco Zellige (Dark)",
+    foreground: "#f1f0e3",
+    background: "#0a4036",
+    cursor: "#ffe27a",
+    bright_foreground: "#f1f0e3",
+    dim_foreground: "#97cdbe",
+
+    normal: (
+        black: "#5e9a89",
+        red: "#ffa48c",
+        green: "#9eeba8",
+        yellow: "#ffe27a",
+        blue: "#93b8ff",
+        magenta: "#f5a3d0",
+        cyan: "#6ee3da",
+        white: "#b5d8cd"
+    ),
+
+    bright: (
+        black: "#97cdbe",
+        red: "#ffa48c",
+        green: "#9eeba8",
+        yellow: "#ffe27a",
+        blue: "#93b8ff",
+        magenta: "#f5a3d0",
+        cyan: "#6ee3da",
+        white: "#f1f0e3"
+    ),
+
+    dim: (
+        black: "#5e9a89",
+        red: "#ffa48c",
+        green: "#9eeba8",
+        yellow: "#ffe27a",
+        blue: "#93b8ff",
+        magenta: "#f5a3d0",
+        cyan: "#6ee3da",
+        white: "#b5d8cd"
+    ),
+)

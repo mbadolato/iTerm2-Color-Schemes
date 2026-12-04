@@ -1,0 +1,41 @@
+(
+    name: "Ndebele Nzima (Dark)",
+    foreground: "#bdbbb3",
+    background: "#161615",
+    cursor: "#f07a68",
+    bright_foreground: "#bdbbb3",
+    dim_foreground: "#908e86",
+
+    normal: (
+        black: "#565550",
+        red: "#f07e70",
+        green: "#8cd47e",
+        yellow: "#f2cf5a",
+        blue: "#7cb4f2",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#a19f97"
+    ),
+
+    bright: (
+        black: "#908e86",
+        red: "#f07e70",
+        green: "#8cd47e",
+        yellow: "#f2cf5a",
+        blue: "#7cb4f2",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#bdbbb3"
+    ),
+
+    dim: (
+        black: "#565550",
+        red: "#f07e70",
+        green: "#8cd47e",
+        yellow: "#f2cf5a",
+        blue: "#7cb4f2",
+        magenta: "#e08ada",
+        cyan: "#6dcfd8",
+        white: "#a19f97"
+    ),
+)

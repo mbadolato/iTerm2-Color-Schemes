@@ -1,0 +1,33 @@
+# Colors (Stone)
+
+[colors.bright]
+black = '#979b94'
+blue = '#b3c1ca'
+cyan = '#b2c8c0'
+green = '#c1c7ac'
+magenta = '#c4b4bf'
+red = '#d1ada3'
+white = '#eceae3'
+yellow = '#d4c5a1'
+
+[colors.cursor]
+cursor = '#d8d3c4'
+text = '#2b2e2b'
+
+[colors.normal]
+black = '#191c1a'
+blue = '#9fafb9'
+cyan = '#9fb5ae'
+green = '#aeb59a'
+magenta = '#b3a2ae'
+red = '#c29b91'
+white = '#c6c5bd'
+yellow = '#c3b38d'
+
+[colors.primary]
+background = '#4e4f4e'
+foreground = '#dedcd5'
+
+[colors.selection]
+background = '#b6b8aa'
+text = '#2b2e2b'

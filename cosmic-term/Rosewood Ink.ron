@@ -1,0 +1,41 @@
+(
+    name: "Rosewood Ink",
+    foreground: "#dedcd3",
+    background: "#38282c",
+    cursor: "#dcc18f",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#939696",
+
+    normal: (
+        black: "#151b1b",
+        red: "#dc9692",
+        green: "#b2c098",
+        yellow: "#dcc18f",
+        blue: "#9fb9cb",
+        magenta: "#caa2bb",
+        cyan: "#91c2b7",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#939696",
+        red: "#e4afac",
+        green: "#c4cfb1",
+        yellow: "#e4d0aa",
+        blue: "#b6cad7",
+        magenta: "#d7b8cb",
+        cyan: "#abd1c8",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#dc9692",
+        green: "#b2c098",
+        yellow: "#dcc18f",
+        blue: "#9fb9cb",
+        magenta: "#caa2bb",
+        cyan: "#91c2b7",
+        white: "#c5c9c0"
+    ),
+)

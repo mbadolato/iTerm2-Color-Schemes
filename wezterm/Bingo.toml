@@ -1,0 +1,12 @@
+# Bingo
+[colors]
+foreground = "#241a22"
+background = "#e87e20"
+cursor_bg = "#4d1d4d"
+cursor_border = "#4d1d4d"
+cursor_fg = "#e87e20"
+selection_bg = "#102f60"
+selection_fg = "#fff9ee"
+
+ansi = ["#211b20","#5a1727","#1a361e","#48290a","#102f60","#4d1d4d","#043638","#3a2e26"]
+brights = ["#181417","#42111c","#132716","#351e07","#0c2246","#381538","#032729","#2a221c"]

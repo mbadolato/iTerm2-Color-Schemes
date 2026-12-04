@@ -1,0 +1,41 @@
+(
+    name: "Condo — Dancing to Miles",
+    foreground: "#e5ddd1",
+    background: "#240a0c",
+    cursor: "#e4896a",
+    bright_foreground: "#e5ddd1",
+    dim_foreground: "#7a5b50",
+
+    normal: (
+        black: "#462220",
+        red: "#e37e6a",
+        green: "#a3a17d",
+        yellow: "#c59455",
+        blue: "#9a9ac3",
+        magenta: "#bf8da8",
+        cyan: "#82a7a6",
+        white: "#e5ddd1"
+    ),
+
+    bright: (
+        black: "#7a5b50",
+        red: "#ffad93",
+        green: "#c8c6a7",
+        yellow: "#e7bc87",
+        blue: "#c0c0e5",
+        magenta: "#e1b5cd",
+        cyan: "#accbcb",
+        white: "#f7f1e8"
+    ),
+
+    dim: (
+        black: "#462220",
+        red: "#e37e6a",
+        green: "#a3a17d",
+        yellow: "#c59455",
+        blue: "#9a9ac3",
+        magenta: "#bf8da8",
+        cyan: "#82a7a6",
+        white: "#e5ddd1"
+    ),
+)

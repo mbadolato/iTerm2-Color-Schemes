@@ -1,0 +1,18 @@
+[meta]
+name = "Łowicz Kodra (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#1e1d1b"
+background = "#f8f7f3"
+palette = [
+    "#a9a49b", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#55524c",
+    "#635f59", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#1e1d1b",
+]
+cursor = "#ae4a00"
+cursor-text = "#f8f7f3"
+selection-background = "#f3ddc6"
+selection-foreground = "#1e1d1b"

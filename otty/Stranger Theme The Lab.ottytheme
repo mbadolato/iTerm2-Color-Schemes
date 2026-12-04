@@ -1,0 +1,18 @@
+[meta]
+name = "Stranger Theme The Lab"
+mode = "dark"
+author = "Stranger Theme (https://github.com/stranger-theme/stranger-theme)"
+
+[terminal]
+foreground = "#e0e5ec"
+background = "#1a1d26"
+palette = [
+    "#42454e", "#ff4136", "#2ecc40", "#ffdc00",
+    "#7fdbff", "#b10dc9", "#39cccc", "#e0e5ec",
+    "#73879c", "#ff5f54", "#4cea5e", "#fffa1e",
+    "#9df9ff", "#cf2be7", "#57eaea", "#ffffff",
+]
+cursor = "#e0e5ec"
+cursor-text = "#1a1d26"
+selection-background = "#3c3f48"
+selection-foreground = "#e0e5ec"

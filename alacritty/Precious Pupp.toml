@@ -1,0 +1,33 @@
+# Colors (Precious Pupp)
+
+[colors.bright]
+black = '#181417'
+blue = '#0f2955'
+cyan = '#042f31'
+green = '#172f1a'
+magenta = '#431943'
+red = '#4f1422'
+white = '#332822'
+yellow = '#402409'
+
+[colors.cursor]
+cursor = '#5c225c'
+text = '#c2a07b'
+
+[colors.normal]
+black = '#211b20'
+blue = '#143874'
+cyan = '#054143'
+green = '#1f4124'
+magenta = '#5c225c'
+red = '#6c1c2f'
+white = '#46372e'
+yellow = '#57310c'
+
+[colors.primary]
+background = '#c2a07b'
+foreground = '#241a22'
+
+[colors.selection]
+background = '#143874'
+text = '#fff9ee'

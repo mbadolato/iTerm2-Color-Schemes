@@ -1,0 +1,43 @@
+!
+! Tideglass
+!
+*.foreground:  #dce8e6
+*.background:  #101e26
+*.cursorColor: #7bc5c3
+!
+! Black
+*.color0:      #23343d
+*.color8:      #7e969d
+!
+! Red
+*.color1:      #e58e8e
+*.color9:      #f5adaa
+!
+! Green
+*.color2:      #91c6a2
+*.color10:     #b1ddb8
+!
+! Yellow
+*.color3:      #d9bd83
+*.color11:     #f0d6a1
+!
+! Blue
+*.color4:      #91a9e8
+*.color12:     #b0c3ff
+!
+! Magenta
+*.color5:      #c4a1d9
+*.color13:     #dcc0ed
+!
+! Cyan
+*.color6:      #7bc5c3
+*.color14:     #a0dfd8
+!
+! White
+*.color7:      #c5d4d5
+*.color15:     #f0f6f2
+!
+! Bold, Italic, Underline
+*.colorBD:     #f0f6f2
+!*.colorIT:
+!*.colorUL:

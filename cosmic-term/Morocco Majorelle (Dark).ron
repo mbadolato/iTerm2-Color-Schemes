@@ -1,0 +1,41 @@
+(
+    name: "Morocco Majorelle (Dark)",
+    foreground: "#f4eedd",
+    background: "#161f66",
+    cursor: "#f6c945",
+    bright_foreground: "#f4eedd",
+    dim_foreground: "#9aa4e0",
+
+    normal: (
+        black: "#6471bc",
+        red: "#ff7a8a",
+        green: "#86e0a0",
+        yellow: "#f6c945",
+        blue: "#8fb0ff",
+        magenta: "#ff8fbf",
+        cyan: "#4fe0d4",
+        white: "#bfc6ee"
+    ),
+
+    bright: (
+        black: "#9aa4e0",
+        red: "#ff7a8a",
+        green: "#86e0a0",
+        yellow: "#f6c945",
+        blue: "#8fb0ff",
+        magenta: "#ff8fbf",
+        cyan: "#4fe0d4",
+        white: "#f4eedd"
+    ),
+
+    dim: (
+        black: "#6471bc",
+        red: "#ff7a8a",
+        green: "#86e0a0",
+        yellow: "#f6c945",
+        blue: "#8fb0ff",
+        magenta: "#ff8fbf",
+        cyan: "#4fe0d4",
+        white: "#bfc6ee"
+    ),
+)

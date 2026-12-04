@@ -1,0 +1,41 @@
+(
+    name: "Black Friday",
+    foreground: "#f8ead5",
+    background: "#090b0d",
+    cursor: "#c9b064",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c1b8ad",
+
+    normal: (
+        black: "#a79a8a",
+        red: "#d5868d",
+        green: "#86c964",
+        yellow: "#c9b064",
+        blue: "#7a9ed1",
+        magenta: "#d27fcb",
+        cyan: "#64c9b0",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c1b8ad",
+        red: "#e2aaaf",
+        green: "#aad993",
+        yellow: "#d9c893",
+        blue: "#a2bbdf",
+        magenta: "#e0a5db",
+        cyan: "#93d9c8",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#a79a8a",
+        red: "#d5868d",
+        green: "#86c964",
+        yellow: "#c9b064",
+        blue: "#7a9ed1",
+        magenta: "#d27fcb",
+        cyan: "#64c9b0",
+        white: "#dcd4c7"
+    ),
+)

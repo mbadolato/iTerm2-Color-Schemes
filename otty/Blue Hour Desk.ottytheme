@@ -1,0 +1,17 @@
+[meta]
+name = "Blue Hour Desk"
+mode = "dark"
+
+[terminal]
+foreground = "#e2e1d9"
+background = "#344858"
+palette = [
+    "#b0b7b8", "#e0a8a8", "#b4cba0", "#e2c892",
+    "#aac7e5", "#cbb4dc", "#9dcec8", "#c5c9c0",
+    "#c3c8c9", "#e7bdbd", "#c6d7b7", "#e9d5ac",
+    "#bed4eb", "#d7c6e4", "#b5dad5", "#d3d6cf",
+]
+cursor = "#e2c892"
+cursor-text = "#344858"
+selection-background = "#576772"
+selection-foreground = "#e2e1d9"

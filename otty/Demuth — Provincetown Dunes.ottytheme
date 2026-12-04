@@ -1,0 +1,17 @@
+[meta]
+name = "Demuth — Provincetown Dunes"
+mode = "light"
+
+[terminal]
+foreground = "#3d1a52"
+background = "#fde4e7"
+palette = [
+    "#3d1a52", "#cb1325", "#6c6332", "#915d01",
+    "#1d4fd3", "#aa3791", "#7057bb", "#c0a6a9",
+    "#746278", "#b0041c", "#5f5402", "#7b4e01",
+    "#0032df", "#a10186", "#663ac1", "#ecd4d7",
+]
+cursor = "#d33c36"
+cursor-text = "#fde4e7"
+selection-background = "#efc2da"
+selection-foreground = "#3d1a52"

@@ -1,0 +1,33 @@
+# Colors (Cornucopia)
+
+[colors.bright]
+black = '#c8c1b7'
+blue = '#aec3e7'
+cyan = '#8eddc3'
+green = '#b6dd8e'
+magenta = '#e7aee7'
+red = '#e7b6ac'
+white = '#e7e1d8'
+yellow = '#ddc78e'
+
+[colors.cursor]
+cursor = '#cfaf5e'
+text = '#281809'
+
+[colors.normal]
+black = '#b1a698'
+blue = '#8ba9dd'
+cyan = '#5ecfa9'
+green = '#96cf5e'
+magenta = '#dc8bdc'
+red = '#dc9688'
+white = '#dcd4c7'
+yellow = '#cfaf5e'
+
+[colors.primary]
+background = '#281809'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#8ba9dd'
+text = '#281809'

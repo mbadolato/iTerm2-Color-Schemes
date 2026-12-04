@@ -1,0 +1,18 @@
+[meta]
+name = "One Dark Classic - Dark"
+mode = "dark"
+author = "navarasu (https://github.com/navarasu/onedark.nvim)"
+
+[terminal]
+foreground = "#abb2bf"
+background = "#282c34"
+palette = [
+    "#181a1f", "#e86671", "#98c379", "#e5c07b",
+    "#61afef", "#c678dd", "#56b6c2", "#abb2bf",
+    "#5c6370", "#e86671", "#98c379", "#e5c07b",
+    "#61afef", "#c678dd", "#56b6c2", "#abb2bf",
+]
+cursor = "#abb2bf"
+cursor-text = "#282c34"
+selection-background = "#3b3f4c"
+selection-foreground = "#abb2bf"

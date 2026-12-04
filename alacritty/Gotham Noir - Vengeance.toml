@@ -1,0 +1,33 @@
+# Colors (Gotham Noir - Vengeance)
+
+[colors.bright]
+black = '#918994'
+blue = '#9ac2ee'
+cyan = '#8ad2d9'
+green = '#87d7ad'
+magenta = '#cfb2ee'
+red = '#f68e94'
+white = '#f0ecea'
+yellow = '#f2ce74'
+
+[colors.cursor]
+cursor = '#e5535c'
+text = '#f8f4f5'
+
+[colors.normal]
+black = '#151417'
+blue = '#7baee6'
+cyan = '#6fc2ca'
+green = '#6ec798'
+magenta = '#be9ae6'
+red = '#ef6c74'
+white = '#ddd8d5'
+yellow = '#e8be54'
+
+[colors.primary]
+background = '#151417'
+foreground = '#ddd8d5'
+
+[colors.selection]
+background = '#3a2c33'
+text = '#f0ecea'

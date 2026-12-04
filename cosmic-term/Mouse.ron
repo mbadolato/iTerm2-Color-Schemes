@@ -1,0 +1,41 @@
+(
+    name: "Mouse",
+    foreground: "#dedcd3",
+    background: "#343025",
+    cursor: "#b8c997",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#adb4b5",
+
+    normal: (
+        black: "#939c9d",
+        red: "#dea093",
+        green: "#b8c997",
+        yellow: "#e2c17f",
+        blue: "#9fbed6",
+        magenta: "#c8a7d0",
+        cyan: "#94cec1",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#adb4b5",
+        red: "#e6b7ad",
+        green: "#c9d6b0",
+        yellow: "#e9d09e",
+        blue: "#b6cee0",
+        magenta: "#d5bcdb",
+        cyan: "#aedad0",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#939c9d",
+        red: "#dea093",
+        green: "#b8c997",
+        yellow: "#e2c17f",
+        blue: "#9fbed6",
+        magenta: "#c8a7d0",
+        cyan: "#94cec1",
+        white: "#c5c9c0"
+    ),
+)

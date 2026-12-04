@@ -1,0 +1,43 @@
+!
+! Blue Pill
+!
+*.foreground:  #dedcd3
+*.background:  #062b69
+*.cursorColor: #afd1b0
+!
+! Black
+*.color0:      #afb6b7
+*.color8:      #c2c8c8
+!
+! Red
+*.color1:      #f1a1ab
+*.color9:      #f4b8bf
+!
+! Green
+*.color2:      #afd1b0
+*.color10:     #c2dcc3
+!
+! Yellow
+*.color3:      #e4d18c
+*.color11:     #eadca8
+!
+! Blue
+*.color4:      #8dc5f6
+*.color12:     #a8d3f8
+!
+! Magenta
+*.color5:      #cab1e6
+*.color13:     #d7c4ec
+!
+! Cyan
+*.color6:      #98d7d9
+*.color14:     #b1e1e2
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

@@ -1,0 +1,43 @@
+!
+! Penumbra Dark (Semantic 6)
+!
+*.foreground:  #8b8b8b
+*.background:  #2c2e31
+*.cursorColor: #efe8dd
+!
+! Black
+*.color0:      #202225
+*.color8:      #5e6063
+!
+! Red
+*.color1:      #ba616a
+*.color9:      #ba616a
+!
+! Green
+*.color2:      #4f9158
+*.color10:     #4f9158
+!
+! Yellow
+*.color3:      #948a1d
+*.color11:     #948a1d
+!
+! Blue
+*.color4:      #0081b4
+*.color12:     #0081b4
+!
+! Magenta
+*.color5:      #9c67a1
+*.color13:     #9c67a1
+!
+! Cyan
+*.color6:      #008986
+*.color14:     #008986
+!
+! White
+*.color7:      #efe8dd
+*.color15:     #fff6e9
+!
+! Bold, Italic, Underline
+*.colorBD:     #b4b1ad
+!*.colorIT:
+*.colorUL:     #0081b4

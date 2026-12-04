@@ -1,0 +1,41 @@
+(
+    name: "Last Save of the Year",
+    foreground: "#dedcd3",
+    background: "#252525",
+    cursor: "#efd28a",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#8c8f8f",
+
+    normal: (
+        black: "#151b1b",
+        red: "#f1a0ae",
+        green: "#b9d19c",
+        yellow: "#efd28a",
+        blue: "#a4bff0",
+        magenta: "#d8aced",
+        cyan: "#9ddcd7",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#8c8f8f",
+        red: "#f4b7c1",
+        green: "#cadcb4",
+        yellow: "#f3dda6",
+        blue: "#bacef4",
+        magenta: "#e1c0f1",
+        cyan: "#b5e4e1",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#f1a0ae",
+        green: "#b9d19c",
+        yellow: "#efd28a",
+        blue: "#a4bff0",
+        magenta: "#d8aced",
+        cyan: "#9ddcd7",
+        white: "#c5c9c0"
+    ),
+)

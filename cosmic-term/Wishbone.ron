@@ -1,0 +1,41 @@
+(
+    name: "Wishbone",
+    foreground: "#30251f",
+    background: "#fffcee",
+    cursor: "#6d5121",
+    bright_foreground: "#30251f",
+    dim_foreground: "#3d362e",
+
+    normal: (
+        black: "#51483d",
+        red: "#7e3126",
+        green: "#33601d",
+        yellow: "#6d5121",
+        blue: "#26437e",
+        magenta: "#7e266f",
+        cyan: "#1d6054",
+        white: "#5e513b"
+    ),
+
+    bright: (
+        black: "#3d362e",
+        red: "#5f251d",
+        green: "#264816",
+        yellow: "#523d19",
+        blue: "#1d325f",
+        magenta: "#5f1d53",
+        cyan: "#16483f",
+        white: "#473d2c"
+    ),
+
+    dim: (
+        black: "#51483d",
+        red: "#7e3126",
+        green: "#33601d",
+        yellow: "#6d5121",
+        blue: "#26437e",
+        magenta: "#7e266f",
+        cyan: "#1d6054",
+        white: "#5e513b"
+    ),
+)

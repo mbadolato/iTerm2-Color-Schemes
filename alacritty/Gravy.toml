@@ -1,0 +1,33 @@
+# Colors (Gravy)
+
+[colors.bright]
+black = '#98908b'
+blue = '#8eb8dd'
+cyan = '#8eddc3'
+green = '#bddd8e'
+magenta = '#e19bc4'
+red = '#e0a195'
+white = '#e7e1d8'
+yellow = '#ddc18e'
+
+[colors.cursor]
+cursor = '#cfa65e'
+text = '#35251c'
+
+[colors.normal]
+black = '#4b3d35'
+blue = '#5e9acf'
+cyan = '#5ecfa9'
+green = '#a0cf5e'
+magenta = '#d470aa'
+red = '#d27967'
+white = '#dcd4c7'
+yellow = '#cfa65e'
+
+[colors.primary]
+background = '#35251c'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#5e9acf'
+text = '#35251c'

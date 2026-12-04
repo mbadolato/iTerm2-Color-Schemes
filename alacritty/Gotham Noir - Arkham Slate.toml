@@ -1,0 +1,33 @@
+# Colors (Gotham Noir - Arkham Slate)
+
+[colors.bright]
+black = '#929690'
+blue = '#9dc3e6'
+cyan = '#92d1cf'
+green = '#a0cfa0'
+magenta = '#ceb4e5'
+red = '#ec918f'
+white = '#ece7da'
+yellow = '#eed27e'
+
+[colors.cursor]
+cursor = '#e6c15a'
+text = '#16181a'
+
+[colors.normal]
+black = '#1d1f21'
+blue = '#80b0dc'
+cyan = '#74bfbd'
+green = '#88c082'
+magenta = '#bc9cd9'
+red = '#e37370'
+white = '#dad5c7'
+yellow = '#e6c15a'
+
+[colors.primary]
+background = '#1d1f21'
+foreground = '#dad5c7'
+
+[colors.selection]
+background = '#373e47'
+text = '#ece7da'

@@ -1,0 +1,18 @@
+[meta]
+name = "Rajasthan Blue City (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#f2eadf"
+background = "#13273c"
+palette = [
+    "#5a6f85", "#f2707a", "#8fd47a", "#f2c75c",
+    "#6cc0ff", "#e486d9", "#4fd6c8", "#b7b9b6",
+    "#939ea7", "#f2707a", "#8fd47a", "#f2c75c",
+    "#6cc0ff", "#e486d9", "#4fd6c8", "#f2eadf",
+]
+cursor = "#ff9f45"
+cursor-text = "#13273c"
+selection-background = "#2a4458"
+selection-foreground = "#f2eadf"

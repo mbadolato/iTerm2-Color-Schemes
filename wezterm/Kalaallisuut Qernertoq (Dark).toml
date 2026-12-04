@@ -1,0 +1,12 @@
+# Kalaallisuut Qernertoq (Dark)
+[colors]
+foreground = "#a3aab3"
+background = "#13171c"
+cursor_bg = "#f2f3f5"
+cursor_border = "#f2f3f5"
+cursor_fg = "#13171c"
+selection_bg = "#2c3646"
+selection_fg = "#a3aab3"
+
+ansi = ["#4c545e","#f07e7e","#8cc878","#eecc5a","#82aef0","#de8ad0","#6cccd0","#959da7"]
+brights = ["#8c939c","#f07e7e","#8cc878","#eecc5a","#82aef0","#de8ad0","#6cccd0","#a3aab3"]

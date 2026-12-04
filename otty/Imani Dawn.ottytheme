@@ -1,0 +1,17 @@
+[meta]
+name = "Imani Dawn"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#ebeee2"
+palette = [
+    "#414444", "#81343a", "#355434", "#67471e",
+    "#2e4f76", "#634166", "#1f5459", "#504c48",
+    "#313434", "#62282c", "#284028", "#4e3617",
+    "#233c5a", "#4b314e", "#184044", "#3d3a37",
+]
+cursor = "#67471e"
+cursor-text = "#ebeee2"
+selection-background = "#2e4f76"
+selection-foreground = "#ffffff"

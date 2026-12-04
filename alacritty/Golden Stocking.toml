@@ -1,0 +1,33 @@
+# Colors (Golden Stocking)
+
+[colors.bright]
+black = '#313434'
+blue = '#294668'
+cyan = '#1d4e52'
+green = '#2f4a2e'
+magenta = '#5c3d5f'
+red = '#742f34'
+white = '#403d3a'
+yellow = '#61431c'
+
+[colors.cursor]
+cursor = '#805825'
+text = '#f3dcab'
+
+[colors.normal]
+black = '#414444'
+blue = '#365c89'
+cyan = '#26666c'
+green = '#3e623c'
+magenta = '#79507d'
+red = '#993e45'
+white = '#54504c'
+yellow = '#805825'
+
+[colors.primary]
+background = '#f3dcab'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#365c89'
+text = '#ffffff'

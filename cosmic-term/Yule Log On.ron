@@ -1,0 +1,41 @@
+(
+    name: "Yule Log On",
+    foreground: "#dedcd3",
+    background: "#36251f",
+    cursor: "#dcc58f",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#909393",
+
+    normal: (
+        black: "#151b1b",
+        red: "#d7a19d",
+        green: "#b2c8ae",
+        yellow: "#dcc58f",
+        blue: "#a4c5e1",
+        magenta: "#c5b2dc",
+        cyan: "#a3d0ca",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#909393",
+        red: "#e1b8b5",
+        green: "#c4d5c1",
+        yellow: "#e4d3aa",
+        blue: "#bad3e8",
+        magenta: "#d3c4e4",
+        cyan: "#b9dbd7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#d7a19d",
+        green: "#b2c8ae",
+        yellow: "#dcc58f",
+        blue: "#a4c5e1",
+        magenta: "#c5b2dc",
+        cyan: "#a3d0ca",
+        white: "#c5c9c0"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Frosty the Snowterminal",
+    foreground: "#34383a",
+    background: "#f2f8fa",
+    cursor: "#873d0f",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#8b383f",
+        green: "#3a5b38",
+        yellow: "#6f4c20",
+        blue: "#32557e",
+        magenta: "#6a466e",
+        cyan: "#225b61",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#6a2b30",
+        green: "#2c452b",
+        yellow: "#543a18",
+        blue: "#264160",
+        magenta: "#513554",
+        cyan: "#1a454a",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#8b383f",
+        green: "#3a5b38",
+        yellow: "#6f4c20",
+        blue: "#32557e",
+        magenta: "#6a466e",
+        cyan: "#225b61",
+        white: "#54504c"
+    ),
+)

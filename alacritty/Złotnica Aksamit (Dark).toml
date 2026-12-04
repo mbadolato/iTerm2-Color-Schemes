@@ -1,0 +1,33 @@
+# Colors (Złotnica Aksamit (Dark))
+
+[colors.bright]
+black = '#89978f'
+blue = '#8db4f0'
+cyan = '#74d0d0'
+green = '#8fd496'
+magenta = '#da9ad8'
+red = '#f08080'
+white = '#c6cbc4'
+yellow = '#e8c35e'
+
+[colors.cursor]
+cursor = '#e8c35e'
+text = '#10201a'
+
+[colors.normal]
+black = '#52625a'
+blue = '#8db4f0'
+cyan = '#74d0d0'
+green = '#8fd496'
+magenta = '#da9ad8'
+red = '#f08080'
+white = '#98a49d'
+yellow = '#e8c35e'
+
+[colors.primary]
+background = '#10201a'
+foreground = '#c6cbc4'
+
+[colors.selection]
+background = '#24403a'
+text = '#c6cbc4'

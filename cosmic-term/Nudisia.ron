@@ -1,0 +1,41 @@
+(
+    name: "Nudisia",
+    foreground: "#382d31",
+    background: "#f7efe6",
+    cursor: "#276867",
+    bright_foreground: "#382d31",
+    dim_foreground: "#776766",
+
+    normal: (
+        black: "#29222b",
+        red: "#a23d47",
+        green: "#52652b",
+        yellow: "#855619",
+        blue: "#46538d",
+        magenta: "#79416f",
+        cyan: "#276867",
+        white: "#61504a"
+    ),
+
+    bright: (
+        black: "#776766",
+        red: "#792635",
+        green: "#394b19",
+        yellow: "#643b12",
+        blue: "#303d73",
+        magenta: "#602c56",
+        cyan: "#184e50",
+        white: "#282129"
+    ),
+
+    dim: (
+        black: "#29222b",
+        red: "#a23d47",
+        green: "#52652b",
+        yellow: "#855619",
+        blue: "#46538d",
+        magenta: "#79416f",
+        cyan: "#276867",
+        white: "#61504a"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "1K Confetti",
+    foreground: "#eae7f0",
+    background: "#13131d",
+    cursor: "#f2d66d",
+    bright_foreground: "#eae7f0",
+    dim_foreground: "#9390aa",
+
+    normal: (
+        black: "#282735",
+        red: "#f28e99",
+        green: "#91d4a0",
+        yellow: "#f2d66d",
+        blue: "#8daffc",
+        magenta: "#dd9bed",
+        cyan: "#68d4d0",
+        white: "#ccc8dc"
+    ),
+
+    bright: (
+        black: "#9390aa",
+        red: "#ffb2b7",
+        green: "#b4f0bb",
+        yellow: "#ffeb9e",
+        blue: "#b9ceff",
+        magenta: "#f2c0fa",
+        cyan: "#9af0e4",
+        white: "#fff5fc"
+    ),
+
+    dim: (
+        black: "#282735",
+        red: "#f28e99",
+        green: "#91d4a0",
+        yellow: "#f2d66d",
+        blue: "#8daffc",
+        magenta: "#dd9bed",
+        cyan: "#68d4d0",
+        white: "#ccc8dc"
+    ),
+)

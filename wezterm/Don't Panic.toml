@@ -1,0 +1,12 @@
+# Don't Panic
+[colors]
+foreground = "#d2e7c7"
+background = "#0d1930"
+cursor_bg = "#72ccc0"
+cursor_border = "#72ccc0"
+cursor_fg = "#0d1930"
+selection_bg = "#34506a"
+selection_fg = "#f1f5db"
+
+ansi = ["#23314b","#f18d87","#add867","#eacb64","#83adf0","#df95ce","#72ccc0","#becfc6"]
+brights = ["#8293ab","#ffb1a1","#cdf68c","#ffe598","#b0ccff","#f6b8e5","#a0eadb","#f1f5db"]

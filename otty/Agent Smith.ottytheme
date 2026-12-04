@@ -1,0 +1,17 @@
+[meta]
+name = "Agent Smith"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#202b22"
+palette = [
+    "#929b9c", "#d89991", "#a8cb99", "#d1cc91",
+    "#a0b9c4", "#bca9ba", "#93c7b1", "#c5c9c0",
+    "#acb3b4", "#e1b1ab", "#bdd7b1", "#dcd8ab",
+    "#b7cad2", "#ccbecb", "#add4c4", "#d3d6cf",
+]
+cursor = "#a8cb99"
+cursor-text = "#202b22"
+selection-background = "#464e45"
+selection-foreground = "#dedcd3"

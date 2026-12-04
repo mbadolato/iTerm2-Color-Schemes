@@ -1,0 +1,41 @@
+(
+    name: "Karazuri Kami",
+    foreground: "#292830",
+    background: "#d2ccbc",
+    cursor: "#292830",
+    bright_foreground: "#292830",
+    dim_foreground: "#4b4943",
+
+    normal: (
+        black: "#292830",
+        red: "#892d38",
+        green: "#36561d",
+        yellow: "#604e22",
+        blue: "#2b497a",
+        magenta: "#523b83",
+        cyan: "#22564d",
+        white: "#cac3b1"
+    ),
+
+    bright: (
+        black: "#4b4943",
+        red: "#981f2e",
+        green: "#34611e",
+        yellow: "#674b0f",
+        blue: "#20547a",
+        magenta: "#514967",
+        cyan: "#235367",
+        white: "#c8c2b0"
+    ),
+
+    dim: (
+        black: "#292830",
+        red: "#892d38",
+        green: "#36561d",
+        yellow: "#604e22",
+        blue: "#2b497a",
+        magenta: "#523b83",
+        cyan: "#22564d",
+        white: "#cac3b1"
+    ),
+)

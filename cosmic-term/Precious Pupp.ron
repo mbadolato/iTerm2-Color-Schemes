@@ -1,0 +1,41 @@
+(
+    name: "Precious Pupp",
+    foreground: "#241a22",
+    background: "#c2a07b",
+    cursor: "#5c225c",
+    bright_foreground: "#241a22",
+    dim_foreground: "#181417",
+
+    normal: (
+        black: "#211b20",
+        red: "#6c1c2f",
+        green: "#1f4124",
+        yellow: "#57310c",
+        blue: "#143874",
+        magenta: "#5c225c",
+        cyan: "#054143",
+        white: "#46372e"
+    ),
+
+    bright: (
+        black: "#181417",
+        red: "#4f1422",
+        green: "#172f1a",
+        yellow: "#402409",
+        blue: "#0f2955",
+        magenta: "#431943",
+        cyan: "#042f31",
+        white: "#332822"
+    ),
+
+    dim: (
+        black: "#211b20",
+        red: "#6c1c2f",
+        green: "#1f4124",
+        yellow: "#57310c",
+        blue: "#143874",
+        magenta: "#5c225c",
+        cyan: "#054143",
+        white: "#46372e"
+    ),
+)

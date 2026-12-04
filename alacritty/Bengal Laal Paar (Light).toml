@@ -1,0 +1,33 @@
+# Colors (Bengal Laal Paar (Light))
+
+[colors.bright]
+black = '#686064'
+blue = '#2847b0'
+cyan = '#00786a'
+green = '#3c7a22'
+magenta = '#a0287e'
+red = '#c0202a'
+white = '#201c1e'
+yellow = '#7e5a00'
+
+[colors.cursor]
+cursor = '#c0202a'
+text = '#fbfaf7'
+
+[colors.normal]
+black = '#aba4a6'
+blue = '#2847b0'
+cyan = '#00786a'
+green = '#3c7a22'
+magenta = '#a0287e'
+red = '#c0202a'
+white = '#57525a'
+yellow = '#7e5a00'
+
+[colors.primary]
+background = '#fbfaf7'
+foreground = '#201c1e'
+
+[colors.selection]
+background = '#f6d5d2'
+text = '#201c1e'

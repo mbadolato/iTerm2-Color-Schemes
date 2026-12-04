@@ -1,0 +1,41 @@
+(
+    name: "Banana Vac",
+    foreground: "#fff3d9",
+    background: "#164979",
+    cursor: "#e1a6e5",
+    bright_foreground: "#fff3d9",
+    dim_foreground: "#b8b8ba",
+
+    normal: (
+        black: "#1f2027",
+        red: "#f4a2a7",
+        green: "#b9db82",
+        yellow: "#f3cc7b",
+        blue: "#a8c5f4",
+        magenta: "#e1a6e5",
+        cyan: "#8bd6c8",
+        white: "#ded3c6"
+    ),
+
+    bright: (
+        black: "#b8b8ba",
+        red: "#f7bbbf",
+        green: "#cce5a4",
+        yellow: "#f6da9f",
+        blue: "#bfd5f7",
+        magenta: "#e9beec",
+        cyan: "#aae1d7",
+        white: "#e7dfd5"
+    ),
+
+    dim: (
+        black: "#1f2027",
+        red: "#f4a2a7",
+        green: "#b9db82",
+        yellow: "#f3cc7b",
+        blue: "#a8c5f4",
+        magenta: "#e1a6e5",
+        cyan: "#8bd6c8",
+        white: "#ded3c6"
+    ),
+)

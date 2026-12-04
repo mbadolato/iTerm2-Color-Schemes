@@ -1,0 +1,33 @@
+# Colors (Inside the Cabins)
+
+[colors.bright]
+black = '#1e1b16'
+blue = '#132132'
+cyan = '#0f2325'
+green = '#142416'
+magenta = '#2b1b2a'
+red = '#351814'
+white = '#251f1a'
+yellow = '#2d1d0a'
+
+[colors.cursor]
+cursor = '#3d280e'
+text = '#a4937b'
+
+[colors.normal]
+black = '#29251e'
+blue = '#1a2d45'
+cyan = '#143033'
+green = '#1b311e'
+magenta = '#3b253a'
+red = '#48211c'
+white = '#332b23'
+yellow = '#3d280e'
+
+[colors.primary]
+background = '#a4937b'
+foreground = '#232b24'
+
+[colors.selection]
+background = '#1b311e'
+text = '#fefeff'

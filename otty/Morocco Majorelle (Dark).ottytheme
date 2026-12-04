@@ -1,0 +1,18 @@
+[meta]
+name = "Morocco Majorelle (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#f4eedd"
+background = "#161f66"
+palette = [
+    "#6471bc", "#ff7a8a", "#86e0a0", "#f6c945",
+    "#8fb0ff", "#ff8fbf", "#4fe0d4", "#bfc6ee",
+    "#9aa4e0", "#ff7a8a", "#86e0a0", "#f6c945",
+    "#8fb0ff", "#ff8fbf", "#4fe0d4", "#f4eedd",
+]
+cursor = "#f6c945"
+cursor-text = "#161f66"
+selection-background = "#2c3b92"
+selection-foreground = "#f4eedd"

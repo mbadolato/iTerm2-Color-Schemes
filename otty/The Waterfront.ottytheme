@@ -1,0 +1,17 @@
+[meta]
+name = "The Waterfront"
+mode = "dark"
+
+[terminal]
+foreground = "#efeadd"
+background = "#26363e"
+palette = [
+    "#16232a", "#d79b8b", "#afc48d", "#d4bb82",
+    "#a4c2d5", "#c1a9c8", "#8dbfba", "#d0d4cc",
+    "#9a9fa3", "#e2b6aa", "#c5d4ac", "#e0cda4",
+    "#bdd2e0", "#d2c0d7", "#acd0cd", "#dde0da",
+]
+cursor = "#d4bb82"
+cursor-text = "#26363e"
+selection-background = "#4e5a5e"
+selection-foreground = "#efeadd"

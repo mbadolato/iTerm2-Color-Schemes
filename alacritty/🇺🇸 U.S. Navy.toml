@@ -1,0 +1,33 @@
+# Colors (🇺🇸 U.S. Navy)
+
+[colors.bright]
+black = '#94acb4'
+blue = '#c5dcfa'
+cyan = '#b5e8e6'
+green = '#cbe5c7'
+magenta = '#e6c9ed'
+red = '#ffbcae'
+white = '#fff7e4'
+yellow = '#ffe2a1'
+
+[colors.cursor]
+cursor = '#85ccd0'
+text = '#03285c'
+
+[colors.normal]
+black = '#081c26'
+blue = '#9cbce8'
+cyan = '#85ccd0'
+green = '#a6ccad'
+magenta = '#c9acd6'
+red = '#eb9c91'
+white = '#c7d9dc'
+yellow = '#e6c475'
+
+[colors.primary]
+background = '#03285c'
+foreground = '#e5eced'
+
+[colors.selection]
+background = '#fff7e4'
+text = '#03285c'

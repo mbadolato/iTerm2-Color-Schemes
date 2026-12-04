@@ -1,0 +1,17 @@
+[meta]
+name = "Tanaka — Red and Black"
+mode = "light"
+
+[terminal]
+foreground = "#231714"
+background = "#f8ecde"
+palette = [
+    "#101a2d", "#ab0b01", "#516b56", "#896027",
+    "#3860ac", "#924958", "#4a6875", "#bbaa97",
+    "#687284", "#db4501", "#708774", "#d0a260",
+    "#5581c1", "#b26678", "#678692", "#fef9f4",
+]
+cursor = "#da3301"
+cursor-text = "#f8ecde"
+selection-background = "#f4cdc6"
+selection-foreground = "#231714"

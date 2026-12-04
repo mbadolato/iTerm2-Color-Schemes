@@ -1,0 +1,41 @@
+(
+    name: "Blue Hour Desk",
+    foreground: "#e2e1d9",
+    background: "#344858",
+    cursor: "#e2c892",
+    bright_foreground: "#e2e1d9",
+    dim_foreground: "#c3c8c9",
+
+    normal: (
+        black: "#b0b7b8",
+        red: "#e0a8a8",
+        green: "#b4cba0",
+        yellow: "#e2c892",
+        blue: "#aac7e5",
+        magenta: "#cbb4dc",
+        cyan: "#9dcec8",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c3c8c9",
+        red: "#e7bdbd",
+        green: "#c6d7b7",
+        yellow: "#e9d5ac",
+        blue: "#bed4eb",
+        magenta: "#d7c6e4",
+        cyan: "#b5dad5",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#b0b7b8",
+        red: "#e0a8a8",
+        green: "#b4cba0",
+        yellow: "#e2c892",
+        blue: "#aac7e5",
+        magenta: "#cbb4dc",
+        cyan: "#9dcec8",
+        white: "#c5c9c0"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Saint Lucia Morning",
+    foreground: "#34383a",
+    background: "#fff5d9",
+    cursor: "#805825",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#8e3a40",
+        green: "#3e623c",
+        yellow: "#805825",
+        blue: "#345984",
+        magenta: "#744d78",
+        cyan: "#26666c",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#6c2c31",
+        green: "#2f4a2e",
+        yellow: "#61431c",
+        blue: "#284464",
+        magenta: "#583b5b",
+        cyan: "#1d4e52",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#8e3a40",
+        green: "#3e623c",
+        yellow: "#805825",
+        blue: "#345984",
+        magenta: "#744d78",
+        cyan: "#26666c",
+        white: "#54504c"
+    ),
+)

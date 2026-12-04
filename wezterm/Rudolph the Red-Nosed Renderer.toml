@@ -1,0 +1,12 @@
+# Rudolph the Red-Nosed Renderer
+[colors]
+foreground = "#dedcd3"
+background = "#553425"
+cursor_bg = "#ff8484"
+cursor_border = "#ff8484"
+cursor_fg = "#553425"
+selection_bg = "#705648"
+selection_fg = "#dedcd3"
+
+ansi = ["#151b1b","#ef929a","#b1d49f","#f0cf83","#a6c9eb","#dbaae1","#98d5ca","#c5c9c0"]
+brights = ["#a6a9a9","#f3acb2","#c4deb6","#f4dba1","#bbd6f0","#e4bee8","#b1dfd7","#d3d6cf"]

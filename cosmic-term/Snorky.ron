@@ -1,0 +1,41 @@
+(
+    name: "Snorky",
+    foreground: "#241a22",
+    background: "#b0acb2",
+    cursor: "#6e244a",
+    bright_foreground: "#241a22",
+    dim_foreground: "#181417",
+
+    normal: (
+        black: "#211b20",
+        red: "#761f33",
+        green: "#224727",
+        yellow: "#5f350d",
+        blue: "#153d7e",
+        magenta: "#6e244a",
+        cyan: "#064749",
+        white: "#4c3c32"
+    ),
+
+    bright: (
+        black: "#181417",
+        red: "#561725",
+        green: "#19341c",
+        yellow: "#452709",
+        blue: "#0f2d5c",
+        magenta: "#501a36",
+        cyan: "#043435",
+        white: "#372c25"
+    ),
+
+    dim: (
+        black: "#211b20",
+        red: "#761f33",
+        green: "#224727",
+        yellow: "#5f350d",
+        blue: "#153d7e",
+        magenta: "#6e244a",
+        cyan: "#064749",
+        white: "#4c3c32"
+    ),
+)

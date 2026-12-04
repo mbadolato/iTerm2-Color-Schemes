@@ -1,0 +1,41 @@
+(
+    name: "Mashed Potatoes",
+    foreground: "#30251f",
+    background: "#fff9eb",
+    cursor: "#836521",
+    bright_foreground: "#30251f",
+    dim_foreground: "#1b1a19",
+
+    normal: (
+        black: "#242321",
+        red: "#832921",
+        green: "#388020",
+        yellow: "#836521",
+        blue: "#214983",
+        magenta: "#832162",
+        cyan: "#207f67",
+        white: "#5e513b"
+    ),
+
+    bright: (
+        black: "#1b1a19",
+        red: "#621f19",
+        green: "#2a6018",
+        yellow: "#624c19",
+        blue: "#193762",
+        magenta: "#62194a",
+        cyan: "#185f4d",
+        white: "#473d2c"
+    ),
+
+    dim: (
+        black: "#242321",
+        red: "#832921",
+        green: "#388020",
+        yellow: "#836521",
+        blue: "#214983",
+        magenta: "#832162",
+        cyan: "#207f67",
+        white: "#5e513b"
+    ),
+)

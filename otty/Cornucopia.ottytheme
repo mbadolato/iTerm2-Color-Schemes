@@ -1,0 +1,17 @@
+[meta]
+name = "Cornucopia"
+mode = "dark"
+
+[terminal]
+foreground = "#f8ead5"
+background = "#281809"
+palette = [
+    "#b1a698", "#dc9688", "#96cf5e", "#cfaf5e",
+    "#8ba9dd", "#dc8bdc", "#5ecfa9", "#dcd4c7",
+    "#c8c1b7", "#e7b6ac", "#b6dd8e", "#ddc78e",
+    "#aec3e7", "#e7aee7", "#8eddc3", "#e7e1d8",
+]
+cursor = "#cfaf5e"
+cursor-text = "#281809"
+selection-background = "#8ba9dd"
+selection-foreground = "#281809"

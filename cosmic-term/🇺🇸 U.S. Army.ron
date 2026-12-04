@@ -1,0 +1,41 @@
+(
+    name: "🇺🇸 U.S. Army",
+    foreground: "#efe8d3",
+    background: "#4b5320",
+    cursor: "#9bc8b5",
+    bright_foreground: "#efe8d3",
+    dim_foreground: "#c2c5b7",
+
+    normal: (
+        black: "#1d251d",
+        red: "#e7b9b1",
+        green: "#baca95",
+        yellow: "#e3c06f",
+        blue: "#afc6d9",
+        magenta: "#d5bccf",
+        cyan: "#a3ccbb",
+        white: "#d1cdbb"
+    ),
+
+    bright: (
+        black: "#c2c5b7",
+        red: "#f0b6a7",
+        green: "#d0dda9",
+        yellow: "#f9db94",
+        blue: "#bcd5ea",
+        magenta: "#e0c0d4",
+        cyan: "#bce2cd",
+        white: "#fff5dc"
+    ),
+
+    dim: (
+        black: "#1d251d",
+        red: "#e7b9b1",
+        green: "#baca95",
+        yellow: "#e3c06f",
+        blue: "#afc6d9",
+        magenta: "#d5bccf",
+        cyan: "#a3ccbb",
+        white: "#d1cdbb"
+    ),
+)

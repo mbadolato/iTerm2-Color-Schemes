@@ -1,0 +1,33 @@
+# Colors (Łowicz Kodra (Light))
+
+[colors.bright]
+black = '#635f59'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#1e1d1b'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#ae4a00'
+text = '#f8f7f3'
+
+[colors.normal]
+black = '#a9a49b'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#55524c'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f8f7f3'
+foreground = '#1e1d1b'
+
+[colors.selection]
+background = '#f3ddc6'
+text = '#1e1d1b'

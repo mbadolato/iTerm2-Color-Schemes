@@ -1,0 +1,17 @@
+[meta]
+name = "Tanaka — Gate of Hell"
+mode = "dark"
+
+[terminal]
+foreground = "#f0dec9"
+background = "#2c0a0c"
+palette = [
+    "#150405", "#ed4b43", "#a3b738", "#f09c17",
+    "#9a76d4", "#df4e92", "#69aed5", "#d3c0b1",
+    "#967069", "#ff843f", "#ced447", "#fad957",
+    "#c09aeb", "#f383bb", "#98d1ec", "#fbf1dc",
+]
+cursor = "#ff9044"
+cursor-text = "#2c0a0c"
+selection-background = "#6f1916"
+selection-foreground = "#f0dec9"

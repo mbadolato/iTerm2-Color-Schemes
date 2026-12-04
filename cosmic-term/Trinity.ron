@@ -1,0 +1,41 @@
+(
+    name: "Trinity",
+    foreground: "#dedcd3",
+    background: "#0b1116",
+    cursor: "#9cd5be",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b1b8b8",
+
+    normal: (
+        black: "#98a1a2",
+        red: "#e899a6",
+        green: "#9cd5be",
+        yellow: "#d0dba2",
+        blue: "#9abee4",
+        magenta: "#b8add8",
+        cyan: "#85ddd1",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b1b8b8",
+        red: "#eeb1bb",
+        green: "#b4dfce",
+        yellow: "#dbe4b8",
+        blue: "#b2ceea",
+        magenta: "#c9c1e1",
+        cyan: "#a2e5dc",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#98a1a2",
+        red: "#e899a6",
+        green: "#9cd5be",
+        yellow: "#d0dba2",
+        blue: "#9abee4",
+        magenta: "#b8add8",
+        cyan: "#85ddd1",
+        white: "#c5c9c0"
+    ),
+)

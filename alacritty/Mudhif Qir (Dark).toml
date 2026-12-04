@@ -1,0 +1,33 @@
+# Colors (Mudhif Qir (Dark))
+
+[colors.bright]
+black = '#978c72'
+blue = '#82aef0'
+cyan = '#6cccd0'
+green = '#8cc878'
+magenta = '#de8ad0'
+red = '#f07e6e'
+white = '#c2b596'
+yellow = '#eecc5a'
+
+[colors.cursor]
+cursor = '#e2b44a'
+text = '#17140e'
+
+[colors.normal]
+black = '#554d3e'
+blue = '#82aef0'
+cyan = '#6cccd0'
+green = '#8cc878'
+magenta = '#de8ad0'
+red = '#f07e6e'
+white = '#a09478'
+yellow = '#eecc5a'
+
+[colors.primary]
+background = '#17140e'
+foreground = '#c2b596'
+
+[colors.selection]
+background = '#3a3220'
+text = '#c2b596'

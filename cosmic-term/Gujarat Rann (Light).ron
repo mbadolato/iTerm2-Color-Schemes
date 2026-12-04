@@ -1,0 +1,41 @@
+(
+    name: "Gujarat Rann (Light)",
+    foreground: "#1e2226",
+    background: "#f5f7f8",
+    cursor: "#b0202a",
+    bright_foreground: "#1e2226",
+    dim_foreground: "#56616b",
+
+    normal: (
+        black: "#a2abb2",
+        red: "#b0202a",
+        green: "#2e7a1e",
+        yellow: "#7a5800",
+        blue: "#1a5fa8",
+        magenta: "#b0206a",
+        cyan: "#00756e",
+        white: "#525a62"
+    ),
+
+    bright: (
+        black: "#56616b",
+        red: "#b0202a",
+        green: "#2e7a1e",
+        yellow: "#7a5800",
+        blue: "#1a5fa8",
+        magenta: "#b0206a",
+        cyan: "#00756e",
+        white: "#1e2226"
+    ),
+
+    dim: (
+        black: "#a2abb2",
+        red: "#b0202a",
+        green: "#2e7a1e",
+        yellow: "#7a5800",
+        blue: "#1a5fa8",
+        magenta: "#b0206a",
+        cyan: "#00756e",
+        white: "#525a62"
+    ),
+)

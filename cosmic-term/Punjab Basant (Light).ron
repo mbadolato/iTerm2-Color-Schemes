@@ -1,0 +1,41 @@
+(
+    name: "Punjab Basant (Light)",
+    foreground: "#22241a",
+    background: "#f8f1d2",
+    cursor: "#b04600",
+    bright_foreground: "#22241a",
+    dim_foreground: "#5b5f4a",
+
+    normal: (
+        black: "#a1a285",
+        red: "#b0202e",
+        green: "#3a7018",
+        yellow: "#7a5200",
+        blue: "#1f55a8",
+        magenta: "#a3207a",
+        cyan: "#00756e",
+        white: "#55564a"
+    ),
+
+    bright: (
+        black: "#5b5f4a",
+        red: "#b0202e",
+        green: "#3a7018",
+        yellow: "#7a5200",
+        blue: "#1f55a8",
+        magenta: "#a3207a",
+        cyan: "#00756e",
+        white: "#22241a"
+    ),
+
+    dim: (
+        black: "#a1a285",
+        red: "#b0202e",
+        green: "#3a7018",
+        yellow: "#7a5200",
+        blue: "#1f55a8",
+        magenta: "#a3207a",
+        cyan: "#00756e",
+        white: "#55564a"
+    ),
+)

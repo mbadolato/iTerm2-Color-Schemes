@@ -1,0 +1,41 @@
+(
+    name: "Rudolph the Red-Nosed Renderer",
+    foreground: "#dedcd3",
+    background: "#553425",
+    cursor: "#ff8484",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#a6a9a9",
+
+    normal: (
+        black: "#151b1b",
+        red: "#ef929a",
+        green: "#b1d49f",
+        yellow: "#f0cf83",
+        blue: "#a6c9eb",
+        magenta: "#dbaae1",
+        cyan: "#98d5ca",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#a6a9a9",
+        red: "#f3acb2",
+        green: "#c4deb6",
+        yellow: "#f4dba1",
+        blue: "#bbd6f0",
+        magenta: "#e4bee8",
+        cyan: "#b1dfd7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#ef929a",
+        green: "#b1d49f",
+        yellow: "#f0cf83",
+        blue: "#a6c9eb",
+        magenta: "#dbaae1",
+        cyan: "#98d5ca",
+        white: "#c5c9c0"
+    ),
+)

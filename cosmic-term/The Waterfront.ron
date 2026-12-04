@@ -1,0 +1,41 @@
+(
+    name: "The Waterfront",
+    foreground: "#efeadd",
+    background: "#26363e",
+    cursor: "#d4bb82",
+    bright_foreground: "#efeadd",
+    dim_foreground: "#9a9fa3",
+
+    normal: (
+        black: "#16232a",
+        red: "#d79b8b",
+        green: "#afc48d",
+        yellow: "#d4bb82",
+        blue: "#a4c2d5",
+        magenta: "#c1a9c8",
+        cyan: "#8dbfba",
+        white: "#d0d4cc"
+    ),
+
+    bright: (
+        black: "#9a9fa3",
+        red: "#e2b6aa",
+        green: "#c5d4ac",
+        yellow: "#e0cda4",
+        blue: "#bdd2e0",
+        magenta: "#d2c0d7",
+        cyan: "#acd0cd",
+        white: "#dde0da"
+    ),
+
+    dim: (
+        black: "#16232a",
+        red: "#d79b8b",
+        green: "#afc48d",
+        yellow: "#d4bb82",
+        blue: "#a4c2d5",
+        magenta: "#c1a9c8",
+        cyan: "#8dbfba",
+        white: "#d0d4cc"
+    ),
+)

@@ -1,0 +1,43 @@
+!
+! Rajasthan Blue City (Dark)
+!
+*.foreground:  #f2eadf
+*.background:  #13273c
+*.cursorColor: #ff9f45
+!
+! Black
+*.color0:      #5a6f85
+*.color8:      #939ea7
+!
+! Red
+*.color1:      #f2707a
+*.color9:      #f2707a
+!
+! Green
+*.color2:      #8fd47a
+*.color10:     #8fd47a
+!
+! Yellow
+*.color3:      #f2c75c
+*.color11:     #f2c75c
+!
+! Blue
+*.color4:      #6cc0ff
+*.color12:     #6cc0ff
+!
+! Magenta
+*.color5:      #e486d9
+*.color13:     #e486d9
+!
+! Cyan
+*.color6:      #4fd6c8
+*.color14:     #4fd6c8
+!
+! White
+*.color7:      #b7b9b6
+*.color15:     #f2eadf
+!
+! Bold, Italic, Underline
+*.colorBD:     #f2eadf
+!*.colorIT:
+*.colorUL:     #6cc0ff

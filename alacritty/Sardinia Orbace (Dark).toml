@@ -1,0 +1,33 @@
+# Colors (Sardinia Orbace (Dark))
+
+[colors.bright]
+black = '#988f83'
+blue = '#7fb0f5'
+cyan = '#6dcfd8'
+green = '#95d27e'
+magenta = '#d795d8'
+red = '#f07e70'
+white = '#d3ccc1'
+yellow = '#f0b23e'
+
+[colors.cursor]
+cursor = '#f0b23e'
+text = '#1a1817'
+
+[colors.normal]
+black = '#5e5852'
+blue = '#7fb0f5'
+cyan = '#6dcfd8'
+green = '#95d27e'
+magenta = '#d795d8'
+red = '#f07e70'
+white = '#ada69b'
+yellow = '#f0b23e'
+
+[colors.primary]
+background = '#1a1817'
+foreground = '#d3ccc1'
+
+[colors.selection]
+background = '#2c3854'
+text = '#d3ccc1'

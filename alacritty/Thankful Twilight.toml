@@ -1,0 +1,33 @@
+# Colors (Thankful Twilight)
+
+[colors.bright]
+black = '#c6bdb3'
+blue = '#acc6ea'
+cyan = '#9ee7d4'
+green = '#b9e59a'
+magenta = '#e599cc'
+red = '#e8b7a2'
+white = '#e7e1d8'
+yellow = '#e4ca95'
+
+[colors.cursor]
+cursor = '#d9b367'
+text = '#35233f'
+
+[colors.normal]
+black = '#ada193'
+blue = '#89aee1'
+cyan = '#74dcc2'
+green = '#9bda6e'
+magenta = '#da6db6'
+red = '#de987a'
+white = '#dcd4c7'
+yellow = '#d9b367'
+
+[colors.primary]
+background = '#35233f'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#89aee1'
+text = '#35233f'

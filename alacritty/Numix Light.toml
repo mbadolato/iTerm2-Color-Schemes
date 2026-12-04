@@ -1,0 +1,33 @@
+# Colors (Numix Light)
+
+[colors.bright]
+black = '#888888'
+blue = '#0f75bd'
+cyan = '#37c3d6'
+green = '#79d250'
+magenta = '#9e5e83'
+red = '#d64937'
+white = '#f9f9f9'
+yellow = '#d7b134'
+
+[colors.cursor]
+cursor = '#282828'
+text = '#f9f9f9'
+
+[colors.normal]
+black = '#555555'
+blue = '#0d68a8'
+cyan = '#288e9c'
+green = '#61bc3b'
+magenta = '#744560'
+red = '#9c3528'
+white = '#a2a2a2'
+yellow = '#e6a72d'
+
+[colors.primary]
+background = '#f9f9f9'
+foreground = '#282828'
+
+[colors.selection]
+background = '#bf4040'
+text = '#282828'

@@ -1,0 +1,33 @@
+# Colors (Wixárika Haramara (Dark))
+
+[colors.bright]
+black = '#8c8a92'
+blue = '#7cb4f2'
+cyan = '#6dcfd8'
+green = '#8cd47e'
+magenta = '#e08ada'
+red = '#f07e70'
+white = '#c4c2c8'
+yellow = '#f2cf5a'
+
+[colors.cursor]
+cursor = '#f7d23e'
+text = '#121113'
+
+[colors.normal]
+black = '#56545a'
+blue = '#7cb4f2'
+cyan = '#6dcfd8'
+green = '#8cd47e'
+magenta = '#e08ada'
+red = '#f07e70'
+white = '#a09ea8'
+yellow = '#f2cf5a'
+
+[colors.primary]
+background = '#121113'
+foreground = '#c4c2c8'
+
+[colors.selection]
+background = '#263650'
+text = '#c4c2c8'

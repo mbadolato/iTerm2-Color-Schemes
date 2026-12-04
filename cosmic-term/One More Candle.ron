@@ -1,0 +1,41 @@
+(
+    name: "One More Candle",
+    foreground: "#34383a",
+    background: "#edf4fc",
+    cursor: "#7a5423",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#87373d",
+        green: "#3e623c",
+        yellow: "#7a5423",
+        blue: "#365c89",
+        magenta: "#774f7b",
+        cyan: "#26666c",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#672a2e",
+        green: "#2f4a2e",
+        yellow: "#5d401b",
+        blue: "#294668",
+        magenta: "#5a3c5d",
+        cyan: "#1d4e52",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#87373d",
+        green: "#3e623c",
+        yellow: "#7a5423",
+        blue: "#365c89",
+        magenta: "#774f7b",
+        cyan: "#26666c",
+        white: "#54504c"
+    ),
+)

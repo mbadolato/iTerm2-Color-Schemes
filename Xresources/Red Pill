@@ -1,0 +1,43 @@
+!
+! Red Pill
+!
+*.foreground:  #dedcd3
+*.background:  #851f2b
+*.cursorColor: #bfd6a4
+!
+! Black
+*.color0:      #b1b8b8
+*.color8:      #c4c9c9
+!
+! Red
+*.color1:      #f4b0a3
+*.color9:      #f7c3b9
+!
+! Green
+*.color2:      #bfd6a4
+*.color10:     #cee0ba
+!
+! Yellow
+*.color3:      #f2d08e
+*.color11:     #f5dba9
+!
+! Blue
+*.color4:      #afd0e8
+*.color12:     #c2dbee
+!
+! Magenta
+*.color5:      #ddbade
+*.color13:     #e5cbe6
+!
+! Cyan
+*.color6:      #a3ddd1
+*.color14:     #b9e5dc
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

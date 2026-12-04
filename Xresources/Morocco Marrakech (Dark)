@@ -1,0 +1,43 @@
+!
+! Morocco Marrakech (Dark)
+!
+*.foreground:  #f7edde
+*.background:  #4f1d14
+*.cursorColor: #ffd84d
+!
+! Black
+*.color0:      #9a6c5a
+*.color8:      #d0a593
+!
+! Red
+*.color1:      #ffa0a0
+*.color9:      #ffa0a0
+!
+! Green
+*.color2:      #a6e6a0
+*.color10:     #a6e6a0
+!
+! Yellow
+*.color3:      #ffd84d
+*.color11:     #ffd84d
+!
+! Blue
+*.color4:      #8fc6ff
+*.color12:     #8fc6ff
+!
+! Magenta
+*.color5:      #f5a3c0
+*.color13:     #f5a3c0
+!
+! Cyan
+*.color6:      #5fddd2
+*.color14:     #5fddd2
+!
+! White
+*.color7:      #d8bfb0
+*.color15:     #f7edde
+!
+! Bold, Italic, Underline
+*.colorBD:     #f7edde
+!*.colorIT:
+*.colorUL:     #8fc6ff

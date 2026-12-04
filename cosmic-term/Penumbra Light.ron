@@ -1,0 +1,41 @@
+(
+    name: "Penumbra Light",
+    foreground: "#8b8b8b",
+    background: "#efe8dd",
+    cursor: "#2c2e31",
+    bright_foreground: "#8b8b8b",
+    dim_foreground: "#b4b1ad",
+
+    normal: (
+        black: "#dfd9d0",
+        red: "#bb5c78",
+        green: "#759221",
+        yellow: "#b57632",
+        blue: "#0080bb",
+        magenta: "#8470af",
+        cyan: "#008c7d",
+        white: "#2c2e31"
+    ),
+
+    bright: (
+        black: "#b4b1ad",
+        red: "#bb5c78",
+        green: "#759221",
+        yellow: "#b57632",
+        blue: "#0080bb",
+        magenta: "#8470af",
+        cyan: "#008c7d",
+        white: "#202225"
+    ),
+
+    dim: (
+        black: "#dfd9d0",
+        red: "#bb5c78",
+        green: "#759221",
+        yellow: "#b57632",
+        blue: "#0080bb",
+        magenta: "#8470af",
+        cyan: "#008c7d",
+        white: "#2c2e31"
+    ),
+)

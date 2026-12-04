@@ -1,0 +1,33 @@
+# Colors (Kashubia Zemia (Dark))
+
+[colors.bright]
+black = '#9a9184'
+blue = '#7fb0f5'
+cyan = '#6dcfd8'
+green = '#95d27e'
+magenta = '#d795d8'
+red = '#f07e70'
+white = '#eee8dc'
+yellow = '#e6c35c'
+
+[colors.cursor]
+cursor = '#959fff'
+text = '#1c1814'
+
+[colors.normal]
+black = '#625a50'
+blue = '#7fb0f5'
+cyan = '#6dcfd8'
+green = '#95d27e'
+magenta = '#d795d8'
+red = '#f07e70'
+white = '#b8b0a4'
+yellow = '#e6c35c'
+
+[colors.primary]
+background = '#1c1814'
+foreground = '#eee8dc'
+
+[colors.selection]
+background = '#263a52'
+text = '#eee8dc'

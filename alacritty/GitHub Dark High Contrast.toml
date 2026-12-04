@@ -18,16 +18,16 @@ text = '#b1f7ff'
 black = '#7a828e'
 blue = '#71b7ff'
 cyan = '#39c5cf'
-green = '#26cd4d'
+green = '#28d751'
 magenta = '#cb9eff'
 red = '#ff9492'
-white = '#d9dee3'
+white = '#f0f6fc'
 yellow = '#f0b72f'
 
 [colors.primary]
-background = '#0a0c10'
-foreground = '#f0f3f6'
+background = '#010409'
+foreground = '#ffffff'
 
 [colors.selection]
-background = '#f0f3f6'
-text = '#0a0c10'
+background = '#ffffff'
+text = '#010409'

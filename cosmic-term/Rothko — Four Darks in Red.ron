@@ -1,0 +1,41 @@
+(
+    name: "Rothko — Four Darks in Red",
+    foreground: "#e1d0cb",
+    background: "#34120f",
+    cursor: "#f0574e",
+    bright_foreground: "#e1d0cb",
+    dim_foreground: "#836560",
+
+    normal: (
+        black: "#240b08",
+        red: "#e15a50",
+        green: "#a79d91",
+        yellow: "#e8af96",
+        blue: "#a77971",
+        magenta: "#c8787b",
+        cyan: "#cca2a0",
+        white: "#cdb9b1"
+    ),
+
+    bright: (
+        black: "#836560",
+        red: "#ff685d",
+        green: "#beb1a2",
+        yellow: "#ffc3a9",
+        blue: "#c5887d",
+        magenta: "#ec8287",
+        cyan: "#eab3b0",
+        white: "#f6ece8"
+    ),
+
+    dim: (
+        black: "#240b08",
+        red: "#e15a50",
+        green: "#a79d91",
+        yellow: "#e8af96",
+        blue: "#a77971",
+        magenta: "#c8787b",
+        cyan: "#cca2a0",
+        white: "#cdb9b1"
+    ),
+)

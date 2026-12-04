@@ -1,0 +1,41 @@
+(
+    name: "Pelton — Tall Ginger",
+    foreground: "#f4cdc7",
+    background: "#351216",
+    cursor: "#f69370",
+    bright_foreground: "#f4cdc7",
+    dim_foreground: "#8b6e57",
+
+    normal: (
+        black: "#462529",
+        red: "#e3645c",
+        green: "#4b9b50",
+        yellow: "#e1b75c",
+        blue: "#779bc9",
+        magenta: "#e276a0",
+        cyan: "#77b39e",
+        white: "#e4cbc4"
+    ),
+
+    bright: (
+        black: "#8b6e57",
+        red: "#f69370",
+        green: "#96ce9d",
+        yellow: "#f4d895",
+        blue: "#9dbde7",
+        magenta: "#f7a0bf",
+        cyan: "#a1d4c1",
+        white: "#fcf3ee"
+    ),
+
+    dim: (
+        black: "#462529",
+        red: "#e3645c",
+        green: "#4b9b50",
+        yellow: "#e1b75c",
+        blue: "#779bc9",
+        magenta: "#e276a0",
+        cyan: "#77b39e",
+        white: "#e4cbc4"
+    ),
+)

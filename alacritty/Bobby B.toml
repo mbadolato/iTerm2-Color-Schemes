@@ -1,0 +1,33 @@
+# Colors (Bobby B)
+
+[colors.bright]
+black = '#acb3b4'
+blue = '#bccede'
+cyan = '#b4d2ce'
+green = '#c2ceb9'
+magenta = '#cfc1d5'
+red = '#deb7b3'
+white = '#d3d6cf'
+yellow = '#e1cea8'
+
+[colors.cursor]
+cursor = '#d8bf8c'
+text = '#202d38'
+
+[colors.normal]
+black = '#929b9c'
+blue = '#a7bed3'
+cyan = '#9cc4be'
+green = '#afbea3'
+magenta = '#c0adc8'
+red = '#d3a09b'
+white = '#c5c9c0'
+yellow = '#d8bf8c'
+
+[colors.primary]
+background = '#202d38'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#465057'
+text = '#dedcd3'

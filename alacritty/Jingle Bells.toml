@@ -1,0 +1,33 @@
+# Colors (Jingle Bells)
+
+[colors.bright]
+black = '#313434'
+blue = '#264161'
+cyan = '#1a454a'
+green = '#2c452b'
+magenta = '#513654'
+red = '#6a2b30'
+white = '#403d3a'
+yellow = '#543a18'
+
+[colors.cursor]
+cursor = '#6f4c20'
+text = '#e8c76a'
+
+[colors.normal]
+black = '#414444'
+blue = '#32557f'
+cyan = '#225b61'
+green = '#3a5b38'
+magenta = '#6b476e'
+red = '#8b383f'
+white = '#54504c'
+yellow = '#6f4c20'
+
+[colors.primary]
+background = '#e8c76a'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#32557f'
+text = '#ffffff'

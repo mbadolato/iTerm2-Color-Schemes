@@ -1,0 +1,18 @@
+[meta]
+name = "Wuxing Day"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#2b3040"
+background = "#f6f0e1"
+palette = [
+    "#ada694", "#b0362b", "#2a7244", "#7a5200",
+    "#2456b4", "#7b3fa6", "#0a727e", "#5a5a5a",
+    "#605c4e", "#b0362b", "#2a7244", "#7a5200",
+    "#2456b4", "#7b3fa6", "#0a727e", "#2b3040",
+]
+cursor = "#8b5f01"
+cursor-text = "#f6f0e1"
+selection-background = "#d3dbee"
+selection-foreground = "#2b3040"

@@ -1,0 +1,33 @@
+# Colors (Micro Ventures)
+
+[colors.bright]
+black = '#d3d4d5'
+blue = '#d2e0f9'
+cyan = '#bee8e0'
+green = '#d1e8ad'
+magenta = '#f2d8f3'
+red = '#fbd8da'
+white = '#e7dfd5'
+yellow = '#f7dda5'
+
+[colors.cursor]
+cursor = '#edc9ef'
+text = '#46613d'
+
+[colors.normal]
+black = '#1f2027'
+blue = '#c1d5f7'
+cyan = '#a6dfd5'
+green = '#c0df8e'
+magenta = '#edc9ef'
+red = '#f9c9cc'
+white = '#ded3c6'
+yellow = '#f4d084'
+
+[colors.primary]
+background = '#46613d'
+foreground = '#fff3d9'
+
+[colors.selection]
+background = '#f4d084'
+text = '#46613d'

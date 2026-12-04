@@ -1,0 +1,33 @@
+# Colors (Dogbody)
+
+[colors.bright]
+black = '#868c88'
+blue = '#abbfc5'
+cyan = '#abcabb'
+green = '#b7c9ab'
+magenta = '#c5b5c2'
+red = '#e0aa9f'
+white = '#d7d5c3'
+yellow = '#e5c999'
+
+[colors.cursor]
+cursor = '#dbb573'
+text = '#13251c'
+
+[colors.normal]
+black = '#101b15'
+blue = '#8ca7b0'
+cyan = '#8cb6a2'
+green = '#9cb58c'
+magenta = '#b09aab'
+red = '#d58b7c'
+white = '#c8c5ad'
+yellow = '#dbb573'
+
+[colors.primary]
+background = '#13251c'
+foreground = '#efeadd'
+
+[colors.selection]
+background = '#3f4c43'
+text = '#efeadd'

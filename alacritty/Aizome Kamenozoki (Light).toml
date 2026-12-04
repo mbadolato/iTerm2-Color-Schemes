@@ -1,0 +1,33 @@
+# Colors (Aizome Kamenozoki (Light))
+
+[colors.bright]
+black = '#4b5e73'
+blue = '#255691'
+cyan = '#086a73'
+green = '#246e3a'
+magenta = '#793974'
+red = '#ac3031'
+white = '#213651'
+yellow = '#7d5e07'
+
+[colors.cursor]
+cursor = '#111f37'
+text = '#e7f2f7'
+
+[colors.normal]
+black = '#97a7b3'
+blue = '#255691'
+cyan = '#086a73'
+green = '#246e3a'
+magenta = '#793974'
+red = '#ac3031'
+white = '#596b7c'
+yellow = '#7d5e07'
+
+[colors.primary]
+background = '#e7f2f7'
+foreground = '#213651'
+
+[colors.selection]
+background = '#bdd8ec'
+text = '#213651'

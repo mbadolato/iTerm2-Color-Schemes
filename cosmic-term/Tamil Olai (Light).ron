@@ -1,0 +1,41 @@
+(
+    name: "Tamil Olai (Light)",
+    foreground: "#1f1c16",
+    background: "#f3ebd2",
+    cursor: "#0b6672",
+    bright_foreground: "#1f1c16",
+    dim_foreground: "#5f5847",
+
+    normal: (
+        black: "#a69c80",
+        red: "#9c1f4a",
+        green: "#366a14",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0b6672",
+        white: "#56524a"
+    ),
+
+    bright: (
+        black: "#5f5847",
+        red: "#9c1f4a",
+        green: "#366a14",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0b6672",
+        white: "#1f1c16"
+    ),
+
+    dim: (
+        black: "#a69c80",
+        red: "#9c1f4a",
+        green: "#366a14",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0b6672",
+        white: "#56524a"
+    ),
+)

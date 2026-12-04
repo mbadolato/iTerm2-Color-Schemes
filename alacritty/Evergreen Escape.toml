@@ -1,0 +1,33 @@
+# Colors (Evergreen Escape)
+
+[colors.bright]
+black = '#c3c8c9'
+blue = '#b3cee8'
+cyan = '#b4ded7'
+green = '#bddabb'
+magenta = '#e0c1de'
+red = '#f1b8ba'
+white = '#d3d6cf'
+yellow = '#efd09e'
+
+[colors.cursor]
+cursor = '#eac17f'
+text = '#234d3c'
+
+[colors.normal]
+black = '#b0b7b8'
+blue = '#9bbee1'
+cyan = '#9cd4cb'
+green = '#a8cea6'
+magenta = '#d6add3'
+red = '#eca2a4'
+white = '#c5c9c0'
+yellow = '#eac17f'
+
+[colors.primary]
+background = '#234d3c'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#486a5a'
+text = '#dedcd3'

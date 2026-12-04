@@ -1,0 +1,41 @@
+(
+    name: "Presents Tense",
+    foreground: "#dedcd3",
+    background: "#174b3c",
+    cursor: "#f0cf83",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c0c5c5",
+
+    normal: (
+        black: "#acb3b3",
+        red: "#f09aa1",
+        green: "#b1d49f",
+        yellow: "#f0cf83",
+        blue: "#a6c9eb",
+        magenta: "#dbaae1",
+        cyan: "#98d5ca",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c0c5c5",
+        red: "#f4b2b8",
+        green: "#c4deb6",
+        yellow: "#f4dba1",
+        blue: "#bbd6f0",
+        magenta: "#e4bee8",
+        cyan: "#b1dfd7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#acb3b3",
+        red: "#f09aa1",
+        green: "#b1d49f",
+        yellow: "#f0cf83",
+        blue: "#a6c9eb",
+        magenta: "#dbaae1",
+        cyan: "#98d5ca",
+        white: "#c5c9c0"
+    ),
+)

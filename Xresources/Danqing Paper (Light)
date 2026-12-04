@@ -1,0 +1,43 @@
+!
+! Danqing Paper (Light)
+!
+*.foreground:  #26282a
+*.background:  #ece5d4
+*.cursorColor: #b32d1e
+!
+! Black
+*.color0:      #a59c88
+*.color8:      #58564e
+!
+! Red
+*.color1:      #b32d1e
+*.color9:      #b32d1e
+!
+! Green
+*.color2:      #4a6526
+*.color10:     #4a6526
+!
+! Yellow
+*.color3:      #7e5500
+*.color11:     #7e5500
+!
+! Blue
+*.color4:      #0f6680
+*.color12:     #0f6680
+!
+! Magenta
+*.color5:      #7a3f6a
+*.color13:     #7a3f6a
+!
+! Cyan
+*.color6:      #0e6a62
+*.color14:     #0e6a62
+!
+! White
+*.color7:      #55534d
+*.color15:     #26282a
+!
+! Bold, Italic, Underline
+*.colorBD:     #26282a
+!*.colorIT:
+*.colorUL:     #0f6680

@@ -1,0 +1,18 @@
+[meta]
+name = "Punjab Phulkari (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#f4ebdd"
+background = "#241612"
+palette = [
+    "#64554e", "#ff7a72", "#9ed46a", "#f7c548",
+    "#7fa8f5", "#f08ac8", "#4fd0c8", "#bbb0a8",
+    "#9d8e86", "#ff7a72", "#9ed46a", "#f7c548",
+    "#7fa8f5", "#f08ac8", "#4fd0c8", "#f4ebdd",
+]
+cursor = "#f7c548"
+cursor-text = "#241612"
+selection-background = "#4a3324"
+selection-foreground = "#f4ebdd"

@@ -1,0 +1,41 @@
+(
+    name: "Morpheus",
+    foreground: "#dedcd3",
+    background: "#211b21",
+    cursor: "#b6c493",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#acb3b4",
+
+    normal: (
+        black: "#929b9c",
+        red: "#d99289",
+        green: "#b6c493",
+        yellow: "#d8b675",
+        blue: "#9fbed1",
+        magenta: "#c09ccb",
+        cyan: "#91cab9",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#acb3b4",
+        red: "#e2aca5",
+        green: "#c8d2ad",
+        yellow: "#e1c896",
+        blue: "#b6cedc",
+        magenta: "#cfb4d7",
+        cyan: "#abd7ca",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#929b9c",
+        red: "#d99289",
+        green: "#b6c493",
+        yellow: "#d8b675",
+        blue: "#9fbed1",
+        magenta: "#c09ccb",
+        cyan: "#91cab9",
+        white: "#c5c9c0"
+    ),
+)

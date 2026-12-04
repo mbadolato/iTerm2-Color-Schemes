@@ -1,0 +1,33 @@
+# Colors (Penumbra Light (Semantic 6))
+
+[colors.bright]
+black = '#b4b1ad'
+blue = '#0082b5'
+cyan = '#008a87'
+green = '#509259'
+magenta = '#9d68a2'
+red = '#bb626b'
+white = '#202225'
+yellow = '#958a1c'
+
+[colors.cursor]
+cursor = '#2c2e31'
+text = '#efe8dd'
+
+[colors.normal]
+black = '#dfd9d0'
+blue = '#0082b5'
+cyan = '#008a87'
+green = '#509259'
+magenta = '#9d68a2'
+red = '#bb626b'
+white = '#2c2e31'
+yellow = '#958a1c'
+
+[colors.primary]
+background = '#efe8dd'
+foreground = '#8b8b8b'
+
+[colors.selection]
+background = '#dfd9d0'
+text = '#8b8b8b'

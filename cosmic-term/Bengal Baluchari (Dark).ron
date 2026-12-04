@@ -1,0 +1,41 @@
+(
+    name: "Bengal Baluchari (Dark)",
+    foreground: "#f2e8e0",
+    background: "#2a1220",
+    cursor: "#ff9a3c",
+    bright_foreground: "#f2e8e0",
+    dim_foreground: "#9d8d98",
+
+    normal: (
+        black: "#695262",
+        red: "#ff6b5e",
+        green: "#a6d17e",
+        yellow: "#f2c94c",
+        blue: "#7ea6ff",
+        magenta: "#e58ad0",
+        cyan: "#5ccfbe",
+        white: "#b8aeb2"
+    ),
+
+    bright: (
+        black: "#9d8d98",
+        red: "#ff6b5e",
+        green: "#a6d17e",
+        yellow: "#f2c94c",
+        blue: "#7ea6ff",
+        magenta: "#e58ad0",
+        cyan: "#5ccfbe",
+        white: "#f2e8e0"
+    ),
+
+    dim: (
+        black: "#695262",
+        red: "#ff6b5e",
+        green: "#a6d17e",
+        yellow: "#f2c94c",
+        blue: "#7ea6ff",
+        magenta: "#e58ad0",
+        cyan: "#5ccfbe",
+        white: "#b8aeb2"
+    ),
+)

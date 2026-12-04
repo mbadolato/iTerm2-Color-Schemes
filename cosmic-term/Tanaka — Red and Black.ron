@@ -1,0 +1,41 @@
+(
+    name: "Tanaka — Red and Black",
+    foreground: "#231714",
+    background: "#f8ecde",
+    cursor: "#da3301",
+    bright_foreground: "#231714",
+    dim_foreground: "#687284",
+
+    normal: (
+        black: "#101a2d",
+        red: "#ab0b01",
+        green: "#516b56",
+        yellow: "#896027",
+        blue: "#3860ac",
+        magenta: "#924958",
+        cyan: "#4a6875",
+        white: "#bbaa97"
+    ),
+
+    bright: (
+        black: "#687284",
+        red: "#db4501",
+        green: "#708774",
+        yellow: "#d0a260",
+        blue: "#5581c1",
+        magenta: "#b26678",
+        cyan: "#678692",
+        white: "#fef9f4"
+    ),
+
+    dim: (
+        black: "#101a2d",
+        red: "#ab0b01",
+        green: "#516b56",
+        yellow: "#896027",
+        blue: "#3860ac",
+        magenta: "#924958",
+        cyan: "#4a6875",
+        white: "#bbaa97"
+    ),
+)

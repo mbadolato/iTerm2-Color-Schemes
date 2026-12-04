@@ -1,0 +1,41 @@
+(
+    name: "Fireside Feast",
+    foreground: "#f8ead5",
+    background: "#2d1210",
+    cursor: "#c9a464",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c8c0b6",
+
+    normal: (
+        black: "#b1a597",
+        red: "#d69888",
+        green: "#9fc964",
+        yellow: "#c9a464",
+        blue: "#81aad3",
+        magenta: "#d890c0",
+        cyan: "#64c9b0",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c8c0b6",
+        red: "#e2b7ac",
+        green: "#bcd993",
+        yellow: "#d9bf93",
+        blue: "#a7c4e0",
+        magenta: "#e4b1d3",
+        cyan: "#93d9c8",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#b1a597",
+        red: "#d69888",
+        green: "#9fc964",
+        yellow: "#c9a464",
+        blue: "#81aad3",
+        magenta: "#d890c0",
+        cyan: "#64c9b0",
+        white: "#dcd4c7"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (Clearsight)
+
+[colors.bright]
+black = '#727c86'
+blue = '#a6d7ff'
+cyan = '#60c9c5'
+green = '#89f1cc'
+magenta = '#bdacff'
+red = '#ffaa9a'
+white = '#dae0e7'
+yellow = '#ffe1ba'
+
+[colors.cursor]
+cursor = '#5aa3ec'
+text = '#11151b'
+
+[colors.normal]
+black = '#262c33'
+blue = '#7cc5ff'
+cyan = '#4bb6b2'
+green = '#75ddb9'
+magenta = '#ac93ff'
+red = '#ff8a75'
+white = '#a3acb6'
+yellow = '#ffc77c'
+
+[colors.primary]
+background = '#11151b'
+foreground = '#dae0e7'
+
+[colors.selection]
+background = '#24364c'
+text = '#dae0e7'

@@ -1,0 +1,41 @@
+(
+    name: "Punjab Phulkari (Dark)",
+    foreground: "#f4ebdd",
+    background: "#241612",
+    cursor: "#f7c548",
+    bright_foreground: "#f4ebdd",
+    dim_foreground: "#9d8e86",
+
+    normal: (
+        black: "#64554e",
+        red: "#ff7a72",
+        green: "#9ed46a",
+        yellow: "#f7c548",
+        blue: "#7fa8f5",
+        magenta: "#f08ac8",
+        cyan: "#4fd0c8",
+        white: "#bbb0a8"
+    ),
+
+    bright: (
+        black: "#9d8e86",
+        red: "#ff7a72",
+        green: "#9ed46a",
+        yellow: "#f7c548",
+        blue: "#7fa8f5",
+        magenta: "#f08ac8",
+        cyan: "#4fd0c8",
+        white: "#f4ebdd"
+    ),
+
+    dim: (
+        black: "#64554e",
+        red: "#ff7a72",
+        green: "#9ed46a",
+        yellow: "#f7c548",
+        blue: "#7fa8f5",
+        magenta: "#f08ac8",
+        cyan: "#4fd0c8",
+        white: "#bbb0a8"
+    ),
+)

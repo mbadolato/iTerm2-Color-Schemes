@@ -1,0 +1,41 @@
+(
+    name: "Monet — Lumière Dorée",
+    foreground: "#3f2d5b",
+    background: "#fbe4ad",
+    cursor: "#7c44c3",
+    bright_foreground: "#3f2d5b",
+    dim_foreground: "#756d86",
+
+    normal: (
+        black: "#33244b",
+        red: "#a23100",
+        green: "#446b00",
+        yellow: "#864f02",
+        blue: "#4851b0",
+        magenta: "#88358e",
+        cyan: "#006b74",
+        white: "#c4a968"
+    ),
+
+    bright: (
+        black: "#756d86",
+        red: "#bf4213",
+        green: "#588021",
+        yellow: "#a26001",
+        blue: "#5a66c7",
+        magenta: "#9e4aa4",
+        cyan: "#13808a",
+        white: "#fdfaf1"
+    ),
+
+    dim: (
+        black: "#33244b",
+        red: "#a23100",
+        green: "#446b00",
+        yellow: "#864f02",
+        blue: "#4851b0",
+        magenta: "#88358e",
+        cyan: "#006b74",
+        white: "#c4a968"
+    ),
+)

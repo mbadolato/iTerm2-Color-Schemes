@@ -1,0 +1,17 @@
+[meta]
+name = "Duskwater"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#1d393e"
+palette = [
+    "#9ba3a4", "#dca593", "#b7ca9f", "#e0c393",
+    "#a6bcd9", "#caafd0", "#99cec4", "#c5c9c0",
+    "#b3b9ba", "#e4bbad", "#c8d7b6", "#e7d1ad",
+    "#bbcce2", "#d7c2db", "#b1dad2", "#d3d6cf",
+]
+cursor = "#e0c393"
+cursor-text = "#1d393e"
+selection-background = "#445a5c"
+selection-foreground = "#dedcd3"

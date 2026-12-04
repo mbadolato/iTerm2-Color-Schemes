@@ -1,0 +1,33 @@
+# Colors (Kashubia Niebò (Light))
+
+[colors.bright]
+black = '#615d55'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#1e1f24'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#3045c4'
+text = '#f5f2ea'
+
+[colors.normal]
+black = '#a8a296'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#55524c'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f5f2ea'
+foreground = '#1e1f24'
+
+[colors.selection]
+background = '#d3deee'
+text = '#1e1f24'

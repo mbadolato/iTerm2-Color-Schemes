@@ -1,0 +1,17 @@
+[meta]
+name = "Ujamaa Market"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#f3e3c6"
+palette = [
+    "#414444", "#84353c", "#3e623c", "#775223",
+    "#2f5077", "#69456c", "#25646a", "#54504c",
+    "#313434", "#64282e", "#2f4a2e", "#5a3e1b",
+    "#243d5a", "#503452", "#1c4c51", "#403d3a",
+]
+cursor = "#775223"
+cursor-text = "#f3e3c6"
+selection-background = "#2f5077"
+selection-foreground = "#ffffff"

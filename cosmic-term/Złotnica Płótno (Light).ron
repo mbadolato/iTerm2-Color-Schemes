@@ -1,0 +1,41 @@
+(
+    name: "Złotnica Płótno (Light)",
+    foreground: "#383b38",
+    background: "#f6f2e6",
+    cursor: "#896300",
+    bright_foreground: "#383b38",
+    dim_foreground: "#5e5d57",
+
+    normal: (
+        black: "#aba796",
+        red: "#a82a2a",
+        green: "#2f6b2f",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a80",
+        cyan: "#0a6a70",
+        white: "#5e5e58"
+    ),
+
+    bright: (
+        black: "#5e5d57",
+        red: "#a82a2a",
+        green: "#2f6b2f",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a80",
+        cyan: "#0a6a70",
+        white: "#383b38"
+    ),
+
+    dim: (
+        black: "#aba796",
+        red: "#a82a2a",
+        green: "#2f6b2f",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a80",
+        cyan: "#0a6a70",
+        white: "#5e5e58"
+    ),
+)

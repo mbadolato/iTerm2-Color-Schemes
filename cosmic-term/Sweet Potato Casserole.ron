@@ -1,0 +1,41 @@
+(
+    name: "Sweet Potato Casserole",
+    foreground: "#f8ead5",
+    background: "#4b2634",
+    cursor: "#c9a764",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#a8979d",
+
+    normal: (
+        black: "#5f3e4a",
+        red: "#cc8d6d",
+        green: "#96c964",
+        yellow: "#c9a764",
+        blue: "#759fcf",
+        magenta: "#d482ab",
+        cyan: "#64c9b0",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#a8979d",
+        red: "#dbaf99",
+        green: "#b6d993",
+        yellow: "#d9c193",
+        blue: "#9ebcdd",
+        magenta: "#e1a8c4",
+        cyan: "#93d9c8",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#5f3e4a",
+        red: "#cc8d6d",
+        green: "#96c964",
+        yellow: "#c9a764",
+        blue: "#759fcf",
+        magenta: "#d482ab",
+        cyan: "#64c9b0",
+        white: "#dcd4c7"
+    ),
+)

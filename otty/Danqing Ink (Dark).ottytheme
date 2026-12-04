@@ -1,0 +1,18 @@
+[meta]
+name = "Danqing Ink (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#dcd6c8"
+background = "#1b1d1b"
+palette = [
+    "#575c57", "#f0643f", "#a3b47e", "#e9b949",
+    "#4fb3c9", "#cfa3c0", "#7fc4b6", "#a8a699",
+    "#91958b", "#f0643f", "#a3b47e", "#e9b949",
+    "#4fb3c9", "#cfa3c0", "#7fc4b6", "#dcd6c8",
+]
+cursor = "#f0643f"
+cursor-text = "#1b1d1b"
+selection-background = "#2e3f45"
+selection-foreground = "#dcd6c8"

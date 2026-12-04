@@ -1,0 +1,41 @@
+(
+    name: "Great Hall",
+    foreground: "#efeadd",
+    background: "#39312f",
+    cursor: "#d6bd89",
+    bright_foreground: "#efeadd",
+    dim_foreground: "#9f9d9c",
+
+    normal: (
+        black: "#211c19",
+        red: "#d69b8c",
+        green: "#aec59a",
+        yellow: "#d6bd89",
+        blue: "#9fbbd2",
+        magenta: "#c5a2b7",
+        cyan: "#99c7be",
+        white: "#d1c8b8"
+    ),
+
+    bright: (
+        black: "#9f9d9c",
+        red: "#e1b6ab",
+        green: "#c4d5b5",
+        yellow: "#e1cfa9",
+        blue: "#b9cdde",
+        magenta: "#d5bbca",
+        cyan: "#b5d6d0",
+        white: "#ddd7cb"
+    ),
+
+    dim: (
+        black: "#211c19",
+        red: "#d69b8c",
+        green: "#aec59a",
+        yellow: "#d6bd89",
+        blue: "#9fbbd2",
+        magenta: "#c5a2b7",
+        cyan: "#99c7be",
+        white: "#d1c8b8"
+    ),
+)

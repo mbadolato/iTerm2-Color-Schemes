@@ -1,0 +1,41 @@
+(
+    name: "Velvet Slate",
+    foreground: "#dedcd3",
+    background: "#252a34",
+    cursor: "#d4b886",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#919494",
+
+    normal: (
+        black: "#151b1b",
+        red: "#d89391",
+        green: "#9ab89e",
+        yellow: "#d4b886",
+        blue: "#98aed1",
+        magenta: "#bfa1ce",
+        cyan: "#86bdbb",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#919494",
+        red: "#e1adab",
+        green: "#b2c9b5",
+        yellow: "#dec9a3",
+        blue: "#b1c1dc",
+        magenta: "#ceb8da",
+        cyan: "#a3cdcb",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#d89391",
+        green: "#9ab89e",
+        yellow: "#d4b886",
+        blue: "#98aed1",
+        magenta: "#bfa1ce",
+        cyan: "#86bdbb",
+        white: "#c5c9c0"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (De Amaral — Pirámide D)
+
+[colors.bright]
+black = '#dcc7af'
+blue = '#ffdbab'
+cyan = '#fae9ca'
+green = '#ffddaa'
+magenta = '#ffd9be'
+red = '#ffd9b9'
+white = '#fffbf5'
+yellow = '#fff2d4'
+
+[colors.cursor]
+cursor = '#f7e2b8'
+text = '#95621c'
+
+[colors.normal]
+black = '#3d3021'
+blue = '#ecd3b4'
+cyan = '#ebe0cb'
+green = '#f3d4a5'
+magenta = '#f2d0b8'
+red = '#ffcca1'
+white = '#ebdcc2'
+yellow = '#ffe7b0'
+
+[colors.primary]
+background = '#95621c'
+foreground = '#fffbf5'
+
+[colors.selection]
+background = '#5d411f'
+text = '#fffbf5'

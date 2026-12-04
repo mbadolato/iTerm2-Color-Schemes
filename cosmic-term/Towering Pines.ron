@@ -1,0 +1,41 @@
+(
+    name: "Towering Pines",
+    foreground: "#efeadd",
+    background: "#0c553e",
+    cursor: "#e8d2a5",
+    bright_foreground: "#efeadd",
+    dim_foreground: "#b7bfbc",
+
+    normal: (
+        black: "#112b23",
+        red: "#e5b1a1",
+        green: "#c1d59b",
+        yellow: "#e8d2a5",
+        blue: "#b4cddd",
+        magenta: "#d4b8ce",
+        cyan: "#a8dad0",
+        white: "#e3e9db"
+    ),
+
+    bright: (
+        black: "#b7bfbc",
+        red: "#ecc6ba",
+        green: "#d2e0b6",
+        yellow: "#eedebd",
+        blue: "#c8dbe6",
+        magenta: "#e0cbdb",
+        cyan: "#bfe4dd",
+        white: "#ebefe5"
+    ),
+
+    dim: (
+        black: "#112b23",
+        red: "#e5b1a1",
+        green: "#c1d59b",
+        yellow: "#e8d2a5",
+        blue: "#b4cddd",
+        magenta: "#d4b8ce",
+        cyan: "#a8dad0",
+        white: "#e3e9db"
+    ),
+)

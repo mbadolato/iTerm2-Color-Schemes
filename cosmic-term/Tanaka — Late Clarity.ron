@@ -1,0 +1,41 @@
+(
+    name: "Tanaka — Late Clarity",
+    foreground: "#122955",
+    background: "#f9f6f4",
+    cursor: "#1762b6",
+    bright_foreground: "#122955",
+    dim_foreground: "#687284",
+
+    normal: (
+        black: "#0e2043",
+        red: "#ac2f3b",
+        green: "#396f64",
+        yellow: "#826401",
+        blue: "#1762b6",
+        magenta: "#804f7c",
+        cyan: "#2b6b89",
+        white: "#bdb3ac"
+    ),
+
+    bright: (
+        black: "#687284",
+        red: "#e23726",
+        green: "#568c81",
+        yellow: "#cda609",
+        blue: "#2d86c8",
+        magenta: "#9f6c9a",
+        cyan: "#4a89a8",
+        white: "#fef9f5"
+    ),
+
+    dim: (
+        black: "#0e2043",
+        red: "#ac2f3b",
+        green: "#396f64",
+        yellow: "#826401",
+        blue: "#1762b6",
+        magenta: "#804f7c",
+        cyan: "#2b6b89",
+        white: "#bdb3ac"
+    ),
+)

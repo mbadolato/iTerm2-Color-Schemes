@@ -1,0 +1,33 @@
+# Colors (Sleigh Ride)
+
+[colors.bright]
+black = '#c8cdcd'
+blue = '#bbd6f0'
+cyan = '#b1dfd7'
+green = '#c4deb6'
+magenta = '#e4bfe8'
+red = '#f5bdc1'
+white = '#d3d6cf'
+yellow = '#f4dba1'
+
+[colors.cursor]
+cursor = '#f0cf83'
+text = '#142f48'
+
+[colors.normal]
+black = '#b7bdbd'
+blue = '#a6c9eb'
+cyan = '#98d5ca'
+green = '#b1d49f'
+magenta = '#dcabe1'
+red = '#f2a8ae'
+white = '#c5c9c0'
+yellow = '#f0cf83'
+
+[colors.primary]
+background = '#142f48'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3c5264'
+text = '#dedcd3'

@@ -1,0 +1,33 @@
+# Colors (Karazuri Yoru)
+
+[colors.bright]
+black = '#a09a8f'
+blue = '#79a8c6'
+cyan = '#9ec3c2'
+green = '#94ad7e'
+magenta = '#bdb3c6'
+red = '#e0616a'
+white = '#d2cdbf'
+yellow = '#d9be8c'
+
+[colors.cursor]
+cursor = '#d2cdbf'
+text = '#161514'
+
+[colors.normal]
+black = '#0f0f0e'
+blue = '#8ba4c7'
+cyan = '#8fb8aa'
+green = '#a3b58a'
+magenta = '#b8a3d6'
+red = '#d9787f'
+white = '#b5b0a3'
+yellow = '#c4ae84'
+
+[colors.primary]
+background = '#161514'
+foreground = '#d2cdbf'
+
+[colors.selection]
+background = '#2b3240'
+text = '#d2cdbf'

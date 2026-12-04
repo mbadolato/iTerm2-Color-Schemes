@@ -1,0 +1,33 @@
+# Colors (1K Confetti)
+
+[colors.bright]
+black = '#9390aa'
+blue = '#b9ceff'
+cyan = '#9af0e4'
+green = '#b4f0bb'
+magenta = '#f2c0fa'
+red = '#ffb2b7'
+white = '#fff5fc'
+yellow = '#ffeb9e'
+
+[colors.cursor]
+cursor = '#f2d66d'
+text = '#13131d'
+
+[colors.normal]
+black = '#282735'
+blue = '#8daffc'
+cyan = '#68d4d0'
+green = '#91d4a0'
+magenta = '#dd9bed'
+red = '#f28e99'
+white = '#ccc8dc'
+yellow = '#f2d66d'
+
+[colors.primary]
+background = '#13131d'
+foreground = '#eae7f0'
+
+[colors.selection]
+background = '#483458'
+text = '#fff5fc'

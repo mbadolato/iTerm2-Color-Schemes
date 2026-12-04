@@ -1,0 +1,17 @@
+[meta]
+name = "Oxocarbon Grey"
+mode = "dark"
+
+[terminal]
+foreground = "#dde1e6"
+background = "#1b1c1f"
+palette = [
+    "#33353b", "#ee5396", "#42be65", "#be95ff",
+    "#78a9ff", "#ff7eb6", "#08bdba", "#aeb4be",
+    "#6e747d", "#ee5396", "#42be65", "#be95ff",
+    "#7189b3", "#ff7eb6", "#3ddbd9", "#dde1e6",
+]
+cursor = "#dde1e6"
+cursor-text = "#1b1c1f"
+selection-background = "#2e384c"
+selection-foreground = "#ffffff"

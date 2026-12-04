@@ -1,0 +1,17 @@
+[meta]
+name = "Pelton — Orbits"
+mode = "dark"
+
+[terminal]
+foreground = "#d3d2e6"
+background = "#020c18"
+palette = [
+    "#122237", "#e65d76", "#4fb772", "#e4a429",
+    "#517df4", "#ac7cec", "#33c6d9", "#d1cee4",
+    "#6f6b85", "#fa919a", "#82d79a", "#eee180",
+    "#8bacfa", "#cca7fa", "#85e2ed", "#f5f2e2",
+]
+cursor = "#eee180"
+cursor-text = "#020c18"
+selection-background = "#172b4b"
+selection-foreground = "#d3d2e6"

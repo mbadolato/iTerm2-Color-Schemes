@@ -1,0 +1,41 @@
+(
+    name: "Quiet Sage",
+    foreground: "#34383a",
+    background: "#dfe8de",
+    cursor: "#6d512a",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#754040",
+        green: "#426347",
+        yellow: "#6d512a",
+        blue: "#395977",
+        magenta: "#6e4a6b",
+        cyan: "#29676b",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#593131",
+        green: "#324b36",
+        yellow: "#533e20",
+        blue: "#2b445a",
+        magenta: "#543851",
+        cyan: "#1f4e51",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#754040",
+        green: "#426347",
+        yellow: "#6d512a",
+        blue: "#395977",
+        magenta: "#6e4a6b",
+        cyan: "#29676b",
+        white: "#54504c"
+    ),
+)

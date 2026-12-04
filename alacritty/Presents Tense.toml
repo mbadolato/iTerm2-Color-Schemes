@@ -1,0 +1,33 @@
+# Colors (Presents Tense)
+
+[colors.bright]
+black = '#c0c5c5'
+blue = '#bbd6f0'
+cyan = '#b1dfd7'
+green = '#c4deb6'
+magenta = '#e4bee8'
+red = '#f4b2b8'
+white = '#d3d6cf'
+yellow = '#f4dba1'
+
+[colors.cursor]
+cursor = '#f0cf83'
+text = '#174b3c'
+
+[colors.normal]
+black = '#acb3b3'
+blue = '#a6c9eb'
+cyan = '#98d5ca'
+green = '#b1d49f'
+magenta = '#dbaae1'
+red = '#f09aa1'
+white = '#c5c9c0'
+yellow = '#f0cf83'
+
+[colors.primary]
+background = '#174b3c'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3f685a'
+text = '#dedcd3'

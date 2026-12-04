@@ -1,0 +1,41 @@
+(
+    name: "One Dark Classic - Deep Light",
+    foreground: "#29354d",
+    background: "#e7edf9",
+    cursor: "#29354d",
+    bright_foreground: "#29354d",
+    dim_foreground: "#939cad",
+
+    normal: (
+        black: "#c9cfdb",
+        red: "#ea2f28",
+        green: "#2c9c30",
+        yellow: "#975b00",
+        blue: "#2467ff",
+        magenta: "#a800a7",
+        cyan: "#007bc1",
+        white: "#757d8e"
+    ),
+
+    bright: (
+        black: "#939cad",
+        red: "#ea2f28",
+        green: "#2c9c30",
+        yellow: "#975b00",
+        blue: "#2467ff",
+        magenta: "#a800a7",
+        cyan: "#007bc1",
+        white: "#29354d"
+    ),
+
+    dim: (
+        black: "#c9cfdb",
+        red: "#ea2f28",
+        green: "#2c9c30",
+        yellow: "#975b00",
+        blue: "#2467ff",
+        magenta: "#a800a7",
+        cyan: "#007bc1",
+        white: "#757d8e"
+    ),
+)

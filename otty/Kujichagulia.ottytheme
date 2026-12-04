@@ -1,0 +1,17 @@
+[meta]
+name = "Kujichagulia"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#164e39"
+palette = [
+    "#afb6b6", "#e8a496", "#a9d29f", "#e5c275",
+    "#9cbedd", "#d1a8ce", "#91cbc1", "#c5c9c0",
+    "#c2c8c8", "#eebaaf", "#beddb6", "#ebd196",
+    "#b4cee5", "#dcbdda", "#abd7d0", "#d3d6cf",
+]
+cursor = "#e5c275"
+cursor-text = "#164e39"
+selection-background = "#3e6a58"
+selection-foreground = "#dedcd3"

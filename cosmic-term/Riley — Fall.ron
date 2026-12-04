@@ -1,0 +1,41 @@
+(
+    name: "Riley — Fall",
+    foreground: "#e8e9e0",
+    background: "#161613",
+    cursor: "#e8e9e0",
+    bright_foreground: "#e8e9e0",
+    dim_foreground: "#63645e",
+
+    normal: (
+        black: "#31312c",
+        red: "#96968f",
+        green: "#aeaea7",
+        yellow: "#d1d2c9",
+        blue: "#898a83",
+        magenta: "#a2a29b",
+        cyan: "#bebeb6",
+        white: "#e8e9e0"
+    ),
+
+    bright: (
+        black: "#63645e",
+        red: "#bbbbb3",
+        green: "#d5d5cd",
+        yellow: "#efefe6",
+        blue: "#aeaea7",
+        magenta: "#c8c8c0",
+        cyan: "#e2e2d9",
+        white: "#fcfdf3"
+    ),
+
+    dim: (
+        black: "#31312c",
+        red: "#96968f",
+        green: "#aeaea7",
+        yellow: "#d1d2c9",
+        blue: "#898a83",
+        magenta: "#a2a29b",
+        cyan: "#bebeb6",
+        white: "#e8e9e0"
+    ),
+)

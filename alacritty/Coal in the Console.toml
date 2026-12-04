@@ -1,0 +1,33 @@
+# Colors (Coal in the Console)
+
+[colors.bright]
+black = '#b6bcbd'
+blue = '#b3cee8'
+cyan = '#b4ded7'
+green = '#bddabb'
+magenta = '#e0c1de'
+red = '#eeabae'
+white = '#d3d6cf'
+yellow = '#efd09e'
+
+[colors.cursor]
+cursor = '#eac17f'
+text = '#18191b'
+
+[colors.normal]
+black = '#9fa7a8'
+blue = '#9bbee1'
+cyan = '#9cd4cb'
+green = '#a8cea6'
+magenta = '#d6add3'
+red = '#e89194'
+white = '#c5c9c0'
+yellow = '#eac17f'
+
+[colors.primary]
+background = '#18191b'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#404040'
+text = '#dedcd3'

@@ -1,0 +1,33 @@
+# Colors (Demuth — Calla Lilies)
+
+[colors.bright]
+black = '#5e7791'
+blue = '#7fb6ee'
+cyan = '#99deca'
+green = '#aadc8b'
+magenta = '#b7b8ed'
+red = '#ebaf85'
+white = '#f7f4e2'
+yellow = '#f5da7a'
+
+[colors.cursor]
+cursor = '#e0b83a'
+text = '#031d3a'
+
+[colors.normal]
+black = '#021226'
+blue = '#5992d7'
+cyan = '#77c2af'
+green = '#80b973'
+magenta = '#999bd6'
+red = '#d38f66'
+white = '#cfcdb8'
+yellow = '#e1bd53'
+
+[colors.primary]
+background = '#031d3a'
+foreground = '#e8e5cf'
+
+[colors.selection]
+background = '#184470'
+text = '#e8e5cf'

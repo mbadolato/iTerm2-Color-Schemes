@@ -1,0 +1,33 @@
+# Colors (Eight Bright Nights)
+
+[colors.bright]
+black = '#c7cccc'
+blue = '#bdd4f3'
+cyan = '#b8dee3'
+green = '#c8d8ba'
+magenta = '#d3c5e7'
+red = '#e9c1bc'
+white = '#d3d6cf'
+yellow = '#f4dba6'
+
+[colors.cursor]
+cursor = '#f0d08a'
+text = '#152b56'
+
+[colors.normal]
+black = '#b5bcbc'
+blue = '#a8c7ef'
+cyan = '#a2d4da'
+green = '#b7cca4'
+magenta = '#c5b3df'
+red = '#e2aea7'
+white = '#c5c9c0'
+yellow = '#f0d08a'
+
+[colors.primary]
+background = '#152b56'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3d4e6f'
+text = '#dedcd3'

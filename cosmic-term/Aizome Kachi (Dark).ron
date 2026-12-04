@@ -1,0 +1,41 @@
+(
+    name: "Aizome Kachi (Dark)",
+    foreground: "#a3bed6",
+    background: "#0b1421",
+    cursor: "#e9f2f7",
+    bright_foreground: "#a3bed6",
+    dim_foreground: "#7d8fa2",
+
+    normal: (
+        black: "#445160",
+        red: "#e66e68",
+        green: "#73bb83",
+        yellow: "#dcba5c",
+        blue: "#73a9e1",
+        magenta: "#cc8bc5",
+        cyan: "#60bfc4",
+        white: "#788fa7"
+    ),
+
+    bright: (
+        black: "#7d8fa2",
+        red: "#e66e68",
+        green: "#73bb83",
+        yellow: "#dcba5c",
+        blue: "#73a9e1",
+        magenta: "#cc8bc5",
+        cyan: "#60bfc4",
+        white: "#a3bed6"
+    ),
+
+    dim: (
+        black: "#445160",
+        red: "#e66e68",
+        green: "#73bb83",
+        yellow: "#dcba5c",
+        blue: "#73a9e1",
+        magenta: "#cc8bc5",
+        cyan: "#60bfc4",
+        white: "#788fa7"
+    ),
+)

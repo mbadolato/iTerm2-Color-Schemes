@@ -1,0 +1,33 @@
+# Colors (Riley — To a Summer's Day)
+
+[colors.bright]
+black = '#616174'
+blue = '#bacff3'
+cyan = '#acd6e1'
+green = '#b9d7be'
+magenta = '#ccc7f5'
+red = '#f5bdc0'
+white = '#f9f3f4'
+yellow = '#e2cb98'
+
+[colors.cursor]
+cursor = '#eda9ad'
+text = '#111119'
+
+[colors.normal]
+black = '#313142'
+blue = '#9ab1da'
+cyan = '#88bac6'
+green = '#98ba9e'
+magenta = '#afa9dd'
+red = '#dc9da1'
+white = '#ede5e9'
+yellow = '#c7ad70'
+
+[colors.primary]
+background = '#111119'
+foreground = '#ede5e9'
+
+[colors.selection]
+background = '#2f3147'
+text = '#ede5e9'

@@ -1,0 +1,18 @@
+[meta]
+name = "Wixárika Haramara (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#c4c2c8"
+background = "#121113"
+palette = [
+    "#56545a", "#f07e70", "#8cd47e", "#f2cf5a",
+    "#7cb4f2", "#e08ada", "#6dcfd8", "#a09ea8",
+    "#8c8a92", "#f07e70", "#8cd47e", "#f2cf5a",
+    "#7cb4f2", "#e08ada", "#6dcfd8", "#c4c2c8",
+]
+cursor = "#f7d23e"
+cursor-text = "#121113"
+selection-background = "#263650"
+selection-foreground = "#c4c2c8"

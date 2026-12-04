@@ -1,0 +1,43 @@
+!
+! Kalaallisuut Qernertoq (Dark)
+!
+*.foreground:  #a3aab3
+*.background:  #13171c
+*.cursorColor: #f2f3f5
+!
+! Black
+*.color0:      #4c545e
+*.color8:      #8c939c
+!
+! Red
+*.color1:      #f07e7e
+*.color9:      #f07e7e
+!
+! Green
+*.color2:      #8cc878
+*.color10:     #8cc878
+!
+! Yellow
+*.color3:      #eecc5a
+*.color11:     #eecc5a
+!
+! Blue
+*.color4:      #82aef0
+*.color12:     #82aef0
+!
+! Magenta
+*.color5:      #de8ad0
+*.color13:     #de8ad0
+!
+! Cyan
+*.color6:      #6cccd0
+*.color14:     #6cccd0
+!
+! White
+*.color7:      #959da7
+*.color15:     #a3aab3
+!
+! Bold, Italic, Underline
+*.colorBD:     #a3aab3
+!*.colorIT:
+*.colorUL:     #8ab2ee

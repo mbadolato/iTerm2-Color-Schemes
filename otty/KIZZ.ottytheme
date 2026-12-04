@@ -1,0 +1,17 @@
+[meta]
+name = "KIZZ"
+mode = "dark"
+
+[terminal]
+foreground = "#eeebdd"
+background = "#141412"
+palette = [
+    "#292723", "#e9685b", "#91b85c", "#c6aa75",
+    "#8babc0", "#b59bbc", "#93b9ae", "#d4d1c8",
+    "#77736f", "#ff8373", "#a9cf73", "#e2c490",
+    "#a5c4da", "#cfb2d4", "#b0d5c9", "#faf7ec",
+]
+cursor = "#e9685b"
+cursor-text = "#141412"
+selection-background = "#45433e"
+selection-foreground = "#faf7ec"

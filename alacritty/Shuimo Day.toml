@@ -1,0 +1,33 @@
+# Colors (Shuimo Day)
+
+[colors.bright]
+black = '#615f59'
+blue = '#3d5f7a'
+cyan = '#2c6565'
+green = '#476444'
+magenta = '#6e4e6b'
+red = '#b03a2e'
+white = '#2a2a28'
+yellow = '#7b5f1b'
+
+[colors.cursor]
+cursor = '#b03a2e'
+text = '#f4f3ef'
+
+[colors.normal]
+black = '#adaba4'
+blue = '#3d5f7a'
+cyan = '#2c6565'
+green = '#476444'
+magenta = '#6e4e6b'
+red = '#b03a2e'
+white = '#6b6963'
+yellow = '#7b5f1b'
+
+[colors.primary]
+background = '#f4f3ef'
+foreground = '#2a2a28'
+
+[colors.selection]
+background = '#d9dee3'
+text = '#2a2a28'

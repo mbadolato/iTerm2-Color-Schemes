@@ -1,0 +1,41 @@
+(
+    name: "One Dark Classic - Cool Light",
+    foreground: "#323b4a",
+    background: "#f6faff",
+    cursor: "#323b4a",
+    bright_foreground: "#323b4a",
+    dim_foreground: "#9ca2ad",
+
+    normal: (
+        black: "#d8dce4",
+        red: "#ed4b3f",
+        green: "#45a345",
+        yellow: "#9c6600",
+        blue: "#3775ff",
+        magenta: "#ac09ab",
+        cyan: "#0084c4",
+        white: "#7d838e"
+    ),
+
+    bright: (
+        black: "#9ca2ad",
+        red: "#ed4b3f",
+        green: "#45a345",
+        yellow: "#9c6600",
+        blue: "#3775ff",
+        magenta: "#ac09ab",
+        cyan: "#0084c4",
+        white: "#323b4a"
+    ),
+
+    dim: (
+        black: "#d8dce4",
+        red: "#ed4b3f",
+        green: "#45a345",
+        yellow: "#9c6600",
+        blue: "#3775ff",
+        magenta: "#ac09ab",
+        cyan: "#0084c4",
+        white: "#7d838e"
+    ),
+)

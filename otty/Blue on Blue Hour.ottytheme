@@ -1,0 +1,17 @@
+[meta]
+name = "Blue on Blue Hour"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#dce8f4"
+palette = [
+    "#414444", "#7b3237", "#335131", "#62431c",
+    "#2c4b70", "#5e3e62", "#1e5055", "#4d4946",
+    "#313434", "#5d262a", "#273e25", "#4a3315",
+    "#213955", "#472f4a", "#173d41", "#3b3735",
+]
+cursor = "#62431c"
+cursor-text = "#dce8f4"
+selection-background = "#2c4b70"
+selection-foreground = "#ffffff"

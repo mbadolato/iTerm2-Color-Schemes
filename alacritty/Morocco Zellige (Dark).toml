@@ -1,0 +1,33 @@
+# Colors (Morocco Zellige (Dark))
+
+[colors.bright]
+black = '#97cdbe'
+blue = '#93b8ff'
+cyan = '#6ee3da'
+green = '#9eeba8'
+magenta = '#f5a3d0'
+red = '#ffa48c'
+white = '#f1f0e3'
+yellow = '#ffe27a'
+
+[colors.cursor]
+cursor = '#ffe27a'
+text = '#0a4036'
+
+[colors.normal]
+black = '#5e9a89'
+blue = '#93b8ff'
+cyan = '#6ee3da'
+green = '#9eeba8'
+magenta = '#f5a3d0'
+red = '#ffa48c'
+white = '#b5d8cd'
+yellow = '#ffe27a'
+
+[colors.primary]
+background = '#0a4036'
+foreground = '#f1f0e3'
+
+[colors.selection]
+background = '#35466e'
+text = '#f1f0e3'

@@ -1,0 +1,12 @@
+# Karazuri Yoru
+[colors]
+foreground = "#d2cdbf"
+background = "#161514"
+cursor_bg = "#d2cdbf"
+cursor_border = "#d2cdbf"
+cursor_fg = "#161514"
+selection_bg = "#2b3240"
+selection_fg = "#d2cdbf"
+
+ansi = ["#0f0f0e","#d9787f","#a3b58a","#c4ae84","#8ba4c7","#b8a3d6","#8fb8aa","#b5b0a3"]
+brights = ["#a09a8f","#e0616a","#94ad7e","#d9be8c","#79a8c6","#bdb3c6","#9ec3c2","#d2cdbf"]

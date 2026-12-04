@@ -1,19 +1,19 @@
 tags = ["dark"]
 
 [theme.colors]
-background = "#0a0c10"
-foreground = "#f0f3f6"
-bright-foreground = "#f0f3f6"
+background = "#010409"
+foreground = "#ffffff"
+bright-foreground = "#ffffff"
 
 [theme.colors.palette]
 0 = "#7a828e"
 1 = "#ff9492"
-2 = "#26cd4d"
+2 = "#28d751"
 3 = "#f0b72f"
 4 = "#71b7ff"
 5 = "#cb9eff"
 6 = "#39c5cf"
-7 = "#d9dee3"
+7 = "#f0f6fc"
 8 = "#9ea7b3"
 9 = "#ffb1af"
 10 = "#4ae168"

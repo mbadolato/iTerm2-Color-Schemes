@@ -1,0 +1,41 @@
+(
+    name: "Tamil Kolam (Dark)",
+    foreground: "#f2efe6",
+    background: "#181c1c",
+    cursor: "#ebc35a",
+    bright_foreground: "#f2efe6",
+    dim_foreground: "#8d9592",
+
+    normal: (
+        black: "#59615f",
+        red: "#ee6e80",
+        green: "#9cd86a",
+        yellow: "#ebc35a",
+        blue: "#7aa8f5",
+        magenta: "#d98ae0",
+        cyan: "#45c6d6",
+        white: "#b4b8b4"
+    ),
+
+    bright: (
+        black: "#8d9592",
+        red: "#ee6e80",
+        green: "#9cd86a",
+        yellow: "#ebc35a",
+        blue: "#7aa8f5",
+        magenta: "#d98ae0",
+        cyan: "#45c6d6",
+        white: "#f2efe6"
+    ),
+
+    dim: (
+        black: "#59615f",
+        red: "#ee6e80",
+        green: "#9cd86a",
+        yellow: "#ebc35a",
+        blue: "#7aa8f5",
+        magenta: "#d98ae0",
+        cyan: "#45c6d6",
+        white: "#b4b8b4"
+    ),
+)

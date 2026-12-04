@@ -1,0 +1,33 @@
+# Colors (Tideglass)
+
+[colors.bright]
+black = '#7e969d'
+blue = '#b0c3ff'
+cyan = '#a0dfd8'
+green = '#b1ddb8'
+magenta = '#dcc0ed'
+red = '#f5adaa'
+white = '#f0f6f2'
+yellow = '#f0d6a1'
+
+[colors.cursor]
+cursor = '#7bc5c3'
+text = '#101e26'
+
+[colors.normal]
+black = '#23343d'
+blue = '#91a9e8'
+cyan = '#7bc5c3'
+green = '#91c6a2'
+magenta = '#c4a1d9'
+red = '#e58e8e'
+white = '#c5d4d5'
+yellow = '#d9bd83'
+
+[colors.primary]
+background = '#101e26'
+foreground = '#dce8e6'
+
+[colors.selection]
+background = '#304d5a'
+text = '#f0f6f2'

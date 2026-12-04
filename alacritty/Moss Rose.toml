@@ -1,0 +1,33 @@
+# Colors (Moss Rose)
+
+[colors.bright]
+black = '#6d7d6d'
+blue = '#82acd1'
+cyan = '#9ccfd8'
+green = '#7bbfa1'
+magenta = '#c4a7e7'
+red = '#eb817f'
+white = '#dbd7ca'
+yellow = '#f6c177'
+
+[colors.cursor]
+cursor = '#4d9375'
+text = '#000000'
+
+[colors.normal]
+black = '#303030'
+blue = '#5b8cb6'
+cyan = '#82b4bf'
+green = '#5da07a'
+magenta = '#9d8db4'
+red = '#c26e6d'
+white = '#cbc8bc'
+yellow = '#b59f6f'
+
+[colors.primary]
+background = '#000000'
+foreground = '#cbc8bc'
+
+[colors.selection]
+background = '#172c23'
+text = '#cbc8bc'

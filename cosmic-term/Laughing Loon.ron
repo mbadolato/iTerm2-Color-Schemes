@@ -1,0 +1,41 @@
+(
+    name: "Laughing Loon",
+    foreground: "#efeadd",
+    background: "#0b250b",
+    cursor: "#dcc58f",
+    bright_foreground: "#efeadd",
+    dim_foreground: "#848b86",
+
+    normal: (
+        black: "#142017",
+        red: "#d89588",
+        green: "#abc68b",
+        yellow: "#dcc58f",
+        blue: "#a0bccb",
+        magenta: "#bea5c0",
+        cyan: "#91c4bb",
+        white: "#cdd5c5"
+    ),
+
+    bright: (
+        black: "#848b86",
+        red: "#e3b2a8",
+        green: "#c2d5aa",
+        yellow: "#e5d5ad",
+        blue: "#baced9",
+        magenta: "#d0bdd1",
+        cyan: "#afd4cd",
+        white: "#dbe0d5"
+    ),
+
+    dim: (
+        black: "#142017",
+        red: "#d89588",
+        green: "#abc68b",
+        yellow: "#dcc58f",
+        blue: "#a0bccb",
+        magenta: "#bea5c0",
+        cyan: "#91c4bb",
+        white: "#cdd5c5"
+    ),
+)

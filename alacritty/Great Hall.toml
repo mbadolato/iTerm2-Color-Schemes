@@ -1,0 +1,33 @@
+# Colors (Great Hall)
+
+[colors.bright]
+black = '#9f9d9c'
+blue = '#b9cdde'
+cyan = '#b5d6d0'
+green = '#c4d5b5'
+magenta = '#d5bbca'
+red = '#e1b6ab'
+white = '#ddd7cb'
+yellow = '#e1cfa9'
+
+[colors.cursor]
+cursor = '#d6bd89'
+text = '#39312f'
+
+[colors.normal]
+black = '#211c19'
+blue = '#9fbbd2'
+cyan = '#99c7be'
+green = '#aec59a'
+magenta = '#c5a2b7'
+red = '#d69b8c'
+white = '#d1c8b8'
+yellow = '#d6bd89'
+
+[colors.primary]
+background = '#39312f'
+foreground = '#efeadd'
+
+[colors.selection]
+background = '#5d5652'
+text = '#efeadd'

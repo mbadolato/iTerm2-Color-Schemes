@@ -1,0 +1,33 @@
+# Colors (Rothko — Untitled 1957)
+
+[colors.bright]
+black = '#637f6f'
+blue = '#31ba91'
+cyan = '#8dd4bd'
+green = '#00d47b'
+magenta = '#80b774'
+red = '#89ae90'
+white = '#e8f1eb'
+yellow = '#b4e0b9'
+
+[colors.cursor]
+cursor = '#00ae64'
+text = '#012f1c'
+
+[colors.normal]
+black = '#022214'
+blue = '#44a080'
+cyan = '#87bbaa'
+green = '#3bb974'
+magenta = '#769f6d'
+red = '#7c9781'
+white = '#b1c3b7'
+yellow = '#a7c8aa'
+
+[colors.primary]
+background = '#012f1c'
+foreground = '#cad8cf'
+
+[colors.selection]
+background = '#0c5537'
+text = '#cad8cf'

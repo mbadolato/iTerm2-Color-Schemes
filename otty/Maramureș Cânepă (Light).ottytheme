@@ -1,0 +1,18 @@
+[meta]
+name = "Maramureș Cânepă (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#2e2a26"
+background = "#f2eee4"
+palette = [
+    "#aca598", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#605a52",
+    "#615b53", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#2e2a26",
+]
+cursor = "#b0261e"
+cursor-text = "#f2eee4"
+selection-background = "#d8dce6"
+selection-foreground = "#2e2a26"

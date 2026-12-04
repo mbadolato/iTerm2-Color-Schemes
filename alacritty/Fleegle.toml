@@ -1,0 +1,33 @@
+# Colors (Fleegle)
+
+[colors.bright]
+black = '#181417'
+blue = '#102e5f'
+cyan = '#04393a'
+green = '#1b391f'
+magenta = '#501e50'
+red = '#5e1829'
+white = '#372c25'
+yellow = '#4c2a0a'
+
+[colors.cursor]
+cursor = '#6e296e'
+text = '#d1b184'
+
+[colors.normal]
+black = '#211b20'
+blue = '#163f82'
+cyan = '#064e50'
+green = '#254e2b'
+magenta = '#6e296e'
+red = '#812138'
+white = '#4c3c32'
+yellow = '#683a0e'
+
+[colors.primary]
+background = '#d1b184'
+foreground = '#241a22'
+
+[colors.selection]
+background = '#163f82'
+text = '#fff9ee'

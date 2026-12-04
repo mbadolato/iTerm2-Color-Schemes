@@ -1,0 +1,33 @@
+# Colors (Złotnica Płótno (Light))
+
+[colors.bright]
+black = '#5e5d57'
+blue = '#1f55a8'
+cyan = '#0a6a70'
+green = '#2f6b2f'
+magenta = '#8e2a80'
+red = '#a82a2a'
+white = '#383b38'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#896300'
+text = '#f6f2e6'
+
+[colors.normal]
+black = '#aba796'
+blue = '#1f55a8'
+cyan = '#0a6a70'
+green = '#2f6b2f'
+magenta = '#8e2a80'
+red = '#a82a2a'
+white = '#5e5e58'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f6f2e6'
+foreground = '#383b38'
+
+[colors.selection]
+background = '#e5ddc0'
+text = '#383b38'

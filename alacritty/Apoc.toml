@@ -1,0 +1,33 @@
+# Colors (Apoc)
+
+[colors.bright]
+black = '#909393'
+blue = '#b7cbd6'
+cyan = '#aad2c1'
+green = '#bbd0a6'
+magenta = '#cebacf'
+red = '#dfb3a5'
+white = '#d3d6cf'
+yellow = '#e1ce9e'
+
+[colors.cursor]
+cursor = '#a5c18a'
+text = '#252b1b'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#a0bac9'
+cyan = '#8fc4ad'
+green = '#a5c18a'
+magenta = '#bea4c0'
+red = '#d59b88'
+white = '#c5c9c0'
+yellow = '#d7bf80'
+
+[colors.primary]
+background = '#252b1b'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#4a4e40'
+text = '#dedcd3'

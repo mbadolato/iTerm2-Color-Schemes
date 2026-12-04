@@ -1,0 +1,33 @@
+# Colors (Rajasthan Blue City (Dark))
+
+[colors.bright]
+black = '#939ea7'
+blue = '#6cc0ff'
+cyan = '#4fd6c8'
+green = '#8fd47a'
+magenta = '#e486d9'
+red = '#f2707a'
+white = '#f2eadf'
+yellow = '#f2c75c'
+
+[colors.cursor]
+cursor = '#ff9f45'
+text = '#13273c'
+
+[colors.normal]
+black = '#5a6f85'
+blue = '#6cc0ff'
+cyan = '#4fd6c8'
+green = '#8fd47a'
+magenta = '#e486d9'
+red = '#f2707a'
+white = '#b7b9b6'
+yellow = '#f2c75c'
+
+[colors.primary]
+background = '#13273c'
+foreground = '#f2eadf'
+
+[colors.selection]
+background = '#2a4458'
+text = '#f2eadf'

@@ -1,0 +1,43 @@
+!
+! Tinsel Town
+!
+*.foreground:  #dedcd3
+*.background:  #123d32
+*.cursorColor: #eac180
+!
+! Black
+*.color0:      #c4c8c9
+*.color8:      #d2d5d6
+!
+! Red
+*.color1:      #f0babb
+*.color9:      #f4cbcb
+!
+! Green
+*.color2:      #add1ab
+*.color10:     #c1dcbf
+!
+! Yellow
+*.color3:      #eac180
+*.color11:     #efd09e
+!
+! Blue
+*.color4:      #afcbe7
+*.color12:     #c2d7ed
+!
+! Magenta
+*.color5:      #debedc
+*.color13:     #e6cee4
+!
+! Cyan
+*.color6:      #9cd4cb
+*.color14:     #b4ded7
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

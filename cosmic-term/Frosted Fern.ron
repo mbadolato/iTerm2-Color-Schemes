@@ -1,0 +1,41 @@
+(
+    name: "Frosted Fern",
+    foreground: "#34383a",
+    background: "#dbeae3",
+    cursor: "#805825",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#993e45",
+        green: "#3e623c",
+        yellow: "#805825",
+        blue: "#365c89",
+        magenta: "#79507d",
+        cyan: "#26666c",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#742f34",
+        green: "#2f4a2e",
+        yellow: "#61431c",
+        blue: "#294668",
+        magenta: "#5c3d5f",
+        cyan: "#1d4e52",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#993e45",
+        green: "#3e623c",
+        yellow: "#805825",
+        blue: "#365c89",
+        magenta: "#79507d",
+        cyan: "#26666c",
+        white: "#54504c"
+    ),
+)

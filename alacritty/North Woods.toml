@@ -1,0 +1,33 @@
+# Colors (North Woods)
+
+[colors.bright]
+black = '#12221a'
+blue = '#24455b'
+cyan = '#1d4d4d'
+green = '#093e2d'
+magenta = '#584054'
+red = '#70372f'
+white = '#3c4840'
+yellow = '#60481f'
+
+[colors.cursor]
+cursor = '#84622b'
+text = '#fefeff'
+
+[colors.normal]
+black = '#182e24'
+blue = '#315f7d'
+cyan = '#28696a'
+green = '#0c553e'
+magenta = '#795773'
+red = '#9a4b41'
+white = '#526258'
+yellow = '#84622b'
+
+[colors.primary]
+background = '#fefeff'
+foreground = '#232b24'
+
+[colors.selection]
+background = '#0c553e'
+text = '#fefeff'

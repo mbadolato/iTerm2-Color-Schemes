@@ -1,0 +1,17 @@
+[meta]
+name = "Monet — Brume"
+mode = "dark"
+
+[terminal]
+foreground = "#e0dacc"
+background = "#31413b"
+palette = [
+    "#202f2c", "#ff8d6a", "#9bbba1", "#ccab7f",
+    "#8db8ce", "#d5a2a1", "#8dbcb8", "#c7c5b6",
+    "#7e8a80", "#ffbba6", "#bbd6bf", "#e5c9a3",
+    "#afd4e7", "#eec1c0", "#afd7d4", "#f1efe4",
+]
+cursor = "#f77c56"
+cursor-text = "#31413b"
+selection-background = "#625245"
+selection-foreground = "#e0dacc"

@@ -1,0 +1,17 @@
+[meta]
+name = "Silent Night Shift"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#101d38"
+palette = [
+    "#a3abac", "#e89295", "#a8cea6", "#eac17f",
+    "#9bbee1", "#d6add3", "#9cd4cb", "#c5c9c0",
+    "#b9bfc0", "#eeacae", "#bddabb", "#efd09e",
+    "#b3cee8", "#e0c1de", "#b4ded7", "#d3d6cf",
+]
+cursor = "#eac17f"
+cursor-text = "#101d38"
+selection-background = "#394357"
+selection-foreground = "#dedcd3"

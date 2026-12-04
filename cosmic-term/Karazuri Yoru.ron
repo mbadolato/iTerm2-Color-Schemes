@@ -1,0 +1,41 @@
+(
+    name: "Karazuri Yoru",
+    foreground: "#d2cdbf",
+    background: "#161514",
+    cursor: "#d2cdbf",
+    bright_foreground: "#d2cdbf",
+    dim_foreground: "#a09a8f",
+
+    normal: (
+        black: "#0f0f0e",
+        red: "#d9787f",
+        green: "#a3b58a",
+        yellow: "#c4ae84",
+        blue: "#8ba4c7",
+        magenta: "#b8a3d6",
+        cyan: "#8fb8aa",
+        white: "#b5b0a3"
+    ),
+
+    bright: (
+        black: "#a09a8f",
+        red: "#e0616a",
+        green: "#94ad7e",
+        yellow: "#d9be8c",
+        blue: "#79a8c6",
+        magenta: "#bdb3c6",
+        cyan: "#9ec3c2",
+        white: "#d2cdbf"
+    ),
+
+    dim: (
+        black: "#0f0f0e",
+        red: "#d9787f",
+        green: "#a3b58a",
+        yellow: "#c4ae84",
+        blue: "#8ba4c7",
+        magenta: "#b8a3d6",
+        cyan: "#8fb8aa",
+        white: "#b5b0a3"
+    ),
+)

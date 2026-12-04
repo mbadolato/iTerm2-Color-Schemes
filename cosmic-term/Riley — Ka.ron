@@ -1,0 +1,41 @@
+(
+    name: "Riley — Ka",
+    foreground: "#f7e6c7",
+    background: "#09264a",
+    cursor: "#e7a226",
+    bright_foreground: "#f7e6c7",
+    dim_foreground: "#3c7d9a",
+
+    normal: (
+        black: "#193d6b",
+        red: "#fa8565",
+        green: "#66c093",
+        yellow: "#dd9d30",
+        blue: "#7cafe8",
+        magenta: "#df8db5",
+        cyan: "#51b9e0",
+        white: "#b4e0ef"
+    ),
+
+    bright: (
+        black: "#3c7d9a",
+        red: "#ffb6a5",
+        green: "#93deb6",
+        yellow: "#f2c36a",
+        blue: "#a5cffe",
+        magenta: "#fab2d3",
+        cyan: "#85d8f5",
+        white: "#dff6ff"
+    ),
+
+    dim: (
+        black: "#193d6b",
+        red: "#fa8565",
+        green: "#66c093",
+        yellow: "#dd9d30",
+        blue: "#7cafe8",
+        magenta: "#df8db5",
+        cyan: "#51b9e0",
+        white: "#b4e0ef"
+    ),
+)

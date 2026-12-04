@@ -1,0 +1,41 @@
+(
+    name: "Silent Night Shift",
+    foreground: "#dedcd3",
+    background: "#101d38",
+    cursor: "#eac17f",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b9bfc0",
+
+    normal: (
+        black: "#a3abac",
+        red: "#e89295",
+        green: "#a8cea6",
+        yellow: "#eac17f",
+        blue: "#9bbee1",
+        magenta: "#d6add3",
+        cyan: "#9cd4cb",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b9bfc0",
+        red: "#eeacae",
+        green: "#bddabb",
+        yellow: "#efd09e",
+        blue: "#b3cee8",
+        magenta: "#e0c1de",
+        cyan: "#b4ded7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#a3abac",
+        red: "#e89295",
+        green: "#a8cea6",
+        yellow: "#eac17f",
+        blue: "#9bbee1",
+        magenta: "#d6add3",
+        cyan: "#9cd4cb",
+        white: "#c5c9c0"
+    ),
+)

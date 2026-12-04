@@ -1,0 +1,41 @@
+(
+    name: "Kalaallisuut Qernertoq (Dark)",
+    foreground: "#a3aab3",
+    background: "#13171c",
+    cursor: "#f2f3f5",
+    bright_foreground: "#a3aab3",
+    dim_foreground: "#8c939c",
+
+    normal: (
+        black: "#4c545e",
+        red: "#f07e7e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#959da7"
+    ),
+
+    bright: (
+        black: "#8c939c",
+        red: "#f07e7e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#a3aab3"
+    ),
+
+    dim: (
+        black: "#4c545e",
+        red: "#f07e7e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#959da7"
+    ),
+)

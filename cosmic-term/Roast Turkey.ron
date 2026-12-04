@@ -1,0 +1,41 @@
+(
+    name: "Roast Turkey",
+    foreground: "#f8ead5",
+    background: "#2d211b",
+    cursor: "#c9a764",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#928b88",
+
+    normal: (
+        black: "#443934",
+        red: "#c97864",
+        green: "#a7c964",
+        yellow: "#c9a764",
+        blue: "#649fc9",
+        magenta: "#cc6da4",
+        cyan: "#64c9b0",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#928b88",
+        red: "#d9a193",
+        green: "#c1d993",
+        yellow: "#d9c193",
+        blue: "#93bcd9",
+        magenta: "#db99bf",
+        cyan: "#93d9c8",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#443934",
+        red: "#c97864",
+        green: "#a7c964",
+        yellow: "#c9a764",
+        blue: "#649fc9",
+        magenta: "#cc6da4",
+        cyan: "#64c9b0",
+        white: "#dcd4c7"
+    ),
+)

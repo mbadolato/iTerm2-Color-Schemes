@@ -1,0 +1,41 @@
+(
+    name: "Bengal Laal Paar (Light)",
+    foreground: "#201c1e",
+    background: "#fbfaf7",
+    cursor: "#c0202a",
+    bright_foreground: "#201c1e",
+    dim_foreground: "#686064",
+
+    normal: (
+        black: "#aba4a6",
+        red: "#c0202a",
+        green: "#3c7a22",
+        yellow: "#7e5a00",
+        blue: "#2847b0",
+        magenta: "#a0287e",
+        cyan: "#00786a",
+        white: "#57525a"
+    ),
+
+    bright: (
+        black: "#686064",
+        red: "#c0202a",
+        green: "#3c7a22",
+        yellow: "#7e5a00",
+        blue: "#2847b0",
+        magenta: "#a0287e",
+        cyan: "#00786a",
+        white: "#201c1e"
+    ),
+
+    dim: (
+        black: "#aba4a6",
+        red: "#c0202a",
+        green: "#3c7a22",
+        yellow: "#7e5a00",
+        blue: "#2847b0",
+        magenta: "#a0287e",
+        cyan: "#00786a",
+        white: "#57525a"
+    ),
+)

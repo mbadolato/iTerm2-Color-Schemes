@@ -1,0 +1,18 @@
+[meta]
+name = "Zalipie Wapno (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#242220"
+background = "#f2f4f3"
+palette = [
+    "#a6a8a4", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#55534f",
+    "#615f5a", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#242220",
+]
+cursor = "#242220"
+cursor-text = "#f2f4f3"
+selection-background = "#d2dcf0"
+selection-foreground = "#242220"

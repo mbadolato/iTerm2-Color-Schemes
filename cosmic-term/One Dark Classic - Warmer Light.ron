@@ -1,0 +1,41 @@
+(
+    name: "One Dark Classic - Warmer Light",
+    foreground: "#3a342f",
+    background: "#f6ecd7",
+    cursor: "#3a342f",
+    bright_foreground: "#3a342f",
+    dim_foreground: "#9f9a97",
+
+    normal: (
+        black: "#d8ceba",
+        red: "#d0564a",
+        green: "#50954f",
+        yellow: "#8b6115",
+        blue: "#4071db",
+        magenta: "#962b94",
+        cyan: "#1b7aab",
+        white: "#807c79"
+    ),
+
+    bright: (
+        black: "#9f9a97",
+        red: "#d0564a",
+        green: "#50954f",
+        yellow: "#8b6115",
+        blue: "#4071db",
+        magenta: "#962b94",
+        cyan: "#1b7aab",
+        white: "#3a342f"
+    ),
+
+    dim: (
+        black: "#d8ceba",
+        red: "#d0564a",
+        green: "#50954f",
+        yellow: "#8b6115",
+        blue: "#4071db",
+        magenta: "#962b94",
+        cyan: "#1b7aab",
+        white: "#807c79"
+    ),
+)

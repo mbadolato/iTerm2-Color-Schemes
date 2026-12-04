@@ -1,0 +1,33 @@
+# Colors (Demuth — Buildings Lancaster)
+
+[colors.bright]
+black = '#4f5d6c'
+blue = '#003983'
+cyan = '#025174'
+green = '#504600'
+magenta = '#69001f'
+red = '#99011a'
+white = '#93cee9'
+yellow = '#614804'
+
+[colors.cursor]
+cursor = '#c73a33'
+text = '#a0dffb'
+
+[colors.normal]
+black = '#2d232a'
+blue = '#00459b'
+cyan = '#04628b'
+green = '#5e5418'
+magenta = '#711b2b'
+red = '#b70120'
+white = '#6aa0b9'
+yellow = '#755704'
+
+[colors.primary]
+background = '#a0dffb'
+foreground = '#0e2f86'
+
+[colors.selection]
+background = '#f8dd7d'
+text = '#0e2f86'

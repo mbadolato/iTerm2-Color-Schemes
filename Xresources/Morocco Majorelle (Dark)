@@ -1,0 +1,43 @@
+!
+! Morocco Majorelle (Dark)
+!
+*.foreground:  #f4eedd
+*.background:  #161f66
+*.cursorColor: #f6c945
+!
+! Black
+*.color0:      #6471bc
+*.color8:      #9aa4e0
+!
+! Red
+*.color1:      #ff7a8a
+*.color9:      #ff7a8a
+!
+! Green
+*.color2:      #86e0a0
+*.color10:     #86e0a0
+!
+! Yellow
+*.color3:      #f6c945
+*.color11:     #f6c945
+!
+! Blue
+*.color4:      #8fb0ff
+*.color12:     #8fb0ff
+!
+! Magenta
+*.color5:      #ff8fbf
+*.color13:     #ff8fbf
+!
+! Cyan
+*.color6:      #4fe0d4
+*.color14:     #4fe0d4
+!
+! White
+*.color7:      #bfc6ee
+*.color15:     #f4eedd
+!
+! Bold, Italic, Underline
+*.colorBD:     #f4eedd
+!*.colorIT:
+*.colorUL:     #8fb0ff

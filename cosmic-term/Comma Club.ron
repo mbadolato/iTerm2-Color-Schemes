@@ -1,0 +1,41 @@
+(
+    name: "Comma Club",
+    foreground: "#ece4d2",
+    background: "#101b30",
+    cursor: "#e6c58b",
+    bright_foreground: "#ece4d2",
+    dim_foreground: "#8b97ac",
+
+    normal: (
+        black: "#202d43",
+        red: "#df9692",
+        green: "#86c5a3",
+        yellow: "#e6c58b",
+        blue: "#9cb5df",
+        magenta: "#c3a3cf",
+        cyan: "#8ecac6",
+        white: "#cecbbf"
+    ),
+
+    bright: (
+        black: "#8b97ac",
+        red: "#f4b4aa",
+        green: "#abe0bb",
+        yellow: "#f9deaa",
+        blue: "#bfd3f5",
+        magenta: "#dec0e6",
+        cyan: "#b6e8dd",
+        white: "#fff6e5"
+    ),
+
+    dim: (
+        black: "#202d43",
+        red: "#df9692",
+        green: "#86c5a3",
+        yellow: "#e6c58b",
+        blue: "#9cb5df",
+        magenta: "#c3a3cf",
+        cyan: "#8ecac6",
+        white: "#cecbbf"
+    ),
+)

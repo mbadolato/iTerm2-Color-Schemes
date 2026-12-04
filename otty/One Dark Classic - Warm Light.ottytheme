@@ -1,0 +1,18 @@
+[meta]
+name = "One Dark Classic - Warm Light"
+mode = "light"
+author = "navarasu (https://github.com/navarasu/onedark.nvim)"
+
+[terminal]
+foreground = "#3f3934"
+background = "#fffaed"
+palette = [
+    "#e2dccf", "#db6052", "#599f58", "#946a21",
+    "#497be5", "#a0359d", "#2883b4", "#86827f",
+    "#a5a09d", "#db6052", "#599f58", "#946a21",
+    "#497be5", "#a0359d", "#2883b4", "#3f3934",
+]
+cursor = "#3f3934"
+cursor-text = "#fffaed"
+selection-background = "#e2dccf"
+selection-foreground = "#3f3934"

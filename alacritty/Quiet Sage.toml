@@ -1,0 +1,33 @@
+# Colors (Quiet Sage)
+
+[colors.bright]
+black = '#313434'
+blue = '#2b445a'
+cyan = '#1f4e51'
+green = '#324b36'
+magenta = '#543851'
+red = '#593131'
+white = '#403d3a'
+yellow = '#533e20'
+
+[colors.cursor]
+cursor = '#6d512a'
+text = '#dfe8de'
+
+[colors.normal]
+black = '#414444'
+blue = '#395977'
+cyan = '#29676b'
+green = '#426347'
+magenta = '#6e4a6b'
+red = '#754040'
+white = '#54504c'
+yellow = '#6d512a'
+
+[colors.primary]
+background = '#dfe8de'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#395977'
+text = '#ffffff'

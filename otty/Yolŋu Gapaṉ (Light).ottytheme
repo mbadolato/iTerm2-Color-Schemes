@@ -1,0 +1,18 @@
+[meta]
+name = "Yolŋu Gapaṉ (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#66594f"
+background = "#f1ede5"
+palette = [
+    "#aba297", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#5e544b",
+    "#645950", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#66594f",
+]
+cursor = "#a8281c"
+cursor-text = "#f1ede5"
+selection-background = "#e8d4ba"
+selection-foreground = "#66594f"

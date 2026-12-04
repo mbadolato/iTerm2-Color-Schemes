@@ -1,0 +1,33 @@
+# Colors (Tanaka — Electric Dress)
+
+[colors.bright]
+black = '#73747c'
+blue = '#6d9ffe'
+cyan = '#60eae2'
+green = '#6de850'
+magenta = '#a670f3'
+red = '#fe7802'
+white = '#f7f5ec'
+yellow = '#fdf708'
+
+[colors.cursor]
+cursor = '#fb4b19'
+text = '#0e0f14'
+
+[colors.normal]
+black = '#050608'
+blue = '#4475f6'
+cyan = '#03c3c3'
+green = '#36b92b'
+magenta = '#fb3a7f'
+red = '#ff2e30'
+white = '#cdcac3'
+yellow = '#fca601'
+
+[colors.primary]
+background = '#0e0f14'
+foreground = '#eeebdf'
+
+[colors.selection]
+background = '#522217'
+text = '#eeebdf'

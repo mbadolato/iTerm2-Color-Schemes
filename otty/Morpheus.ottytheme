@@ -1,0 +1,17 @@
+[meta]
+name = "Morpheus"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#211b21"
+palette = [
+    "#929b9c", "#d99289", "#b6c493", "#d8b675",
+    "#9fbed1", "#c09ccb", "#91cab9", "#c5c9c0",
+    "#acb3b4", "#e2aca5", "#c8d2ad", "#e1c896",
+    "#b6cedc", "#cfb4d7", "#abd7ca", "#d3d6cf",
+]
+cursor = "#b6c493"
+cursor-text = "#211b21"
+selection-background = "#474245"
+selection-foreground = "#dedcd3"

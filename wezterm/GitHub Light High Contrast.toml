@@ -1,12 +1,12 @@
 # GitHub Light High Contrast
 [colors]
-foreground = "#0e1116"
+foreground = "#010409"
 background = "#ffffff"
 cursor_bg = "#0349b4"
 cursor_border = "#0349b4"
 cursor_fg = "#367ce7"
-selection_bg = "#0e1116"
+selection_bg = "#010409"
 selection_fg = "#ffffff"
 
-ansi = ["#0e1116","#a0111f","#024c1a","#3f2200","#0349b4","#622cbc","#1b7c83","#66707b"]
-brights = ["#4b535d","#86061d","#055d20","#4e2c00","#1168e3","#844ae7","#3192aa","#88929d"]
+ansi = ["#010409","#a0111f","#024c1a","#3f2200","#0349b4","#622cbc","#1b7c83","#59636e"]
+brights = ["#393f46","#86061d","#055d20","#4e2c00","#1168e3","#844ae7","#3192aa","#818b98"]

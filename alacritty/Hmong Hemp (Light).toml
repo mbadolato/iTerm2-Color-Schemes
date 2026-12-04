@@ -1,0 +1,33 @@
+# Colors (Hmong Hemp (Light))
+
+[colors.bright]
+black = '#5d5c5f'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#302e2b'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#ad1068'
+text = '#f2f0e9'
+
+[colors.normal]
+black = '#a8a7a4'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#55565e'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f2f0e9'
+foreground = '#302e2b'
+
+[colors.selection]
+background = '#d3dcf0'
+text = '#302e2b'

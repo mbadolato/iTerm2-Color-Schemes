@@ -1,0 +1,33 @@
+# Colors (Condo — Couple on Blue Striped Chair)
+
+[colors.bright]
+black = '#5d7778'
+blue = '#005a9d'
+cyan = '#00627a'
+green = '#1d6a00'
+magenta = '#a00658'
+red = '#a31900'
+white = '#d3e5c6'
+yellow = '#814800'
+
+[colors.cursor]
+cursor = '#c13f29'
+text = '#e5f5d9'
+
+[colors.normal]
+black = '#091b1f'
+blue = '#0062ab'
+cyan = '#006b85'
+green = '#207400'
+magenta = '#a22c60'
+red = '#af2208'
+white = '#a5b897'
+yellow = '#8c5007'
+
+[colors.primary]
+background = '#e5f5d9'
+foreground = '#091b1f'
+
+[colors.selection]
+background = '#bedda6'
+text = '#091b1f'

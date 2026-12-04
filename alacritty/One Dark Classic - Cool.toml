@@ -1,0 +1,33 @@
+# Colors (One Dark Classic - Cool)
+
+[colors.bright]
+black = '#546178'
+blue = '#5ab0f6'
+cyan = '#4dbdcb'
+green = '#97ca72'
+magenta = '#ca72e4'
+red = '#ef5f6b'
+white = '#a5b0c5'
+yellow = '#ebc275'
+
+[colors.cursor]
+cursor = '#a5b0c5'
+text = '#242b38'
+
+[colors.normal]
+black = '#151820'
+blue = '#5ab0f6'
+cyan = '#4dbdcb'
+green = '#97ca72'
+magenta = '#ca72e4'
+red = '#ef5f6b'
+white = '#a5b0c5'
+yellow = '#ebc275'
+
+[colors.primary]
+background = '#242b38'
+foreground = '#a5b0c5'
+
+[colors.selection]
+background = '#363c51'
+text = '#a5b0c5'

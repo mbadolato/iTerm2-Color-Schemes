@@ -1,0 +1,17 @@
+[meta]
+name = "Monet — Effet du Matin"
+mode = "dark"
+
+[terminal]
+foreground = "#e9d4bc"
+background = "#26264d"
+palette = [
+    "#161136", "#cf8073", "#7da47e", "#bf9002",
+    "#7192f4", "#bf7fb9", "#61a2c0", "#cbbba9",
+    "#6d6fa2", "#f0aa9d", "#a7c8a7", "#e3b753",
+    "#a2bcff", "#e1a8db", "#90c7e1", "#f4e9dd",
+]
+cursor = "#f2cd6f"
+cursor-text = "#26264d"
+selection-background = "#414076"
+selection-foreground = "#e9d4bc"

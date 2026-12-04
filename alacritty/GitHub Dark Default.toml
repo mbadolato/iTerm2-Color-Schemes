@@ -1,7 +1,7 @@
 # Colors (GitHub Dark Default)
 
 [colors.bright]
-black = '#6e7681'
+black = '#656c76'
 blue = '#79c0ff'
 cyan = '#56d4dd'
 green = '#56d364'
@@ -15,19 +15,19 @@ cursor = '#2f81f7'
 text = '#6fc1ff'
 
 [colors.normal]
-black = '#484f58'
+black = '#2f3742'
 blue = '#58a6ff'
 cyan = '#39c5cf'
 green = '#3fb950'
-magenta = '#bc8cff'
+magenta = '#be8fff'
 red = '#ff7b72'
-white = '#b1bac4'
+white = '#f0f6fc'
 yellow = '#d29922'
 
 [colors.primary]
 background = '#0d1117'
-foreground = '#e6edf3'
+foreground = '#f0f6fc'
 
 [colors.selection]
-background = '#e6edf3'
+background = '#f0f6fc'
 text = '#0d1117'

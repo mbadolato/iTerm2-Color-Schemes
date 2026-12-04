@@ -1,0 +1,33 @@
+# Colors (Riley — Red with Red 1)
+
+[colors.bright]
+black = '#174a92'
+blue = '#3d00e9'
+cyan = '#005458'
+green = '#295400'
+magenta = '#7d00a1'
+red = '#7f3300'
+white = '#fff8f9'
+yellow = '#614700'
+
+[colors.cursor]
+cursor = '#001437'
+text = '#f97d9e'
+
+[colors.normal]
+black = '#001437'
+blue = '#003fb7'
+cyan = '#005261'
+green = '#005724'
+magenta = '#890085'
+red = '#951600'
+white = '#fee3e9'
+yellow = '#694200'
+
+[colors.primary]
+background = '#f97d9e'
+foreground = '#001437'
+
+[colors.selection]
+background = '#ffb1c3'
+text = '#001437'

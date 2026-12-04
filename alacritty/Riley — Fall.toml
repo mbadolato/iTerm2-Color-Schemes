@@ -1,0 +1,33 @@
+# Colors (Riley — Fall)
+
+[colors.bright]
+black = '#63645e'
+blue = '#aeaea7'
+cyan = '#e2e2d9'
+green = '#d5d5cd'
+magenta = '#c8c8c0'
+red = '#bbbbb3'
+white = '#fcfdf3'
+yellow = '#efefe6'
+
+[colors.cursor]
+cursor = '#e8e9e0'
+text = '#161613'
+
+[colors.normal]
+black = '#31312c'
+blue = '#898a83'
+cyan = '#bebeb6'
+green = '#aeaea7'
+magenta = '#a2a29b'
+red = '#96968f'
+white = '#e8e9e0'
+yellow = '#d1d2c9'
+
+[colors.primary]
+background = '#161613'
+foreground = '#e8e9e0'
+
+[colors.selection]
+background = '#383834'
+text = '#e8e9e0'

@@ -1,0 +1,33 @@
+# Colors (Hmong Batik (Dark))
+
+[colors.bright]
+black = '#878fa6'
+blue = '#86aef5'
+cyan = '#6dcfd8'
+green = '#98d47a'
+magenta = '#e08ada'
+red = '#f07e80'
+white = '#c6cad4'
+yellow = '#f2d152'
+
+[colors.cursor]
+cursor = '#ff85c2'
+text = '#111522'
+
+[colors.normal]
+black = '#525a72'
+blue = '#86aef5'
+cyan = '#6dcfd8'
+green = '#98d47a'
+magenta = '#e08ada'
+red = '#f07e80'
+white = '#9aa2b8'
+yellow = '#f2d152'
+
+[colors.primary]
+background = '#111522'
+foreground = '#c6cad4'
+
+[colors.selection]
+background = '#283454'
+text = '#c6cad4'

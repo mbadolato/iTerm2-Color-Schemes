@@ -1,0 +1,33 @@
+# Colors (Pilgrim Hat)
+
+[colors.bright]
+black = '#838487'
+blue = '#90a8de'
+cyan = '#8eddca'
+green = '#a2dd8e'
+magenta = '#dd8ed0'
+red = '#de9090'
+white = '#e7e1d8'
+yellow = '#ddc68e'
+
+[colors.cursor]
+cursor = '#cfad5e'
+text = '#171920'
+
+[colors.normal]
+black = '#313239'
+blue = '#6182d0'
+cyan = '#5ecfb3'
+green = '#7acf5e'
+magenta = '#cf5ebc'
+red = '#d06161'
+white = '#dcd4c7'
+yellow = '#cfad5e'
+
+[colors.primary]
+background = '#171920'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#6182d0'
+text = '#171920'

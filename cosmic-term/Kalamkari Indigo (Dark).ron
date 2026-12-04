@@ -1,0 +1,41 @@
+(
+    name: "Kalamkari Indigo (Dark)",
+    foreground: "#ede3cf",
+    background: "#141c34",
+    cursor: "#eab84a",
+    bright_foreground: "#ede3cf",
+    dim_foreground: "#8d93a8",
+
+    normal: (
+        black: "#565f7e",
+        red: "#ee7a63",
+        green: "#a9c47f",
+        yellow: "#eac46a",
+        blue: "#93aaeb",
+        magenta: "#de8fb0",
+        cyan: "#6ec6b6",
+        white: "#adaaa6"
+    ),
+
+    bright: (
+        black: "#8d93a8",
+        red: "#ee7a63",
+        green: "#a9c47f",
+        yellow: "#eac46a",
+        blue: "#93aaeb",
+        magenta: "#de8fb0",
+        cyan: "#6ec6b6",
+        white: "#ede3cf"
+    ),
+
+    dim: (
+        black: "#565f7e",
+        red: "#ee7a63",
+        green: "#a9c47f",
+        yellow: "#eac46a",
+        blue: "#93aaeb",
+        magenta: "#de8fb0",
+        cyan: "#6ec6b6",
+        white: "#adaaa6"
+    ),
+)

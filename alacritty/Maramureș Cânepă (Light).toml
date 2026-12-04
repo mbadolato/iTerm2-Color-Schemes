@@ -1,0 +1,33 @@
+# Colors (Maramureș Cânepă (Light))
+
+[colors.bright]
+black = '#615b53'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#2e2a26'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#b0261e'
+text = '#f2eee4'
+
+[colors.normal]
+black = '#aca598'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#605a52'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f2eee4'
+foreground = '#2e2a26'
+
+[colors.selection]
+background = '#d8dce6'
+text = '#2e2a26'

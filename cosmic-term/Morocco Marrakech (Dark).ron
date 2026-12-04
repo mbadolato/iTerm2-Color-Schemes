@@ -1,0 +1,41 @@
+(
+    name: "Morocco Marrakech (Dark)",
+    foreground: "#f7edde",
+    background: "#4f1d14",
+    cursor: "#ffd84d",
+    bright_foreground: "#f7edde",
+    dim_foreground: "#d0a593",
+
+    normal: (
+        black: "#9a6c5a",
+        red: "#ffa0a0",
+        green: "#a6e6a0",
+        yellow: "#ffd84d",
+        blue: "#8fc6ff",
+        magenta: "#f5a3c0",
+        cyan: "#5fddd2",
+        white: "#d8bfb0"
+    ),
+
+    bright: (
+        black: "#d0a593",
+        red: "#ffa0a0",
+        green: "#a6e6a0",
+        yellow: "#ffd84d",
+        blue: "#8fc6ff",
+        magenta: "#f5a3c0",
+        cyan: "#5fddd2",
+        white: "#f7edde"
+    ),
+
+    dim: (
+        black: "#9a6c5a",
+        red: "#ffa0a0",
+        green: "#a6e6a0",
+        yellow: "#ffd84d",
+        blue: "#8fc6ff",
+        magenta: "#f5a3c0",
+        cyan: "#5fddd2",
+        white: "#d8bfb0"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (Daylight)
+
+[colors.bright]
+black = '#b5aba3'
+blue = '#5a4100'
+cyan = '#8f0113'
+green = '#790d83'
+magenta = '#3b4b01'
+red = '#034d4d'
+white = '#616161'
+yellow = '#254283'
+
+[colors.cursor]
+cursor = '#141414'
+text = '#f5ebe3'
+
+[colors.normal]
+black = '#afa59e'
+blue = '#7e5c05'
+cyan = '#c5031f'
+green = '#9935a2'
+magenta = '#546903'
+red = '#616161'
+white = '#2b2119'
+yellow = '#4060a3'
+
+[colors.primary]
+background = '#f5ebe3'
+foreground = '#141414'
+
+[colors.selection]
+background = '#141414'
+text = '#f5ebe3'

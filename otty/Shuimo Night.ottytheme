@@ -1,0 +1,18 @@
+[meta]
+name = "Shuimo Night"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#c8c6c0"
+background = "#171716"
+palette = [
+    "#55544f", "#d75e51", "#8aa886", "#c9a24e",
+    "#8faac2", "#b491b0", "#71abaa", "#8e8c86",
+    "#918f89", "#d75e51", "#8aa886", "#c9a24e",
+    "#8faac2", "#b491b0", "#71abaa", "#c8c6c0",
+]
+cursor = "#d75e51"
+cursor-text = "#171716"
+selection-background = "#2c333a"
+selection-foreground = "#c8c6c0"

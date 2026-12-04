@@ -1,0 +1,33 @@
+# Colors (Blue Hour Desk)
+
+[colors.bright]
+black = '#c3c8c9'
+blue = '#bed4eb'
+cyan = '#b5dad5'
+green = '#c6d7b7'
+magenta = '#d7c6e4'
+red = '#e7bdbd'
+white = '#d3d6cf'
+yellow = '#e9d5ac'
+
+[colors.cursor]
+cursor = '#e2c892'
+text = '#344858'
+
+[colors.normal]
+black = '#b0b7b8'
+blue = '#aac7e5'
+cyan = '#9dcec8'
+green = '#b4cba0'
+magenta = '#cbb4dc'
+red = '#e0a8a8'
+white = '#c5c9c0'
+yellow = '#e2c892'
+
+[colors.primary]
+background = '#344858'
+foreground = '#e2e1d9'
+
+[colors.selection]
+background = '#576772'
+text = '#e2e1d9'

@@ -1,0 +1,33 @@
+# Colors (Tamil Olai (Light))
+
+[colors.bright]
+black = '#5f5847'
+blue = '#1f55a8'
+cyan = '#0b6672'
+green = '#366a14'
+magenta = '#8e2a90'
+red = '#9c1f4a'
+white = '#1f1c16'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#0b6672'
+text = '#f3ebd2'
+
+[colors.normal]
+black = '#a69c80'
+blue = '#1f55a8'
+cyan = '#0b6672'
+green = '#366a14'
+magenta = '#8e2a90'
+red = '#9c1f4a'
+white = '#56524a'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f3ebd2'
+foreground = '#1f1c16'
+
+[colors.selection]
+background = '#cfe3e2'
+text = '#1f1c16'

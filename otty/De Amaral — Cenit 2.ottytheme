@@ -1,0 +1,17 @@
+[meta]
+name = "De Amaral — Cenit 2"
+mode = "dark"
+
+[terminal]
+foreground = "#e4d0c1"
+background = "#290602"
+palette = [
+    "#1a0201", "#d95737", "#bf965d", "#e1b767",
+    "#9f7661", "#cd7670", "#c8a690", "#d1b8a5",
+    "#785b55", "#ff5c33", "#dea757", "#ffca61",
+    "#bc866a", "#f37f78", "#e4b89b", "#f8ece3",
+]
+cursor = "#ee5e23"
+cursor-text = "#290602"
+selection-background = "#561f14"
+selection-foreground = "#e4d0c1"

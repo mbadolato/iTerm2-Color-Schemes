@@ -1,0 +1,41 @@
+(
+    name: "Mudhif Qasab (Light)",
+    foreground: "#463c28",
+    background: "#f4eedc",
+    cursor: "#7a5600",
+    bright_foreground: "#463c28",
+    dim_foreground: "#665a40",
+
+    normal: (
+        black: "#ada180",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#665c44"
+    ),
+
+    bright: (
+        black: "#665a40",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#463c28"
+    ),
+
+    dim: (
+        black: "#ada180",
+        red: "#a3201e",
+        green: "#2d6b26",
+        yellow: "#7a5800",
+        blue: "#1f55a8",
+        magenta: "#8e2a90",
+        cyan: "#0a6a78",
+        white: "#665c44"
+    ),
+)

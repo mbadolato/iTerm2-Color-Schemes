@@ -1,0 +1,33 @@
+# Colors (Cranberry Sauce)
+
+[colors.bright]
+black = '#aa8b9a'
+blue = '#9eb3dd'
+cyan = '#93d9c8'
+green = '#b0d993'
+magenta = '#dd9ecd'
+red = '#dfa2ac'
+white = '#e7e1d8'
+yellow = '#d9bc93'
+
+[colors.cursor]
+cursor = '#c99f64'
+text = '#50112f'
+
+[colors.normal]
+black = '#632b46'
+blue = '#7493cf'
+cyan = '#64c9b0'
+green = '#8ec964'
+magenta = '#cf74b8'
+red = '#d17a88'
+white = '#dcd4c7'
+yellow = '#c99f64'
+
+[colors.primary]
+background = '#50112f'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#7493cf'
+text = '#50112f'

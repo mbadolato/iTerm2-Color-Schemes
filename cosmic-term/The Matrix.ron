@@ -1,0 +1,41 @@
+(
+    name: "The Matrix",
+    foreground: "#6fea91",
+    background: "#030b06",
+    cursor: "#b7ffd0",
+    bright_foreground: "#6fea91",
+    dim_foreground: "#777b7b",
+
+    normal: (
+        black: "#151b1b",
+        red: "#ef8d80",
+        green: "#39eb79",
+        yellow: "#c9e975",
+        blue: "#80c5ba",
+        magenta: "#b2be91",
+        cyan: "#55ddb2",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#777b7b",
+        red: "#f3a89e",
+        green: "#69f099",
+        yellow: "#d6ee96",
+        blue: "#9ed3cb",
+        magenta: "#c4ceab",
+        cyan: "#7ee5c4",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#ef8d80",
+        green: "#39eb79",
+        yellow: "#c9e975",
+        blue: "#80c5ba",
+        magenta: "#b2be91",
+        cyan: "#55ddb2",
+        white: "#c5c9c0"
+    ),
+)

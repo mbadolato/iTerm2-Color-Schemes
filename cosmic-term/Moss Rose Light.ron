@@ -1,0 +1,41 @@
+(
+    name: "Moss Rose Light",
+    foreground: "#393a34",
+    background: "#ffffff",
+    cursor: "#1c6b48",
+    bright_foreground: "#393a34",
+    dim_foreground: "#748374",
+
+    normal: (
+        black: "#393a34",
+        red: "#ae3c36",
+        green: "#1e754f",
+        yellow: "#946a2b",
+        blue: "#2d6198",
+        magenta: "#725d99",
+        cyan: "#3d808c",
+        white: "#706f68"
+    ),
+
+    bright: (
+        black: "#748374",
+        red: "#ae3c36",
+        green: "#1e754f",
+        yellow: "#946a2b",
+        blue: "#2d6198",
+        magenta: "#725d99",
+        cyan: "#3d808c",
+        white: "#acaba6"
+    ),
+
+    dim: (
+        black: "#393a34",
+        red: "#ae3c36",
+        green: "#1e754f",
+        yellow: "#946a2b",
+        blue: "#2d6198",
+        magenta: "#725d99",
+        cyan: "#3d808c",
+        white: "#706f68"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (KIZZ)
+
+[colors.bright]
+black = '#77736f'
+blue = '#a5c4da'
+cyan = '#b0d5c9'
+green = '#a9cf73'
+magenta = '#cfb2d4'
+red = '#ff8373'
+white = '#faf7ec'
+yellow = '#e2c490'
+
+[colors.cursor]
+cursor = '#e9685b'
+text = '#141412'
+
+[colors.normal]
+black = '#292723'
+blue = '#8babc0'
+cyan = '#93b9ae'
+green = '#91b85c'
+magenta = '#b59bbc'
+red = '#e9685b'
+white = '#d4d1c8'
+yellow = '#c6aa75'
+
+[colors.primary]
+background = '#141412'
+foreground = '#eeebdd'
+
+[colors.selection]
+background = '#45433e'
+text = '#faf7ec'

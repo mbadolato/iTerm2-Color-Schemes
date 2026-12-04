@@ -1,0 +1,41 @@
+(
+    name: "Demuth — End of the Parade",
+    foreground: "#1e1d17",
+    background: "#e9edf4",
+    cursor: "#a8483e",
+    bright_foreground: "#1e1d17",
+    dim_foreground: "#71695d",
+
+    normal: (
+        black: "#1e1d17",
+        red: "#994f44",
+        green: "#67654b",
+        yellow: "#866426",
+        blue: "#4b6085",
+        magenta: "#945964",
+        cyan: "#5d6b7b",
+        white: "#abafb7"
+    ),
+
+    bright: (
+        black: "#71695d",
+        red: "#973428",
+        green: "#5a572e",
+        yellow: "#775302",
+        blue: "#365184",
+        magenta: "#903f52",
+        cyan: "#455b73",
+        white: "#d9dce3"
+    ),
+
+    dim: (
+        black: "#1e1d17",
+        red: "#994f44",
+        green: "#67654b",
+        yellow: "#866426",
+        blue: "#4b6085",
+        magenta: "#945964",
+        cyan: "#5d6b7b",
+        white: "#abafb7"
+    ),
+)

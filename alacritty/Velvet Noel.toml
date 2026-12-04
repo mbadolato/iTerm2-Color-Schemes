@@ -1,0 +1,33 @@
+# Colors (Velvet Noel)
+
+[colors.bright]
+black = '#989b9b'
+blue = '#b3cee8'
+cyan = '#b4ded7'
+green = '#bddabb'
+magenta = '#e0c1de'
+red = '#eeabae'
+white = '#d3d6cf'
+yellow = '#efd09e'
+
+[colors.cursor]
+cursor = '#eac17f'
+text = '#561d2b'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#9bbee1'
+cyan = '#9cd4cb'
+green = '#a8cea6'
+magenta = '#d6add3'
+red = '#e89194'
+white = '#c5c9c0'
+yellow = '#eac17f'
+
+[colors.primary]
+background = '#561d2b'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#71434d'
+text = '#dedcd3'

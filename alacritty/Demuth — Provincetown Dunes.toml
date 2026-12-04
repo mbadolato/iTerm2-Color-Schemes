@@ -1,0 +1,33 @@
+# Colors (Demuth — Provincetown Dunes)
+
+[colors.bright]
+black = '#746278'
+blue = '#0032df'
+cyan = '#663ac1'
+green = '#5f5402'
+magenta = '#a10186'
+red = '#b0041c'
+white = '#ecd4d7'
+yellow = '#7b4e01'
+
+[colors.cursor]
+cursor = '#d33c36'
+text = '#fde4e7'
+
+[colors.normal]
+black = '#3d1a52'
+blue = '#1d4fd3'
+cyan = '#7057bb'
+green = '#6c6332'
+magenta = '#aa3791'
+red = '#cb1325'
+white = '#c0a6a9'
+yellow = '#915d01'
+
+[colors.primary]
+background = '#fde4e7'
+foreground = '#3d1a52'
+
+[colors.selection]
+background = '#efc2da'
+text = '#3d1a52'

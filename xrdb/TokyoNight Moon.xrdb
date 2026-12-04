@@ -1,10 +1,10 @@
 #define Ansi_0_Color #1b1d2b
 #define Ansi_1_Color #ff757f
-#define Ansi_10_Color #c3e88d
-#define Ansi_11_Color #ffc777
-#define Ansi_12_Color #82aaff
-#define Ansi_13_Color #c099ff
-#define Ansi_14_Color #86e1fc
+#define Ansi_10_Color #c7fb6d
+#define Ansi_11_Color #ffd8ab
+#define Ansi_12_Color #9ab8ff
+#define Ansi_13_Color #caabff
+#define Ansi_14_Color #b2ebff
 #define Ansi_15_Color #c8d3f5
 #define Ansi_2_Color #c3e88d
 #define Ansi_3_Color #ffc777
@@ -13,7 +13,7 @@
 #define Ansi_6_Color #86e1fc
 #define Ansi_7_Color #828bb8
 #define Ansi_8_Color #444a73
-#define Ansi_9_Color #ff757f
+#define Ansi_9_Color #ff8d94
 #define Background_Color #222436
 #define Badge_Color #ff2600
 #define Bold_Color #4fd6be

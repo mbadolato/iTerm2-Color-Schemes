@@ -1,0 +1,33 @@
+# Colors (Grand Terminal)
+
+[colors.bright]
+black = '#a28e9f'
+blue = '#bfcde5'
+cyan = '#b0dbce'
+green = '#c6d5aa'
+magenta = '#e2bdd3'
+red = '#ecb0ac'
+white = '#fff0d9'
+yellow = '#f1d19e'
+
+[colors.cursor]
+cursor = '#dcb67a'
+text = '#291d2d'
+
+[colors.normal]
+black = '#3d2c40'
+blue = '#9eafcb'
+cyan = '#8dbdb6'
+green = '#a6ba90'
+magenta = '#c89dba'
+red = '#d58d91'
+white = '#cdbfaf'
+yellow = '#dcb67a'
+
+[colors.primary]
+background = '#291d2d'
+foreground = '#e9dfcf'
+
+[colors.selection]
+background = '#594454'
+text = '#fff0d9'

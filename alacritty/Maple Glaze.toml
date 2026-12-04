@@ -1,0 +1,33 @@
+# Colors (Maple Glaze)
+
+[colors.bright]
+black = '#bdb2a7'
+blue = '#aac9e9'
+cyan = '#9de7d4'
+green = '#b6e28a'
+magenta = '#e495ca'
+red = '#e4a793'
+white = '#e7e1d8'
+yellow = '#e2c18a'
+
+[colors.cursor]
+cursor = '#d5a758'
+text = '#38221b'
+
+[colors.normal]
+black = '#a09181'
+blue = '#85b2e0'
+cyan = '#73dcc2'
+green = '#96d558'
+magenta = '#d968b3'
+red = '#d88164'
+white = '#dcd4c7'
+yellow = '#d5a758'
+
+[colors.primary]
+background = '#38221b'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#85b2e0'
+text = '#38221b'

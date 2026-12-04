@@ -1,0 +1,43 @@
+!
+! Kerala Backwaters (Dark)
+!
+*.foreground:  #f0eadb
+*.background:  #0f2219
+*.cursorColor: #e3b84a
+!
+! Black
+*.color0:      #55655b
+*.color8:      #8b988c
+!
+! Red
+*.color1:      #f27560
+*.color9:      #f27560
+!
+! Green
+*.color2:      #a8d67a
+*.color10:     #a8d67a
+!
+! Yellow
+*.color3:      #edcb5e
+*.color11:     #edcb5e
+!
+! Blue
+*.color4:      #6cb8f5
+*.color12:     #6cb8f5
+!
+! Magenta
+*.color5:      #ec8eba
+*.color13:     #ec8eba
+!
+! Cyan
+*.color6:      #4fd1cc
+*.color14:     #4fd1cc
+!
+! White
+*.color7:      #b0b6ae
+*.color15:     #f0eadb
+!
+! Bold, Italic, Underline
+*.colorBD:     #f0eadb
+!*.colorIT:
+*.colorUL:     #6cb8f5

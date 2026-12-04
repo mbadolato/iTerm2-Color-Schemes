@@ -1,0 +1,33 @@
+# Colors (Zalipie Sadza (Dark))
+
+[colors.bright]
+black = '#979188'
+blue = '#7fb0f5'
+cyan = '#6dcfd8'
+green = '#95d27e'
+magenta = '#d795d8'
+red = '#f07e70'
+white = '#e6e2da'
+yellow = '#ead06c'
+
+[colors.cursor]
+cursor = '#e6e2da'
+text = '#1c1b1a'
+
+[colors.normal]
+black = '#5e5a54'
+blue = '#7fb0f5'
+cyan = '#6dcfd8'
+green = '#95d27e'
+magenta = '#d795d8'
+red = '#f07e70'
+white = '#b3aea6'
+yellow = '#ead06c'
+
+[colors.primary]
+background = '#1c1b1a'
+foreground = '#e6e2da'
+
+[colors.selection]
+background = '#2d3954'
+text = '#e6e2da'

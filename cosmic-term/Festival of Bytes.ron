@@ -1,0 +1,41 @@
+(
+    name: "Festival of Bytes",
+    foreground: "#dedcd3",
+    background: "#315c78",
+    cursor: "#f0d08a",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#d9dcdd",
+
+    normal: (
+        black: "#cdd1d2",
+        red: "#ebc9c5",
+        green: "#c5d6b5",
+        yellow: "#f0d08a",
+        blue: "#bad3f2",
+        magenta: "#d8cbe9",
+        cyan: "#acd9de",
+        white: "#ced2ca"
+    ),
+
+    bright: (
+        black: "#d9dcdd",
+        red: "#f0d6d3",
+        green: "#d3e0c7",
+        yellow: "#f4dba6",
+        blue: "#cbdef5",
+        magenta: "#e1d7ee",
+        cyan: "#c0e2e6",
+        white: "#daddd7"
+    ),
+
+    dim: (
+        black: "#cdd1d2",
+        red: "#ebc9c5",
+        green: "#c5d6b5",
+        yellow: "#f0d08a",
+        blue: "#bad3f2",
+        magenta: "#d8cbe9",
+        cyan: "#acd9de",
+        white: "#ced2ca"
+    ),
+)

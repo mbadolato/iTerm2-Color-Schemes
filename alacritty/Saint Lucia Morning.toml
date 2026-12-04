@@ -1,0 +1,33 @@
+# Colors (Saint Lucia Morning)
+
+[colors.bright]
+black = '#313434'
+blue = '#284464'
+cyan = '#1d4e52'
+green = '#2f4a2e'
+magenta = '#583b5b'
+red = '#6c2c31'
+white = '#403d3a'
+yellow = '#61431c'
+
+[colors.cursor]
+cursor = '#805825'
+text = '#fff5d9'
+
+[colors.normal]
+black = '#414444'
+blue = '#345984'
+cyan = '#26666c'
+green = '#3e623c'
+magenta = '#744d78'
+red = '#8e3a40'
+white = '#54504c'
+yellow = '#805825'
+
+[colors.primary]
+background = '#fff5d9'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#345984'
+text = '#ffffff'

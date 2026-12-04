@@ -1,0 +1,33 @@
+# Colors (Fireside Feast)
+
+[colors.bright]
+black = '#c8c0b6'
+blue = '#a7c4e0'
+cyan = '#93d9c8'
+green = '#bcd993'
+magenta = '#e4b1d3'
+red = '#e2b7ac'
+white = '#e7e1d8'
+yellow = '#d9bf93'
+
+[colors.cursor]
+cursor = '#c9a464'
+text = '#2d1210'
+
+[colors.normal]
+black = '#b1a597'
+blue = '#81aad3'
+cyan = '#64c9b0'
+green = '#9fc964'
+magenta = '#d890c0'
+red = '#d69888'
+white = '#dcd4c7'
+yellow = '#c9a464'
+
+[colors.primary]
+background = '#2d1210'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#81aad3'
+text = '#2d1210'

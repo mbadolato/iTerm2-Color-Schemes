@@ -1,0 +1,41 @@
+(
+    name: "The Hillbilly Bears",
+    foreground: "#fff3d9",
+    background: "#315573",
+    cursor: "#e7b9eb",
+    bright_foreground: "#fff3d9",
+    dim_foreground: "#c8c8ca",
+
+    normal: (
+        black: "#1f2027",
+        red: "#f6b8bc",
+        green: "#b9db82",
+        yellow: "#f3cc7b",
+        blue: "#aec9f5",
+        magenta: "#e7b9eb",
+        cyan: "#8bd6c8",
+        white: "#ded3c6"
+    ),
+
+    bright: (
+        black: "#c8c8ca",
+        red: "#f8cbce",
+        green: "#cce5a4",
+        yellow: "#f6da9f",
+        blue: "#c4d8f8",
+        magenta: "#edccf0",
+        cyan: "#aae1d7",
+        white: "#e7dfd5"
+    ),
+
+    dim: (
+        black: "#1f2027",
+        red: "#f6b8bc",
+        green: "#b9db82",
+        yellow: "#f3cc7b",
+        blue: "#aec9f5",
+        magenta: "#e7b9eb",
+        cyan: "#8bd6c8",
+        white: "#ded3c6"
+    ),
+)

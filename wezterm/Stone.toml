@@ -1,0 +1,12 @@
+# Stone
+[colors]
+foreground = "#dedcd5"
+background = "#4e4f4e"
+cursor_bg = "#d8d3c4"
+cursor_border = "#d8d3c4"
+cursor_fg = "#2b2e2b"
+selection_bg = "#b6b8aa"
+selection_fg = "#2b2e2b"
+
+ansi = ["#191c1a","#c29b91","#aeb59a","#c3b38d","#9fafb9","#b3a2ae","#9fb5ae","#c6c5bd"]
+brights = ["#979b94","#d1ada3","#c1c7ac","#d4c5a1","#b3c1ca","#c4b4bf","#b2c8c0","#eceae3"]

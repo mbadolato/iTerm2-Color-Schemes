@@ -1,0 +1,33 @@
+# Colors (Cider Press)
+
+[colors.bright]
+black = '#c1b7ac'
+blue = '#b1c9eb'
+cyan = '#a5e9d2'
+green = '#bde28a'
+magenta = '#e79ece'
+red = '#e4ab93'
+white = '#e7e1d8'
+yellow = '#e2c18a'
+
+[colors.cursor]
+cursor = '#d5a758'
+text = '#3c2b16'
+
+[colors.normal]
+black = '#a69889'
+blue = '#90b2e3'
+cyan = '#7edfbe'
+green = '#a1d558'
+magenta = '#dc74b9'
+red = '#d88765'
+white = '#dcd4c7'
+yellow = '#d5a758'
+
+[colors.primary]
+background = '#3c2b16'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#90b2e3'
+text = '#3c2b16'

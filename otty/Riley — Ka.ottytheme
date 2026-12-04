@@ -1,0 +1,17 @@
+[meta]
+name = "Riley — Ka"
+mode = "dark"
+
+[terminal]
+foreground = "#f7e6c7"
+background = "#09264a"
+palette = [
+    "#193d6b", "#fa8565", "#66c093", "#dd9d30",
+    "#7cafe8", "#df8db5", "#51b9e0", "#b4e0ef",
+    "#3c7d9a", "#ffb6a5", "#93deb6", "#f2c36a",
+    "#a5cffe", "#fab2d3", "#85d8f5", "#dff6ff",
+]
+cursor = "#e7a226"
+cursor-text = "#09264a"
+selection-background = "#004868"
+selection-foreground = "#f7e6c7"

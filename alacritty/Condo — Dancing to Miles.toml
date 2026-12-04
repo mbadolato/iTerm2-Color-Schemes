@@ -1,0 +1,33 @@
+# Colors (Condo — Dancing to Miles)
+
+[colors.bright]
+black = '#7a5b50'
+blue = '#c0c0e5'
+cyan = '#accbcb'
+green = '#c8c6a7'
+magenta = '#e1b5cd'
+red = '#ffad93'
+white = '#f7f1e8'
+yellow = '#e7bc87'
+
+[colors.cursor]
+cursor = '#e4896a'
+text = '#240a0c'
+
+[colors.normal]
+black = '#462220'
+blue = '#9a9ac3'
+cyan = '#82a7a6'
+green = '#a3a17d'
+magenta = '#bf8da8'
+red = '#e37e6a'
+white = '#e5ddd1'
+yellow = '#c59455'
+
+[colors.primary]
+background = '#240a0c'
+foreground = '#e5ddd1'
+
+[colors.selection]
+background = '#4b2722'
+text = '#e5ddd1'

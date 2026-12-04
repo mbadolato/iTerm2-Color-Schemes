@@ -1,0 +1,33 @@
+# Colors (Deep In Purple)
+
+[colors.bright]
+black = '#a295c6'
+blue = '#c6c1ff'
+cyan = '#abe7df'
+green = '#c6e4aa'
+magenta = '#f3b0f6'
+red = '#ffa8b9'
+white = '#fff4ec'
+yellow = '#ffdb91'
+
+[colors.cursor]
+cursor = '#88ccc5'
+text = '#241650'
+
+[colors.normal]
+black = '#392968'
+blue = '#a5a5f4'
+cyan = '#88ccc5'
+green = '#a9cb8d'
+magenta = '#d88de4'
+red = '#ef819b'
+white = '#d1badb'
+yellow = '#e6ba6f'
+
+[colors.primary]
+background = '#241650'
+foreground = '#ebdff0'
+
+[colors.selection]
+background = '#514080'
+text = '#fff4ec'

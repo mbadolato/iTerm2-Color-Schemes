@@ -1,0 +1,33 @@
+# Colors (Pumpkin Pie)
+
+[colors.bright]
+black = '#a69793'
+blue = '#97bbe0'
+cyan = '#8eddca'
+green = '#b8dd8e'
+magenta = '#e4a3c9'
+red = '#e0ac95'
+white = '#e7e1d8'
+yellow = '#ddc18e'
+
+[colors.cursor]
+cursor = '#cfa65e'
+text = '#48281f'
+
+[colors.normal]
+black = '#5c4038'
+blue = '#6a9ed3'
+cyan = '#5ecfb3'
+green = '#9acf5e'
+magenta = '#d87cb2'
+red = '#d28868'
+white = '#dcd4c7'
+yellow = '#cfa65e'
+
+[colors.primary]
+background = '#48281f'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#6a9ed3'
+text = '#48281f'

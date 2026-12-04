@@ -1,0 +1,41 @@
+(
+    name: "Stone",
+    foreground: "#dedcd5",
+    background: "#4e4f4e",
+    cursor: "#d8d3c4",
+    bright_foreground: "#dedcd5",
+    dim_foreground: "#979b94",
+
+    normal: (
+        black: "#191c1a",
+        red: "#c29b91",
+        green: "#aeb59a",
+        yellow: "#c3b38d",
+        blue: "#9fafb9",
+        magenta: "#b3a2ae",
+        cyan: "#9fb5ae",
+        white: "#c6c5bd"
+    ),
+
+    bright: (
+        black: "#979b94",
+        red: "#d1ada3",
+        green: "#c1c7ac",
+        yellow: "#d4c5a1",
+        blue: "#b3c1ca",
+        magenta: "#c4b4bf",
+        cyan: "#b2c8c0",
+        white: "#eceae3"
+    ),
+
+    dim: (
+        black: "#191c1a",
+        red: "#c29b91",
+        green: "#aeb59a",
+        yellow: "#c3b38d",
+        blue: "#9fafb9",
+        magenta: "#b3a2ae",
+        cyan: "#9fb5ae",
+        white: "#c6c5bd"
+    ),
+)

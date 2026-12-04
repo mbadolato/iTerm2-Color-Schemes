@@ -1,0 +1,12 @@
+# Penumbra Light (Semantic 6)
+[colors]
+foreground = "#8b8b8b"
+background = "#efe8dd"
+cursor_bg = "#2c2e31"
+cursor_border = "#2c2e31"
+cursor_fg = "#efe8dd"
+selection_bg = "#dfd9d0"
+selection_fg = "#8b8b8b"
+
+ansi = ["#dfd9d0","#bb626b","#509259","#958a1c","#0082b5","#9d68a2","#008a87","#2c2e31"]
+brights = ["#b4b1ad","#bb626b","#509259","#958a1c","#0082b5","#9d68a2","#008a87","#202225"]

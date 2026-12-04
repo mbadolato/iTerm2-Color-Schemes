@@ -1,0 +1,41 @@
+(
+    name: "Lilac Paper",
+    foreground: "#34383a",
+    background: "#e9e3f1",
+    cursor: "#805e26",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#99495b",
+        green: "#4b653c",
+        yellow: "#805e26",
+        blue: "#425d90",
+        magenta: "#80517c",
+        cyan: "#316b70",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#743745",
+        green: "#394d2e",
+        yellow: "#61471d",
+        blue: "#32476d",
+        magenta: "#613e5e",
+        cyan: "#255155",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#99495b",
+        green: "#4b653c",
+        yellow: "#805e26",
+        blue: "#425d90",
+        magenta: "#80517c",
+        cyan: "#316b70",
+        white: "#54504c"
+    ),
+)

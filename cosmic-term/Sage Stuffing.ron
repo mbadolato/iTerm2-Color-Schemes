@@ -1,0 +1,41 @@
+(
+    name: "Sage Stuffing",
+    foreground: "#f8ead5",
+    background: "#24322a",
+    cursor: "#d5ab58",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#c1b8ac",
+
+    normal: (
+        black: "#a69989",
+        red: "#da906b",
+        green: "#91d760",
+        yellow: "#d5ab58",
+        blue: "#7fa7df",
+        magenta: "#dc74c2",
+        cyan: "#69d9bd",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#c1b8ac",
+        red: "#e5b197",
+        green: "#b2e390",
+        yellow: "#e2c48a",
+        blue: "#a5c1e9",
+        magenta: "#e79ed4",
+        cyan: "#96e4d1",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#a69989",
+        red: "#da906b",
+        green: "#91d760",
+        yellow: "#d5ab58",
+        blue: "#7fa7df",
+        magenta: "#dc74c2",
+        cyan: "#69d9bd",
+        white: "#dcd4c7"
+    ),
+)

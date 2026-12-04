@@ -1,0 +1,17 @@
+[meta]
+name = "Demuth — Sail in Two Movements"
+mode = "light"
+
+[terminal]
+foreground = "#1d1d49"
+background = "#d4dafc"
+palette = [
+    "#1d1d49", "#833c67", "#506076", "#605797",
+    "#1d43a2", "#77497f", "#2a6394", "#989dbb",
+    "#5b5e71", "#801e5f", "#385170", "#514297",
+    "#032bb0", "#71307b", "#01528b", "#c4caea",
+]
+cursor = "#8a2f5c"
+cursor-text = "#d4dafc"
+selection-background = "#b7c0f5"
+selection-foreground = "#1d1d49"

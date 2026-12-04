@@ -1,13 +1,13 @@
 !
 ! GitHub Dark Default
 !
-*.foreground:  #e6edf3
+*.foreground:  #f0f6fc
 *.background:  #0d1117
 *.cursorColor: #2f81f7
 !
 ! Black
-*.color0:      #484f58
-*.color8:      #6e7681
+*.color0:      #2f3742
+*.color8:      #656c76
 !
 ! Red
 *.color1:      #ff7b72
@@ -26,7 +26,7 @@
 *.color12:     #79c0ff
 !
 ! Magenta
-*.color5:      #bc8cff
+*.color5:      #be8fff
 *.color13:     #d2a8ff
 !
 ! Cyan
@@ -34,10 +34,10 @@
 *.color14:     #56d4dd
 !
 ! White
-*.color7:      #b1bac4
+*.color7:      #f0f6fc
 *.color15:     #ffffff
 !
 ! Bold, Italic, Underline
-*.colorBD:     #e6edf3
+*.colorBD:     #f0f6fc
 !*.colorIT:
 !*.colorUL:

@@ -1,0 +1,17 @@
+[meta]
+name = "Pelton — Winter"
+mode = "light"
+
+[terminal]
+foreground = "#383e58"
+background = "#f0ebfc"
+palette = [
+    "#40465e", "#ae3e2e", "#187760", "#8e6115",
+    "#3262ac", "#9a3e92", "#187482", "#bdacaa",
+    "#7a7f96", "#91281a", "#11604d", "#75500f",
+    "#1e4b8f", "#7f2978", "#115d68", "#f9f7fd",
+]
+cursor = "#ab54a3"
+cursor-text = "#f0ebfc"
+selection-background = "#ecc6e7"
+selection-foreground = "#383e58"

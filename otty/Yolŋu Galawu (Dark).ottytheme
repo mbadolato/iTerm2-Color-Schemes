@@ -1,0 +1,18 @@
+[meta]
+name = "Yolŋu Galawu (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#ac9f90"
+background = "#1f1712"
+palette = [
+    "#5e5348", "#f07e6e", "#8cc878", "#f0cc5a",
+    "#82aef0", "#de8ad0", "#6cccd0", "#a89c8e",
+    "#9b8e7e", "#f07e6e", "#8cc878", "#f0cc5a",
+    "#82aef0", "#de8ad0", "#6cccd0", "#ac9f90",
+]
+cursor = "#ead072"
+cursor-text = "#1f1712"
+selection-background = "#493326"
+selection-foreground = "#ac9f90"

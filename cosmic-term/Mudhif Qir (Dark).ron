@@ -1,0 +1,41 @@
+(
+    name: "Mudhif Qir (Dark)",
+    foreground: "#c2b596",
+    background: "#17140e",
+    cursor: "#e2b44a",
+    bright_foreground: "#c2b596",
+    dim_foreground: "#978c72",
+
+    normal: (
+        black: "#554d3e",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#a09478"
+    ),
+
+    bright: (
+        black: "#978c72",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#c2b596"
+    ),
+
+    dim: (
+        black: "#554d3e",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#a09478"
+    ),
+)

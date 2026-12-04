@@ -1,0 +1,33 @@
+# Colors (Penumbra Dark+)
+
+[colors.bright]
+black = '#5b5d62'
+blue = '#008ccd'
+cyan = '#009989'
+green = '#81a026'
+magenta = '#917bbf'
+red = '#cd6584'
+white = '#fff6e9'
+yellow = '#c68237'
+
+[colors.cursor]
+cursor = '#efe8dd'
+text = '#1d2024'
+
+[colors.normal]
+black = '#131418'
+blue = '#008ccd'
+cyan = '#009989'
+green = '#81a026'
+magenta = '#917bbf'
+red = '#cd6584'
+white = '#efe8dd'
+yellow = '#c68237'
+
+[colors.primary]
+background = '#1d2024'
+foreground = '#999999'
+
+[colors.selection]
+background = '#292b30'
+text = '#999999'

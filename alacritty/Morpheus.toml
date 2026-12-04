@@ -1,0 +1,33 @@
+# Colors (Morpheus)
+
+[colors.bright]
+black = '#acb3b4'
+blue = '#b6cedc'
+cyan = '#abd7ca'
+green = '#c8d2ad'
+magenta = '#cfb4d7'
+red = '#e2aca5'
+white = '#d3d6cf'
+yellow = '#e1c896'
+
+[colors.cursor]
+cursor = '#b6c493'
+text = '#211b21'
+
+[colors.normal]
+black = '#929b9c'
+blue = '#9fbed1'
+cyan = '#91cab9'
+green = '#b6c493'
+magenta = '#c09ccb'
+red = '#d99289'
+white = '#c5c9c0'
+yellow = '#d8b675'
+
+[colors.primary]
+background = '#211b21'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#474245'
+text = '#dedcd3'

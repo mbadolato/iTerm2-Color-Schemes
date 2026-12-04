@@ -1,0 +1,18 @@
+[meta]
+name = "Kalaallisuut Qaqortoq (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#43474e"
+background = "#f3f3f0"
+palette = [
+    "#acada8", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#5c6066",
+    "#5a5e64", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#43474e",
+]
+cursor = "#b0222c"
+cursor-text = "#f3f3f0"
+selection-background = "#d4dcea"
+selection-foreground = "#43474e"

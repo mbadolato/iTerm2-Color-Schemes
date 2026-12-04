@@ -1,0 +1,17 @@
+[meta]
+name = "Blue Pill"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#062b69"
+palette = [
+    "#afb6b7", "#f1a1ab", "#afd1b0", "#e4d18c",
+    "#8dc5f6", "#cab1e6", "#98d7d9", "#c5c9c0",
+    "#c2c8c8", "#f4b8bf", "#c2dcc3", "#eadca8",
+    "#a8d3f8", "#d7c4ec", "#b1e1e2", "#d3d6cf",
+]
+cursor = "#afd1b0"
+cursor-text = "#062b69"
+selection-background = "#314e7e"
+selection-foreground = "#dedcd3"

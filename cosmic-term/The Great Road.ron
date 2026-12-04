@@ -1,0 +1,41 @@
+(
+    name: "The Great Road",
+    foreground: "#232b24",
+    background: "#b1a093",
+    cursor: "#4d3214",
+    bright_foreground: "#232b24",
+    dim_foreground: "#1e1c15",
+
+    normal: (
+        black: "#29271d",
+        red: "#582a24",
+        green: "#213f12",
+        yellow: "#4d3214",
+        blue: "#23394e",
+        magenta: "#4a2f44",
+        cyan: "#203d36",
+        white: "#41352c"
+    ),
+
+    bright: (
+        black: "#1e1c15",
+        red: "#401f1a",
+        green: "#182e0d",
+        yellow: "#38250f",
+        blue: "#1a2a39",
+        magenta: "#362232",
+        cyan: "#172d27",
+        white: "#2f2720"
+    ),
+
+    dim: (
+        black: "#29271d",
+        red: "#582a24",
+        green: "#213f12",
+        yellow: "#4d3214",
+        blue: "#23394e",
+        magenta: "#4a2f44",
+        cyan: "#203d36",
+        white: "#41352c"
+    ),
+)

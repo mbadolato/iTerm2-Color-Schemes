@@ -1,0 +1,33 @@
+# Colors (🇺🇸 U.S. Space Force)
+
+[colors.bright]
+black = '#8291a9'
+blue = '#b6cefa'
+cyan = '#a7e5e7'
+green = '#c5e3cd'
+magenta = '#ddc1f1'
+red = '#f2b0bd'
+white = '#f4f7fa'
+yellow = '#e8dbae'
+
+[colors.cursor]
+cursor = '#80c8d0'
+text = '#080a10'
+
+[colors.normal]
+black = '#1e2330'
+blue = '#8fade0'
+cyan = '#80c8d0'
+green = '#a4c6ad'
+magenta = '#bea4da'
+red = '#d98f9e'
+white = '#bcc7d5'
+yellow = '#c9bb8c'
+
+[colors.primary]
+background = '#080a10'
+foreground = '#d5dce5'
+
+[colors.selection]
+background = '#f4f7fa'
+text = '#080a10'

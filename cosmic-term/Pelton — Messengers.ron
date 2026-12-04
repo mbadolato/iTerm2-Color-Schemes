@@ -1,0 +1,41 @@
+(
+    name: "Pelton — Messengers",
+    foreground: "#cadbe2",
+    background: "#0b2737",
+    cursor: "#dfcb74",
+    bright_foreground: "#cadbe2",
+    dim_foreground: "#6c8492",
+
+    normal: (
+        black: "#203b4d",
+        red: "#d48871",
+        green: "#74b3a2",
+        yellow: "#ceb75e",
+        blue: "#6899e2",
+        magenta: "#9f94d2",
+        cyan: "#7bb4ce",
+        white: "#c5d8de"
+    ),
+
+    bright: (
+        black: "#6c8492",
+        red: "#eeac94",
+        green: "#9dd1c0",
+        yellow: "#eae19b",
+        blue: "#95bdf4",
+        magenta: "#c0b5ea",
+        cyan: "#a5d3e6",
+        white: "#f6f5ee"
+    ),
+
+    dim: (
+        black: "#203b4d",
+        red: "#d48871",
+        green: "#74b3a2",
+        yellow: "#ceb75e",
+        blue: "#6899e2",
+        magenta: "#9f94d2",
+        cyan: "#7bb4ce",
+        white: "#c5d8de"
+    ),
+)

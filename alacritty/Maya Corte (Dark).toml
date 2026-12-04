@@ -1,0 +1,33 @@
+# Colors (Maya Corte (Dark))
+
+[colors.bright]
+black = '#888eaa'
+blue = '#7cb4f2'
+cyan = '#6dcfd8'
+green = '#8cd47e'
+magenta = '#e08ada'
+red = '#f07e70'
+white = '#c8cada'
+yellow = '#f2cf5a'
+
+[colors.cursor]
+cursor = '#f0cf5c'
+text = '#13162a'
+
+[colors.normal]
+black = '#535973'
+blue = '#7cb4f2'
+cyan = '#6dcfd8'
+green = '#8cd47e'
+magenta = '#e08ada'
+red = '#f07e70'
+white = '#9a9fb8'
+yellow = '#f2cf5a'
+
+[colors.primary]
+background = '#13162a'
+foreground = '#c8cada'
+
+[colors.selection]
+background = '#2c3760'
+text = '#c8cada'

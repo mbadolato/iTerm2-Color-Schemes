@@ -1,0 +1,72 @@
+#!/bin/sh
+# De Amaral — Cenit 2
+
+# source for these helper functions:
+# https://github.com/chriskempson/base16-shell/blob/master/templates/default.mustache
+if [ -n "$TMUX" ]; then
+  # Tell tmux to pass the escape sequences through
+  # (Source: http://permalink.gmane.org/gmane.comp.terminal-emulators.tmux.user/1324)
+  put_template() { printf '\033Ptmux;\033\033]4;%d;rgb:%s\033\033\\\033\\' $@; }
+  put_template_var() { printf '\033Ptmux;\033\033]%d;rgb:%s\033\033\\\033\\' $@; }
+  put_template_custom() { printf '\033Ptmux;\033\033]%s%s\033\033\\\033\\' $@; }
+elif [ "${TERM%%[-.]*}" = "screen" ]; then
+  # GNU screen (screen, screen-256color, screen-256color-bce)
+  put_template() { printf '\033P\033]4;%d;rgb:%s\007\033\\' $@; }
+  put_template_var() { printf '\033P\033]%d;rgb:%s\007\033\\' $@; }
+  put_template_custom() { printf '\033P\033]%s%s\007\033\\' $@; }
+elif [ "${TERM%%-*}" = "linux" ]; then
+  put_template() { [ $1 -lt 16 ] && printf "\e]P%x%s" $1 $(echo $2 | sed 's/\///g'); }
+  put_template_var() { true; }
+  put_template_custom() { true; }
+else
+  put_template() { printf '\033]4;%d;rgb:%s\033\\' $@; }
+  put_template_var() { printf '\033]%d;rgb:%s\033\\' $@; }
+  put_template_custom() { printf '\033]%s%s\033\\' $@; }
+fi
+
+# 16 color space
+put_template 0  "1a/02/01"
+put_template 1  "d9/57/37"
+put_template 2  "bf/96/5d"
+put_template 3  "e1/b7/67"
+put_template 4  "9f/76/61"
+put_template 5  "cd/76/70"
+put_template 6  "c8/a6/90"
+put_template 7  "d1/b8/a5"
+put_template 8  "78/5b/55"
+put_template 9  "ff/5c/33"
+put_template 10 "de/a7/57"
+put_template 11 "ff/ca/61"
+put_template 12 "bc/86/6a"
+put_template 13 "f3/7f/78"
+put_template 14 "e4/b8/9b"
+put_template 15 "f8/ec/e3"
+
+color_foreground="e4/d0/c1"
+color_background="29/06/02"
+
+if [ -n "$ITERM_SESSION_ID" ]; then
+  # iTerm2 proprietary escape codes
+  put_template_custom Pg "e4d0c1"
+  put_template_custom Ph "290602"
+  put_template_custom Pi "f8ece3"
+  put_template_custom Pj "561f14"
+  put_template_custom Pk "e4d0c1"
+  put_template_custom Pl "ee5e23"
+  put_template_custom Pm "290602"
+else
+  put_template_var 10 $color_foreground
+  put_template_var 11 $color_background
+  if [ "${TERM%%-*}" = "rxvt" ]; then
+    put_template_var 708 $color_background # internal border (rxvt)
+  fi
+  put_template_custom 12 ";7" # cursor (reverse video)
+fi
+
+# clean up
+unset -f put_template
+unset -f put_template_var
+unset -f put_template_custom
+
+unset color_foreground
+unset color_background

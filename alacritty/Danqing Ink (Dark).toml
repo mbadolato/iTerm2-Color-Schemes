@@ -1,0 +1,33 @@
+# Colors (Danqing Ink (Dark))
+
+[colors.bright]
+black = '#91958b'
+blue = '#4fb3c9'
+cyan = '#7fc4b6'
+green = '#a3b47e'
+magenta = '#cfa3c0'
+red = '#f0643f'
+white = '#dcd6c8'
+yellow = '#e9b949'
+
+[colors.cursor]
+cursor = '#f0643f'
+text = '#1b1d1b'
+
+[colors.normal]
+black = '#575c57'
+blue = '#4fb3c9'
+cyan = '#7fc4b6'
+green = '#a3b47e'
+magenta = '#cfa3c0'
+red = '#f0643f'
+white = '#a8a699'
+yellow = '#e9b949'
+
+[colors.primary]
+background = '#1b1d1b'
+foreground = '#dcd6c8'
+
+[colors.selection]
+background = '#2e3f45'
+text = '#dcd6c8'

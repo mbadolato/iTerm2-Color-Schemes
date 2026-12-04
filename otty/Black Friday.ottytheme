@@ -1,0 +1,17 @@
+[meta]
+name = "Black Friday"
+mode = "dark"
+
+[terminal]
+foreground = "#f8ead5"
+background = "#090b0d"
+palette = [
+    "#a79a8a", "#d5868d", "#86c964", "#c9b064",
+    "#7a9ed1", "#d27fcb", "#64c9b0", "#dcd4c7",
+    "#c1b8ad", "#e2aaaf", "#aad993", "#d9c893",
+    "#a2bbdf", "#e0a5db", "#93d9c8", "#e7e1d8",
+]
+cursor = "#c9b064"
+cursor-text = "#090b0d"
+selection-background = "#7a9ed1"
+selection-foreground = "#090b0d"

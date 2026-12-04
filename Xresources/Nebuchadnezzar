@@ -1,0 +1,43 @@
+!
+! Nebuchadnezzar
+!
+*.foreground:  #dedcd3
+*.background:  #122630
+*.cursorColor: #a4c5ac
+!
+! Black
+*.color0:      #aab1b1
+*.color8:      #bec4c4
+!
+! Red
+*.color1:      #dda298
+*.color9:      #e5b8b1
+!
+! Green
+*.color2:      #a4c5ac
+*.color10:     #bad3c0
+!
+! Yellow
+*.color3:      #d7c391
+*.color11:     #e1d1ab
+!
+! Blue
+*.color4:      #9ac6e4
+*.color12:     #b2d4ea
+!
+! Magenta
+*.color5:      #b9add2
+*.color13:     #cac1dd
+!
+! Cyan
+*.color6:      #8fcfcf
+*.color14:     #aadbdb
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

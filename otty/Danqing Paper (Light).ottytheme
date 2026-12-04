@@ -1,0 +1,18 @@
+[meta]
+name = "Danqing Paper (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#26282a"
+background = "#ece5d4"
+palette = [
+    "#a59c88", "#b32d1e", "#4a6526", "#7e5500",
+    "#0f6680", "#7a3f6a", "#0e6a62", "#55534d",
+    "#58564e", "#b32d1e", "#4a6526", "#7e5500",
+    "#0f6680", "#7a3f6a", "#0e6a62", "#26282a",
+]
+cursor = "#b32d1e"
+cursor-text = "#ece5d4"
+selection-background = "#c9dce0"
+selection-foreground = "#26282a"

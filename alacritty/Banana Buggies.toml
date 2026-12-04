@@ -1,0 +1,33 @@
+# Colors (Banana Buggies)
+
+[colors.bright]
+black = '#cccccd'
+blue = '#c9dbf8'
+cyan = '#b1e3da'
+green = '#cce5a4'
+magenta = '#efd0f1'
+red = '#f9d0d2'
+white = '#e7dfd5'
+yellow = '#f6da9f'
+
+[colors.cursor]
+cursor = '#e9bfec'
+text = '#245b70'
+
+[colors.normal]
+black = '#1f2027'
+blue = '#b5cef6'
+cyan = '#94d9cc'
+green = '#b9db82'
+magenta = '#e9bfec'
+red = '#f7bec1'
+white = '#ded3c6'
+yellow = '#f3cc7b'
+
+[colors.primary]
+background = '#245b70'
+foreground = '#fff3d9'
+
+[colors.selection]
+background = '#f3cc7b'
+text = '#245b70'

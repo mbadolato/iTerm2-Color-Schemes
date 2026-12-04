@@ -1,0 +1,12 @@
+# Danqing Ink (Dark)
+[colors]
+foreground = "#dcd6c8"
+background = "#1b1d1b"
+cursor_bg = "#f0643f"
+cursor_border = "#f0643f"
+cursor_fg = "#1b1d1b"
+selection_bg = "#2e3f45"
+selection_fg = "#dcd6c8"
+
+ansi = ["#575c57","#f0643f","#a3b47e","#e9b949","#4fb3c9","#cfa3c0","#7fc4b6","#a8a699"]
+brights = ["#91958b","#f0643f","#a3b47e","#e9b949","#4fb3c9","#cfa3c0","#7fc4b6","#dcd6c8"]

@@ -1,0 +1,33 @@
+# Colors (Pelton — Orbits)
+
+[colors.bright]
+black = '#6f6b85'
+blue = '#8bacfa'
+cyan = '#85e2ed'
+green = '#82d79a'
+magenta = '#cca7fa'
+red = '#fa919a'
+white = '#f5f2e2'
+yellow = '#eee180'
+
+[colors.cursor]
+cursor = '#eee180'
+text = '#020c18'
+
+[colors.normal]
+black = '#122237'
+blue = '#517df4'
+cyan = '#33c6d9'
+green = '#4fb772'
+magenta = '#ac7cec'
+red = '#e65d76'
+white = '#d1cee4'
+yellow = '#e4a429'
+
+[colors.primary]
+background = '#020c18'
+foreground = '#d3d2e6'
+
+[colors.selection]
+background = '#172b4b'
+text = '#d3d2e6'

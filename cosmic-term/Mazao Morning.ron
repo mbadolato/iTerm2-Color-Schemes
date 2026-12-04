@@ -1,0 +1,41 @@
+(
+    name: "Mazao Morning",
+    foreground: "#34383a",
+    background: "#e3c17b",
+    cursor: "#6a491f",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#86363d",
+        green: "#385836",
+        yellow: "#6a491f",
+        blue: "#30527a",
+        magenta: "#67446b",
+        cyan: "#21585d",
+        white: "#534f4b"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#66292e",
+        green: "#2b4329",
+        yellow: "#513718",
+        blue: "#243e5d",
+        magenta: "#4e3451",
+        cyan: "#194347",
+        white: "#3f3c39"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#86363d",
+        green: "#385836",
+        yellow: "#6a491f",
+        blue: "#30527a",
+        magenta: "#67446b",
+        cyan: "#21585d",
+        white: "#534f4b"
+    ),
+)

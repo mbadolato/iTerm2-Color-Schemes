@@ -1,0 +1,33 @@
+# Colors (Mudhif Qasab (Light))
+
+[colors.bright]
+black = '#665a40'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#463c28'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#7a5600'
+text = '#f4eedc'
+
+[colors.normal]
+black = '#ada180'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#665c44'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f4eedc'
+foreground = '#463c28'
+
+[colors.selection]
+background = '#e2d4a8'
+text = '#463c28'

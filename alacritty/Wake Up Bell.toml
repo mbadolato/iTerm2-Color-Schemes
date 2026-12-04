@@ -1,0 +1,33 @@
+# Colors (Wake Up Bell)
+
+[colors.bright]
+black = '#231f17'
+blue = '#2a4d64'
+cyan = '#26504d'
+green = '#31492f'
+magenta = '#5d4258'
+red = '#71372e'
+white = '#4a3f33'
+yellow = '#604514'
+
+[colors.cursor]
+cursor = '#835f1c'
+text = '#f5e6bd'
+
+[colors.normal]
+black = '#302a20'
+blue = '#396a89'
+cyan = '#346d69'
+green = '#436440'
+magenta = '#7f5a78'
+red = '#9b4b3f'
+white = '#665646'
+yellow = '#835f1c'
+
+[colors.primary]
+background = '#f5e6bd'
+foreground = '#232b24'
+
+[colors.selection]
+background = '#436440'
+text = '#fefeff'

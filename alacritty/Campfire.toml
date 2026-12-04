@@ -1,0 +1,33 @@
+# Colors (Campfire)
+
+[colors.bright]
+black = '#7e7671'
+blue = '#b8c8dd'
+cyan = '#bfd8d6'
+green = '#cad2af'
+magenta = '#d6c6c7'
+red = '#ebb09b'
+white = '#e3d8c4'
+yellow = '#f2cc92'
+
+[colors.cursor]
+cursor = '#edb96a'
+text = '#0b0000'
+
+[colors.normal]
+black = '#24160e'
+blue = '#9eb4d0'
+cyan = '#a8c9c7'
+green = '#b6c292'
+magenta = '#c7b1b2'
+red = '#e49376'
+white = '#d8c9ae'
+yellow = '#edb96a'
+
+[colors.primary]
+background = '#0b0000'
+foreground = '#efeadd'
+
+[colors.selection]
+background = '#392f2c'
+text = '#efeadd'

@@ -1,0 +1,41 @@
+(
+    name: "Turkey Trot",
+    foreground: "#f8ead5",
+    background: "#0e2922",
+    cursor: "#ceac71",
+    bright_foreground: "#f8ead5",
+    dim_foreground: "#cec7bf",
+
+    normal: (
+        black: "#b9afa3",
+        red: "#dda29d",
+        green: "#9fc964",
+        yellow: "#ceac71",
+        blue: "#91b4d9",
+        magenta: "#dd9dcd",
+        cyan: "#64c9a7",
+        white: "#dcd4c7"
+    ),
+
+    bright: (
+        black: "#cec7bf",
+        red: "#e7beba",
+        green: "#bcd993",
+        yellow: "#ddc59c",
+        blue: "#b2cbe4",
+        magenta: "#e7badc",
+        cyan: "#93d9c1",
+        white: "#e7e1d8"
+    ),
+
+    dim: (
+        black: "#b9afa3",
+        red: "#dda29d",
+        green: "#9fc964",
+        yellow: "#ceac71",
+        blue: "#91b4d9",
+        magenta: "#dd9dcd",
+        cyan: "#64c9a7",
+        white: "#dcd4c7"
+    ),
+)

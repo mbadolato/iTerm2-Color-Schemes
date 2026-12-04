@@ -1,0 +1,33 @@
+# Colors (Silver Shamash)
+
+[colors.bright]
+black = '#313434'
+blue = '#233c59'
+cyan = '#184044'
+green = '#284028'
+magenta = '#4b314e'
+red = '#62282c'
+white = '#3d3a37'
+yellow = '#4e3517'
+
+[colors.cursor]
+cursor = '#66461e'
+text = '#e8edf2'
+
+[colors.normal]
+black = '#414444'
+blue = '#2e4f75'
+cyan = '#1f5459'
+green = '#355434'
+magenta = '#634166'
+red = '#81343a'
+white = '#504c48'
+yellow = '#66461e'
+
+[colors.primary]
+background = '#e8edf2'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2e4f75'
+text = '#ffffff'

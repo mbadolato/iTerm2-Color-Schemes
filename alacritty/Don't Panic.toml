@@ -1,0 +1,33 @@
+# Colors (Don't Panic)
+
+[colors.bright]
+black = '#8293ab'
+blue = '#b0ccff'
+cyan = '#a0eadb'
+green = '#cdf68c'
+magenta = '#f6b8e5'
+red = '#ffb1a1'
+white = '#f1f5db'
+yellow = '#ffe598'
+
+[colors.cursor]
+cursor = '#72ccc0'
+text = '#0d1930'
+
+[colors.normal]
+black = '#23314b'
+blue = '#83adf0'
+cyan = '#72ccc0'
+green = '#add867'
+magenta = '#df95ce'
+red = '#f18d87'
+white = '#becfc6'
+yellow = '#eacb64'
+
+[colors.primary]
+background = '#0d1930'
+foreground = '#d2e7c7'
+
+[colors.selection]
+background = '#34506a'
+text = '#f1f5db'

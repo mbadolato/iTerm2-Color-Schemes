@@ -1,0 +1,33 @@
+# Colors (Dreidel Spin)
+
+[colors.bright]
+black = '#dfe1e2'
+blue = '#c3d8f4'
+cyan = '#c7e5e8'
+green = '#e1ead9'
+magenta = '#ded4ed'
+red = '#f3dedb'
+white = '#e1e4df'
+yellow = '#f9eacd'
+
+[colors.cursor]
+cursor = '#f7e4bd'
+text = '#29487b'
+
+[colors.normal]
+black = '#d5d8d9'
+blue = '#b0ccf1'
+cyan = '#b5dde1'
+green = '#d8e3cd'
+magenta = '#d3c6e7'
+red = '#efd3cf'
+white = '#d8dbd5'
+yellow = '#f7e4bd'
+
+[colors.primary]
+background = '#29487b'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#4d668d'
+text = '#dedcd3'

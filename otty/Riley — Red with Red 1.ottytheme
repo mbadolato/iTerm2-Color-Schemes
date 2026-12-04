@@ -1,0 +1,17 @@
+[meta]
+name = "Riley — Red with Red 1"
+mode = "light"
+
+[terminal]
+foreground = "#001437"
+background = "#f97d9e"
+palette = [
+    "#001437", "#951600", "#005724", "#694200",
+    "#003fb7", "#890085", "#005261", "#fee3e9",
+    "#174a92", "#7f3300", "#295400", "#614700",
+    "#3d00e9", "#7d00a1", "#005458", "#fff8f9",
+]
+cursor = "#001437"
+cursor-text = "#f97d9e"
+selection-background = "#ffb1c3"
+selection-foreground = "#001437"

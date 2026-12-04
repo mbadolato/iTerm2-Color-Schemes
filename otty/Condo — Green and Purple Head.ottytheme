@@ -1,0 +1,17 @@
+[meta]
+name = "Condo — Green and Purple Head"
+mode = "dark"
+
+[terminal]
+foreground = "#eae3db"
+background = "#270c3e"
+palette = [
+    "#442761", "#f87453", "#67b948", "#bf9e3d",
+    "#949ae5", "#bc87e2", "#49b98f", "#eae3db",
+    "#72649e", "#ffae89", "#a1d862", "#dec274",
+    "#b3c0ff", "#e7aaf5", "#6ddcc0", "#f9f4ee",
+]
+cursor = "#6abd4b"
+cursor-text = "#270c3e"
+selection-background = "#4b2a6a"
+selection-foreground = "#eae3db"

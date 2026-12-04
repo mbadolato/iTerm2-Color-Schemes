@@ -1,0 +1,41 @@
+(
+    name: "Drooper",
+    foreground: "#241a22",
+    background: "#b68a48",
+    cursor: "#421842",
+    bright_foreground: "#241a22",
+    dim_foreground: "#181417",
+
+    normal: (
+        black: "#211b20",
+        red: "#4d1421",
+        green: "#162e1a",
+        yellow: "#3d2208",
+        blue: "#0e2852",
+        magenta: "#421842",
+        cyan: "#042e2f",
+        white: "#312721"
+    ),
+
+    bright: (
+        black: "#181417",
+        red: "#380f18",
+        green: "#102213",
+        yellow: "#2d1906",
+        blue: "#0a1d3c",
+        magenta: "#301230",
+        cyan: "#032222",
+        white: "#241c18"
+    ),
+
+    dim: (
+        black: "#211b20",
+        red: "#4d1421",
+        green: "#162e1a",
+        yellow: "#3d2208",
+        blue: "#0e2852",
+        magenta: "#421842",
+        cyan: "#042e2f",
+        white: "#312721"
+    ),
+)

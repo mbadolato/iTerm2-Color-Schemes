@@ -1,0 +1,12 @@
+# Moss Rose Light
+[colors]
+foreground = "#393a34"
+background = "#ffffff"
+cursor_bg = "#1c6b48"
+cursor_border = "#1c6b48"
+cursor_fg = "#ffffff"
+selection_bg = "#dbe7e2"
+selection_fg = "#393a34"
+
+ansi = ["#393a34","#ae3c36","#1e754f","#946a2b","#2d6198","#725d99","#3d808c","#706f68"]
+brights = ["#748374","#ae3c36","#1e754f","#946a2b","#2d6198","#725d99","#3d808c","#acaba6"]

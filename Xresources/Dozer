@@ -1,0 +1,43 @@
+!
+! Dozer
+!
+*.foreground:  #dedcd3
+*.background:  #29303a
+*.cursorColor: #adc4a5
+!
+! Black
+*.color0:      #929b9c
+*.color8:      #acb3b4
+!
+! Red
+*.color1:      #dfa39c
+*.color9:      #e7b9b4
+!
+! Green
+*.color2:      #adc4a5
+*.color10:     #c1d2bb
+!
+! Yellow
+*.color3:      #d4bd8b
+*.color11:     #decda7
+!
+! Blue
+*.color4:      #a2bfe0
+*.color12:     #b8cee7
+!
+! Magenta
+*.color5:      #c6accf
+*.color13:     #d4c0db
+!
+! Cyan
+*.color6:      #95c6c8
+*.color14:     #aed4d5
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

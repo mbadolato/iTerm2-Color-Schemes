@@ -1,0 +1,33 @@
+# Colors (Drooper)
+
+[colors.bright]
+black = '#181417'
+blue = '#0a1d3c'
+cyan = '#032222'
+green = '#102213'
+magenta = '#301230'
+red = '#380f18'
+white = '#241c18'
+yellow = '#2d1906'
+
+[colors.cursor]
+cursor = '#421842'
+text = '#b68a48'
+
+[colors.normal]
+black = '#211b20'
+blue = '#0e2852'
+cyan = '#042e2f'
+green = '#162e1a'
+magenta = '#421842'
+red = '#4d1421'
+white = '#312721'
+yellow = '#3d2208'
+
+[colors.primary]
+background = '#b68a48'
+foreground = '#241a22'
+
+[colors.selection]
+background = '#0e2852'
+text = '#fff9ee'

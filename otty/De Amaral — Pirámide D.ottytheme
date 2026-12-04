@@ -1,0 +1,17 @@
+[meta]
+name = "De Amaral — Pirámide D"
+mode = "dark"
+
+[terminal]
+foreground = "#fffbf5"
+background = "#95621c"
+palette = [
+    "#3d3021", "#ffcca1", "#f3d4a5", "#ffe7b0",
+    "#ecd3b4", "#f2d0b8", "#ebe0cb", "#ebdcc2",
+    "#dcc7af", "#ffd9b9", "#ffddaa", "#fff2d4",
+    "#ffdbab", "#ffd9be", "#fae9ca", "#fffbf5",
+]
+cursor = "#f7e2b8"
+cursor-text = "#95621c"
+selection-background = "#5d411f"
+selection-foreground = "#fffbf5"

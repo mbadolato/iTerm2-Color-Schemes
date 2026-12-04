@@ -1,0 +1,33 @@
+# Colors (Punjab Basant (Light))
+
+[colors.bright]
+black = '#5b5f4a'
+blue = '#1f55a8'
+cyan = '#00756e'
+green = '#3a7018'
+magenta = '#a3207a'
+red = '#b0202e'
+white = '#22241a'
+yellow = '#7a5200'
+
+[colors.cursor]
+cursor = '#b04600'
+text = '#f8f1d2'
+
+[colors.normal]
+black = '#a1a285'
+blue = '#1f55a8'
+cyan = '#00756e'
+green = '#3a7018'
+magenta = '#a3207a'
+red = '#b0202e'
+white = '#55564a'
+yellow = '#7a5200'
+
+[colors.primary]
+background = '#f8f1d2'
+foreground = '#22241a'
+
+[colors.selection]
+background = '#d6e4f5'
+text = '#22241a'

@@ -1,0 +1,18 @@
+[meta]
+name = "Morocco Marrakech (Dark)"
+mode = "dark"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#f7edde"
+background = "#4f1d14"
+palette = [
+    "#9a6c5a", "#ffa0a0", "#a6e6a0", "#ffd84d",
+    "#8fc6ff", "#f5a3c0", "#5fddd2", "#d8bfb0",
+    "#d0a593", "#ffa0a0", "#a6e6a0", "#ffd84d",
+    "#8fc6ff", "#f5a3c0", "#5fddd2", "#f7edde",
+]
+cursor = "#ffd84d"
+cursor-text = "#4f1d14"
+selection-background = "#374a50"
+selection-foreground = "#f7edde"

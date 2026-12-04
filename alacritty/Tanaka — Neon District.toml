@@ -1,0 +1,33 @@
+# Colors (Tanaka — Neon District)
+
+[colors.bright]
+black = '#505058'
+blue = '#0c82ff'
+cyan = '#00cbcc'
+green = '#00d900'
+magenta = '#fd03ff'
+red = '#ff5200'
+white = '#e0e0e8'
+yellow = '#bebf00'
+
+[colors.cursor]
+cursor = '#ff0098'
+text = '#f5f5f5'
+
+[colors.normal]
+black = '#1a1a1e'
+blue = '#0039fe'
+cyan = '#00a1cb'
+green = '#00a22b'
+magenta = '#d101cb'
+red = '#ef021b'
+white = '#b3b3bb'
+yellow = '#eba002'
+
+[colors.primary]
+background = '#f5f5f5'
+foreground = '#1a1a1e'
+
+[colors.selection]
+background = '#e0d8f0'
+text = '#1a1a1e'

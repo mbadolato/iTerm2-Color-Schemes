@@ -1,0 +1,17 @@
+[meta]
+name = "Grand Terminal"
+mode = "dark"
+
+[terminal]
+foreground = "#e9dfcf"
+background = "#291d2d"
+palette = [
+    "#3d2c40", "#d58d91", "#a6ba90", "#dcb67a",
+    "#9eafcb", "#c89dba", "#8dbdb6", "#cdbfaf",
+    "#a28e9f", "#ecb0ac", "#c6d5aa", "#f1d19e",
+    "#bfcde5", "#e2bdd3", "#b0dbce", "#fff0d9",
+]
+cursor = "#dcb67a"
+cursor-text = "#291d2d"
+selection-background = "#594454"
+selection-foreground = "#fff0d9"

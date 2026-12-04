@@ -1,0 +1,12 @@
+# Evergreen Escape
+[colors]
+foreground = "#dedcd3"
+background = "#234d3c"
+cursor_bg = "#eac17f"
+cursor_border = "#eac17f"
+cursor_fg = "#234d3c"
+selection_bg = "#486a5a"
+selection_fg = "#dedcd3"
+
+ansi = ["#b0b7b8","#eca2a4","#a8cea6","#eac17f","#9bbee1","#d6add3","#9cd4cb","#c5c9c0"]
+brights = ["#c3c8c9","#f1b8ba","#bddabb","#efd09e","#b3cee8","#e0c1de","#b4ded7","#d3d6cf"]

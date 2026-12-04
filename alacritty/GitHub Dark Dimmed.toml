@@ -1,7 +1,7 @@
 # Colors (GitHub Dark Dimmed)
 
 [colors.bright]
-black = '#636e7b'
+black = '#656c76'
 blue = '#6cb6ff'
 cyan = '#56d4dd'
 green = '#6bc46d'
@@ -15,19 +15,19 @@ cursor = '#539bf5'
 text = '#93dbff'
 
 [colors.normal]
-black = '#545d68'
+black = '#2f3742'
 blue = '#539bf5'
 cyan = '#39c5cf'
 green = '#57ab5a'
 magenta = '#b083f0'
 red = '#f47067'
-white = '#909dab'
+white = '#f0f6fc'
 yellow = '#c69026'
 
 [colors.primary]
-background = '#22272e'
-foreground = '#adbac7'
+background = '#212830'
+foreground = '#d1d7e0'
 
 [colors.selection]
-background = '#adbac7'
-text = '#22272e'
+background = '#d1d7e0'
+text = '#212830'

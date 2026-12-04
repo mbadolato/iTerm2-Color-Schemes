@@ -1,0 +1,17 @@
+[meta]
+name = "Harvest Time Moon"
+mode = "dark"
+
+[terminal]
+foreground = "#f8ead5"
+background = "#17142b"
+palette = [
+    "#aea294", "#d79477", "#a0cf5e", "#cfad5e",
+    "#86a5db", "#db87d4", "#5ecfb8", "#dcd4c7",
+    "#c6beb4", "#e3b4a0", "#bddd8e", "#ddc68e",
+    "#aac0e6", "#e6abe1", "#8eddcd", "#e7e1d8",
+]
+cursor = "#cfad5e"
+cursor-text = "#17142b"
+selection-background = "#86a5db"
+selection-foreground = "#17142b"

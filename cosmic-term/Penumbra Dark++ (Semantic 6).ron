@@ -1,0 +1,41 @@
+(
+    name: "Penumbra Dark++ (Semantic 6)",
+    foreground: "#a9a9a9",
+    background: "#101317",
+    cursor: "#eee8dd",
+    bright_foreground: "#a9a9a9",
+    dim_foreground: "#575b62",
+
+    normal: (
+        black: "#07080b",
+        red: "#e17782",
+        green: "#62b06c",
+        yellow: "#b4a724",
+        blue: "#009edb",
+        magenta: "#be7fc4",
+        cyan: "#00a8a4",
+        white: "#eee8dd"
+    ),
+
+    bright: (
+        black: "#575b62",
+        red: "#e17782",
+        green: "#62b06c",
+        yellow: "#b4a724",
+        blue: "#009edb",
+        magenta: "#be7fc4",
+        cyan: "#00a8a4",
+        white: "#fff6e9"
+    ),
+
+    dim: (
+        black: "#07080b",
+        red: "#e17782",
+        green: "#62b06c",
+        yellow: "#b4a724",
+        blue: "#009edb",
+        magenta: "#be7fc4",
+        cyan: "#00a8a4",
+        white: "#eee8dd"
+    ),
+)

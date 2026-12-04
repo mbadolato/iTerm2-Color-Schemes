@@ -1,0 +1,43 @@
+!
+! Złotnica Płótno (Light)
+!
+*.foreground:  #383b38
+*.background:  #f6f2e6
+*.cursorColor: #896300
+!
+! Black
+*.color0:      #aba796
+*.color8:      #5e5d57
+!
+! Red
+*.color1:      #a82a2a
+*.color9:      #a82a2a
+!
+! Green
+*.color2:      #2f6b2f
+*.color10:     #2f6b2f
+!
+! Yellow
+*.color3:      #7a5800
+*.color11:     #7a5800
+!
+! Blue
+*.color4:      #1f55a8
+*.color12:     #1f55a8
+!
+! Magenta
+*.color5:      #8e2a80
+*.color13:     #8e2a80
+!
+! Cyan
+*.color6:      #0a6a70
+*.color14:     #0a6a70
+!
+! White
+*.color7:      #5e5e58
+*.color15:     #383b38
+!
+! Bold, Italic, Underline
+*.colorBD:     #383b38
+!*.colorIT:
+*.colorUL:     #2a4f8e

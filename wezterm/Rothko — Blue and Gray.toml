@@ -1,0 +1,12 @@
+# Rothko — Blue and Gray
+[colors]
+foreground = "#ded2c7"
+background = "#131032"
+cursor_bg = "#8682f0"
+cursor_border = "#8682f0"
+cursor_fg = "#131032"
+selection_bg = "#302d61"
+selection_fg = "#ded2c7"
+
+ansi = ["#0a0821","#8a7bb7","#a59c99","#ccbaab","#7376da","#9e89a8","#9fafcb","#cabaad"]
+brights = ["#60617a","#9f8ada","#bcafab","#e6ceb9","#8486ff","#b69ac2","#aec4ea","#f5ede6"]

@@ -1,0 +1,41 @@
+(
+    name: "Apple Pie",
+    foreground: "#30251f",
+    background: "#f1dab6",
+    cursor: "#835521",
+    bright_foreground: "#30251f",
+    dim_foreground: "#1a1713",
+
+    normal: (
+        black: "#221f19",
+        red: "#832921",
+        green: "#366c1b",
+        yellow: "#835521",
+        blue: "#214583",
+        magenta: "#832149",
+        cyan: "#1b6c51",
+        white: "#5e513b"
+    ),
+
+    bright: (
+        black: "#1a1713",
+        red: "#621f19",
+        green: "#295114",
+        yellow: "#624019",
+        blue: "#193462",
+        magenta: "#621937",
+        cyan: "#14513d",
+        white: "#473d2c"
+    ),
+
+    dim: (
+        black: "#221f19",
+        red: "#832921",
+        green: "#366c1b",
+        yellow: "#835521",
+        blue: "#214583",
+        magenta: "#832149",
+        cyan: "#1b6c51",
+        white: "#5e513b"
+    ),
+)

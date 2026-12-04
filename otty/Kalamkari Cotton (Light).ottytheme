@@ -1,0 +1,18 @@
+[meta]
+name = "Kalamkari Cotton (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#2a2218"
+background = "#f0e6cc"
+palette = [
+    "#a69879", "#a3301f", "#46672a", "#745200",
+    "#27408a", "#892c5a", "#1d6b63", "#595145",
+    "#5f5545", "#a3301f", "#46672a", "#745200",
+    "#27408a", "#892c5a", "#1d6b63", "#2a2218",
+]
+cursor = "#a3301f"
+cursor-text = "#f0e6cc"
+selection-background = "#cbd5ea"
+selection-foreground = "#2a2218"

@@ -1,0 +1,43 @@
+!
+! Shuimo Day
+!
+*.foreground:  #2a2a28
+*.background:  #f4f3ef
+*.cursorColor: #b03a2e
+!
+! Black
+*.color0:      #adaba4
+*.color8:      #615f59
+!
+! Red
+*.color1:      #b03a2e
+*.color9:      #b03a2e
+!
+! Green
+*.color2:      #476444
+*.color10:     #476444
+!
+! Yellow
+*.color3:      #7b5f1b
+*.color11:     #7b5f1b
+!
+! Blue
+*.color4:      #3d5f7a
+*.color12:     #3d5f7a
+!
+! Magenta
+*.color5:      #6e4e6b
+*.color13:     #6e4e6b
+!
+! Cyan
+*.color6:      #2c6565
+*.color14:     #2c6565
+!
+! White
+*.color7:      #6b6963
+*.color15:     #2a2a28
+!
+! Bold, Italic, Underline
+*.colorBD:     #2a2a28
+!*.colorIT:
+*.colorUL:     #3d5f7a

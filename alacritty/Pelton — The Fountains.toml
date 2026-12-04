@@ -1,0 +1,33 @@
+# Colors (Pelton — The Fountains)
+
+[colors.bright]
+black = '#6c7f7f'
+blue = '#0e527c'
+cyan = '#115e62'
+green = '#415d0e'
+magenta = '#633d88'
+red = '#8c2a3f'
+white = '#f9f5e5'
+yellow = '#6b550f'
+
+[colors.cursor]
+cursor = '#15699e'
+text = '#f5eeca'
+
+[colors.normal]
+black = '#384c4e'
+blue = '#15699e'
+cyan = '#177479'
+green = '#53741c'
+magenta = '#7b52a4'
+red = '#a93f53'
+white = '#b0a99d'
+yellow = '#806715'
+
+[colors.primary]
+background = '#f5eeca'
+foreground = '#2a4246'
+
+[colors.selection]
+background = '#bbd7da'
+text = '#2a4246'

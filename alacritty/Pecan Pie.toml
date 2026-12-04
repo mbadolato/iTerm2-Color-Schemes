@@ -1,0 +1,33 @@
+# Colors (Pecan Pie)
+
+[colors.bright]
+black = '#c8bfb6'
+blue = '#97c5e5'
+cyan = '#8ae2c4'
+green = '#b3e28a'
+magenta = '#ebadd1'
+red = '#e9b3a5'
+white = '#e7e1d8'
+yellow = '#e2bd8a'
+
+[colors.cursor]
+cursor = '#d5a158'
+text = '#21170e'
+
+[colors.normal]
+black = '#b0a496'
+blue = '#6bacda'
+cyan = '#58d5ab'
+green = '#92d558'
+magenta = '#e28abd'
+red = '#df927f'
+white = '#dcd4c7'
+yellow = '#d5a158'
+
+[colors.primary]
+background = '#21170e'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#6bacda'
+text = '#21170e'

@@ -1,0 +1,33 @@
+# Colors (Shirley's Shop)
+
+[colors.bright]
+black = '#1a140f'
+blue = '#16284a'
+cyan = '#042d32'
+green = '#162d1f'
+magenta = '#3b1b44'
+red = '#451a25'
+white = '#35231a'
+yellow = '#3a2409'
+
+[colors.cursor]
+cursor = '#50310d'
+text = '#c99a6c'
+
+[colors.normal]
+black = '#231b14'
+blue = '#1e3765'
+cyan = '#053e44'
+green = '#1e3e2a'
+magenta = '#51255d'
+red = '#5f2432'
+white = '#483023'
+yellow = '#50310d'
+
+[colors.primary]
+background = '#c99a6c'
+foreground = '#232b24'
+
+[colors.selection]
+background = '#1e3e2a'
+text = '#fefeff'

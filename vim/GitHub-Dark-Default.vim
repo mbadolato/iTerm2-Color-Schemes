@@ -11,10 +11,10 @@ endif
 let g:colors_name = "GitHub-Dark-Default"
 
 " Normal colors
-hi Normal guifg=#e6edf3 guibg=#0d1117
+hi Normal guifg=#f0f6fc guibg=#0d1117
 
 " Syntax highlighting groups
-hi Comment guifg=#6e7681
+hi Comment guifg=#656c76
 hi Constant guifg=#d29922
 hi Identifier guifg=#58a6ff
 hi Statement guifg=#ffa198
@@ -37,7 +37,7 @@ hi Function guifg=#58a6ff
 hi Conditional guifg=#ffa198
 hi Repeat guifg=#ffa198
 hi Label guifg=#ffa198
-hi Operator guifg=#b1bac4
+hi Operator guifg=#f0f6fc
 hi Keyword guifg=#ffa198
 hi Exception guifg=#ff7b72
 
@@ -52,42 +52,42 @@ hi Typedef guifg=#56d364
 
 hi SpecialChar guifg=#56d4dd
 hi Tag guifg=#56d4dd
-hi Delimiter guifg=#b1bac4
-hi SpecialComment guifg=#6e7681
+hi Delimiter guifg=#f0f6fc
+hi SpecialComment guifg=#656c76
 hi Debug guifg=#e3b341
 
 hi Ignore guifg=#0d1117
 
 " Cursor and line highlighting
 hi Cursor guifg=#6fc1ff guibg=#2f81f7
-hi CursorLine guibg=#e6edf3
-hi CursorColumn guibg=#e6edf3
+hi CursorLine guibg=#f0f6fc
+hi CursorColumn guibg=#f0f6fc
 
 " Visual selection
-hi Visual guibg=#e6edf3
+hi Visual guibg=#f0f6fc
 
 " Search highlighting
 hi Search guibg=#e3b341 guifg=#0d1117
 hi IncSearch guibg=#e3b341 guifg=#0d1117
 
 " Line numbers
-hi LineNr guifg=#6e7681
-hi CursorLineNr guifg=#e6edf3
+hi LineNr guifg=#656c76
+hi CursorLineNr guifg=#f0f6fc
 
 " Status line
-hi StatusLine guifg=#e6edf3 guibg=#6e7681
-hi StatusLineNC guifg=#6e7681 guibg=#0d1117
+hi StatusLine guifg=#f0f6fc guibg=#656c76
+hi StatusLineNC guifg=#656c76 guibg=#0d1117
 
 " Tab line
-hi TabLine guifg=#6e7681 guibg=#0d1117
-hi TabLineSel guifg=#e6edf3 guibg=#e6edf3
+hi TabLine guifg=#656c76 guibg=#0d1117
+hi TabLineSel guifg=#f0f6fc guibg=#f0f6fc
 hi TabLineFill guibg=#0d1117
 
 " Popup menu
-hi Pmenu guifg=#e6edf3 guibg=#6e7681
-hi PmenuSel guifg=#0d1117 guibg=#e6edf3
-hi PmenuSbar guibg=#6e7681
-hi PmenuThumb guibg=#e6edf3
+hi Pmenu guifg=#f0f6fc guibg=#656c76
+hi PmenuSel guifg=#0d1117 guibg=#f0f6fc
+hi PmenuSbar guibg=#656c76
+hi PmenuThumb guibg=#f0f6fc
 
 " Diff highlighting
 hi DiffAdd guibg=#3fb950
@@ -96,13 +96,13 @@ hi DiffDelete guibg=#ff7b72
 hi DiffText guibg=#58a6ff
 
 " Fold highlighting
-hi Folded guifg=#6e7681 guibg=#0d1117
-hi FoldColumn guifg=#6e7681 guibg=#0d1117
+hi Folded guifg=#656c76 guibg=#0d1117
+hi FoldColumn guifg=#656c76 guibg=#0d1117
 
 " Spell checking
 hi SpellBad gui=undercurl guisp=#ff7b72
 hi SpellCap gui=undercurl guisp=#58a6ff
-hi SpellRare gui=undercurl guisp=#bc8cff
+hi SpellRare gui=undercurl guisp=#be8fff
 hi SpellLocal gui=undercurl guisp=#39c5cf
 
 " Error and warning messages
@@ -118,10 +118,10 @@ hi ModeMsg guifg=#3fb950
 hi Directory guifg=#58a6ff
 
 " Title
-hi Title guifg=#bc8cff
+hi Title guifg=#be8fff
 
 " Match parenthesis
-hi MatchParen guibg=#6e7681
+hi MatchParen guibg=#656c76
 
 " Sign column
-hi SignColumn guifg=#6e7681 guibg=#0d1117
+hi SignColumn guifg=#656c76 guibg=#0d1117

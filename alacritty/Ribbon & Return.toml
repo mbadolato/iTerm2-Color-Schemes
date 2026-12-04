@@ -1,0 +1,33 @@
+# Colors (Ribbon & Return)
+
+[colors.bright]
+black = '#cbcecf'
+blue = '#b7d1ea'
+cyan = '#b4ded7'
+green = '#bddabb'
+magenta = '#e2c4e0'
+red = '#f2c1c3'
+white = '#d3d6cf'
+yellow = '#efd09e'
+
+[colors.cursor]
+cursor = '#eac17f'
+text = '#8b2635'
+
+[colors.normal]
+black = '#babfc0'
+blue = '#a0c2e3'
+cyan = '#9cd4cb'
+green = '#a8cea6'
+magenta = '#d9b2d6'
+red = '#eeaeb0'
+white = '#c5c9c0'
+yellow = '#eac17f'
+
+[colors.primary]
+background = '#8b2635'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#9c4a55'
+text = '#dedcd3'

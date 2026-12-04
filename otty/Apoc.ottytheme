@@ -1,0 +1,17 @@
+[meta]
+name = "Apoc"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#252b1b"
+palette = [
+    "#151b1b", "#d59b88", "#a5c18a", "#d7bf80",
+    "#a0bac9", "#bea4c0", "#8fc4ad", "#c5c9c0",
+    "#909393", "#dfb3a5", "#bbd0a6", "#e1ce9e",
+    "#b7cbd6", "#cebacf", "#aad2c1", "#d3d6cf",
+]
+cursor = "#a5c18a"
+cursor-text = "#252b1b"
+selection-background = "#4a4e40"
+selection-foreground = "#dedcd3"

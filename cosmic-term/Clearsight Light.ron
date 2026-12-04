@@ -1,0 +1,41 @@
+(
+    name: "Clearsight Light",
+    foreground: "#232933",
+    background: "#f2f0eb",
+    cursor: "#0465af",
+    bright_foreground: "#232933",
+    dim_foreground: "#737b87",
+
+    normal: (
+        black: "#232933",
+        red: "#a42643",
+        green: "#006f57",
+        yellow: "#876200",
+        blue: "#006eac",
+        magenta: "#613883",
+        cyan: "#006a56",
+        white: "#737b87"
+    ),
+
+    bright: (
+        black: "#737b87",
+        red: "#900a33",
+        green: "#005c48",
+        yellow: "#725200",
+        blue: "#005c91",
+        magenta: "#502771",
+        cyan: "#005746",
+        white: "#4f5661"
+    ),
+
+    dim: (
+        black: "#232933",
+        red: "#a42643",
+        green: "#006f57",
+        yellow: "#876200",
+        blue: "#006eac",
+        magenta: "#613883",
+        cyan: "#006a56",
+        white: "#737b87"
+    ),
+)

@@ -1,0 +1,18 @@
+[meta]
+name = "Holi Day"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#2a2430"
+background = "#fbf9f5"
+palette = [
+    "#ada6b1", "#d0213a", "#2e7a32", "#855800",
+    "#1a5fb4", "#c2185b", "#00756a", "#5b5560",
+    "#675f6b", "#d0213a", "#2e7a32", "#855800",
+    "#1a5fb4", "#c2185b", "#00756a", "#2a2430",
+]
+cursor = "#e0600f"
+cursor-text = "#fbf9f5"
+selection-background = "#f4d3e2"
+selection-foreground = "#2a2430"

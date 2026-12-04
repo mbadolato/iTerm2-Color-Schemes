@@ -1,0 +1,33 @@
+# Colors (One Dark Classic - Deep Light)
+
+[colors.bright]
+black = '#939cad'
+blue = '#2467ff'
+cyan = '#007bc1'
+green = '#2c9c30'
+magenta = '#a800a7'
+red = '#ea2f28'
+white = '#29354d'
+yellow = '#975b00'
+
+[colors.cursor]
+cursor = '#29354d'
+text = '#e7edf9'
+
+[colors.normal]
+black = '#c9cfdb'
+blue = '#2467ff'
+cyan = '#007bc1'
+green = '#2c9c30'
+magenta = '#a800a7'
+red = '#ea2f28'
+white = '#757d8e'
+yellow = '#975b00'
+
+[colors.primary]
+background = '#e7edf9'
+foreground = '#29354d'
+
+[colors.selection]
+background = '#c9cfdb'
+text = '#29354d'

@@ -1,0 +1,33 @@
+# Colors (Duskwater)
+
+[colors.bright]
+black = '#b3b9ba'
+blue = '#bbcce2'
+cyan = '#b1dad2'
+green = '#c8d7b6'
+magenta = '#d7c2db'
+red = '#e4bbad'
+white = '#d3d6cf'
+yellow = '#e7d1ad'
+
+[colors.cursor]
+cursor = '#e0c393'
+text = '#1d393e'
+
+[colors.normal]
+black = '#9ba3a4'
+blue = '#a6bcd9'
+cyan = '#99cec4'
+green = '#b7ca9f'
+magenta = '#caafd0'
+red = '#dca593'
+white = '#c5c9c0'
+yellow = '#e0c393'
+
+[colors.primary]
+background = '#1d393e'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#445a5c'
+text = '#dedcd3'

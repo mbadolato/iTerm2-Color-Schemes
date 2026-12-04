@@ -1,0 +1,43 @@
+!
+! Holi Day
+!
+*.foreground:  #2a2430
+*.background:  #fbf9f5
+*.cursorColor: #e0600f
+!
+! Black
+*.color0:      #ada6b1
+*.color8:      #675f6b
+!
+! Red
+*.color1:      #d0213a
+*.color9:      #d0213a
+!
+! Green
+*.color2:      #2e7a32
+*.color10:     #2e7a32
+!
+! Yellow
+*.color3:      #855800
+*.color11:     #855800
+!
+! Blue
+*.color4:      #1a5fb4
+*.color12:     #1a5fb4
+!
+! Magenta
+*.color5:      #c2185b
+*.color13:     #c2185b
+!
+! Cyan
+*.color6:      #00756a
+*.color14:     #00756a
+!
+! White
+*.color7:      #5b5560
+*.color15:     #2a2430
+!
+! Bold, Italic, Underline
+*.colorBD:     #2a2430
+!*.colorIT:
+*.colorUL:     #1a5fb4

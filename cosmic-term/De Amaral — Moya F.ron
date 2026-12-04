@@ -1,0 +1,41 @@
+(
+    name: "De Amaral — Moya F",
+    foreground: "#cad9cb",
+    background: "#001501",
+    cursor: "#47ab44",
+    bright_foreground: "#cad9cb",
+    dim_foreground: "#536753",
+
+    normal: (
+        black: "#000a00",
+        red: "#749156",
+        green: "#5ab757",
+        yellow: "#abc7a2",
+        blue: "#438c60",
+        magenta: "#899789",
+        cyan: "#8fbb97",
+        white: "#b1c4b2"
+    ),
+
+    bright: (
+        black: "#536753",
+        red: "#81a857",
+        green: "#4fd24d",
+        yellow: "#badfad",
+        blue: "#3ea56a",
+        magenta: "#9aac9b",
+        cyan: "#98d4a4",
+        white: "#e8f1e9"
+    ),
+
+    dim: (
+        black: "#000a00",
+        red: "#749156",
+        green: "#5ab757",
+        yellow: "#abc7a2",
+        blue: "#438c60",
+        magenta: "#899789",
+        cyan: "#8fbb97",
+        white: "#b1c4b2"
+    ),
+)

@@ -1,0 +1,12 @@
+# Mayflower
+[colors]
+foreground = "#f8ead5"
+background = "#173344"
+cursor_bg = "#d5ab58"
+cursor_border = "#d5ab58"
+cursor_fg = "#173344"
+selection_bg = "#58a1d5"
+selection_fg = "#173344"
+
+ansi = ["#314959","#d98468","#8cd558","#d5ab58","#58a1d5","#dd77ba","#58d5c0","#dcd4c7"]
+brights = ["#8f9ca4","#e4a995","#afe28a","#e2c48a","#8abde2","#e7a0cf","#8ae2d3","#e7e1d8"]

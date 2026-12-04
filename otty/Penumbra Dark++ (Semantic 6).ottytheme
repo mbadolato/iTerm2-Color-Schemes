@@ -1,0 +1,18 @@
+[meta]
+name = "Penumbra Dark++ (Semantic 6)"
+mode = "dark"
+author = "Neal McKee (https://github.com/nealmckee/penumbra)"
+
+[terminal]
+foreground = "#a9a9a9"
+background = "#101317"
+palette = [
+    "#07080b", "#e17782", "#62b06c", "#b4a724",
+    "#009edb", "#be7fc4", "#00a8a4", "#eee8dd",
+    "#575b62", "#e17782", "#62b06c", "#b4a724",
+    "#009edb", "#be7fc4", "#00a8a4", "#fff6e9",
+]
+cursor = "#eee8dd"
+cursor-text = "#101317"
+selection-background = "#1b1e23"
+selection-foreground = "#a9a9a9"

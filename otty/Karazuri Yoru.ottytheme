@@ -1,0 +1,18 @@
+[meta]
+name = "Karazuri Yoru"
+mode = "dark"
+author = "Rishit (https://github.com/rishitxyz)"
+
+[terminal]
+foreground = "#d2cdbf"
+background = "#161514"
+palette = [
+    "#0f0f0e", "#d9787f", "#a3b58a", "#c4ae84",
+    "#8ba4c7", "#b8a3d6", "#8fb8aa", "#b5b0a3",
+    "#a09a8f", "#e0616a", "#94ad7e", "#d9be8c",
+    "#79a8c6", "#bdb3c6", "#9ec3c2", "#d2cdbf",
+]
+cursor = "#d2cdbf"
+cursor-text = "#161514"
+selection-background = "#2b3240"
+selection-foreground = "#d2cdbf"

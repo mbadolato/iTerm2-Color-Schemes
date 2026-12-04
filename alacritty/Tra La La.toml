@@ -1,0 +1,33 @@
+# Colors (Tra La La)
+
+[colors.bright]
+black = '#181417'
+blue = '#102e5f'
+cyan = '#053e40'
+green = '#1d3e22'
+magenta = '#511e51'
+red = '#651a2c'
+white = '#372c25'
+yellow = '#552f0c'
+
+[colors.cursor]
+cursor = '#6f296f'
+text = '#ffe16b'
+
+[colors.normal]
+black = '#211b20'
+blue = '#163f82'
+cyan = '#075557'
+green = '#28552f'
+magenta = '#6f296f'
+red = '#8b243c'
+white = '#4c3c32'
+yellow = '#744110'
+
+[colors.primary]
+background = '#ffe16b'
+foreground = '#241a22'
+
+[colors.selection]
+background = '#163f82'
+text = '#fff9ee'

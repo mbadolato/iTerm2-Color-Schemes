@@ -1,0 +1,41 @@
+(
+    name: "The Adventures of Gulliver",
+    foreground: "#fff3d9",
+    background: "#165568",
+    cursor: "#e5b1e8",
+    bright_foreground: "#fff3d9",
+    dim_foreground: "#c1c2c4",
+
+    normal: (
+        black: "#1f2027",
+        red: "#f6b0b5",
+        green: "#b9db82",
+        yellow: "#f3cc7b",
+        blue: "#a8c5f4",
+        magenta: "#e5b1e8",
+        cyan: "#8bd6c8",
+        white: "#ded3c6"
+    ),
+
+    bright: (
+        black: "#c1c2c4",
+        red: "#f8c5c9",
+        green: "#cce5a4",
+        yellow: "#f6da9f",
+        blue: "#bfd5f7",
+        magenta: "#ecc6ee",
+        cyan: "#aae1d7",
+        white: "#e7dfd5"
+    ),
+
+    dim: (
+        black: "#1f2027",
+        red: "#f6b0b5",
+        green: "#b9db82",
+        yellow: "#f3cc7b",
+        blue: "#a8c5f4",
+        magenta: "#e5b1e8",
+        cyan: "#8bd6c8",
+        white: "#ded3c6"
+    ),
+)

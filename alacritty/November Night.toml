@@ -1,0 +1,33 @@
+# Colors (November Night)
+
+[colors.bright]
+black = '#cac1b8'
+blue = '#a7c6e4'
+cyan = '#8eddca'
+green = '#b6dd8e'
+magenta = '#e7b0de'
+red = '#e5b8a8'
+white = '#e7e1d8'
+yellow = '#ddc38e'
+
+[colors.cursor]
+cursor = '#cfa95e'
+text = '#101c32'
+
+[colors.normal]
+black = '#b3a79a'
+blue = '#81add9'
+cyan = '#5ecfb3'
+green = '#96cf5e'
+magenta = '#dd8ed0'
+red = '#da9983'
+white = '#dcd4c7'
+yellow = '#cfa95e'
+
+[colors.primary]
+background = '#101c32'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#81add9'
+text = '#101c32'

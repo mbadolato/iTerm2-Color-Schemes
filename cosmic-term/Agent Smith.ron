@@ -1,0 +1,41 @@
+(
+    name: "Agent Smith",
+    foreground: "#dedcd3",
+    background: "#202b22",
+    cursor: "#a8cb99",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#acb3b4",
+
+    normal: (
+        black: "#929b9c",
+        red: "#d89991",
+        green: "#a8cb99",
+        yellow: "#d1cc91",
+        blue: "#a0b9c4",
+        magenta: "#bca9ba",
+        cyan: "#93c7b1",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#acb3b4",
+        red: "#e1b1ab",
+        green: "#bdd7b1",
+        yellow: "#dcd8ab",
+        blue: "#b7cad2",
+        magenta: "#ccbecb",
+        cyan: "#add4c4",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#929b9c",
+        red: "#d89991",
+        green: "#a8cb99",
+        yellow: "#d1cc91",
+        blue: "#a0b9c4",
+        magenta: "#bca9ba",
+        cyan: "#93c7b1",
+        white: "#c5c9c0"
+    ),
+)

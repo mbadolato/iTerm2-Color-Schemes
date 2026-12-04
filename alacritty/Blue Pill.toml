@@ -1,0 +1,33 @@
+# Colors (Blue Pill)
+
+[colors.bright]
+black = '#c2c8c8'
+blue = '#a8d3f8'
+cyan = '#b1e1e2'
+green = '#c2dcc3'
+magenta = '#d7c4ec'
+red = '#f4b8bf'
+white = '#d3d6cf'
+yellow = '#eadca8'
+
+[colors.cursor]
+cursor = '#afd1b0'
+text = '#062b69'
+
+[colors.normal]
+black = '#afb6b7'
+blue = '#8dc5f6'
+cyan = '#98d7d9'
+green = '#afd1b0'
+magenta = '#cab1e6'
+red = '#f1a1ab'
+white = '#c5c9c0'
+yellow = '#e4d18c'
+
+[colors.primary]
+background = '#062b69'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#314e7e'
+text = '#dedcd3'

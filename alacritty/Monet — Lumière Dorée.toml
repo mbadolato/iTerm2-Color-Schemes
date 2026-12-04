@@ -1,0 +1,33 @@
+# Colors (Monet — Lumière Dorée)
+
+[colors.bright]
+black = '#756d86'
+blue = '#5a66c7'
+cyan = '#13808a'
+green = '#588021'
+magenta = '#9e4aa4'
+red = '#bf4213'
+white = '#fdfaf1'
+yellow = '#a26001'
+
+[colors.cursor]
+cursor = '#7c44c3'
+text = '#fbe4ad'
+
+[colors.normal]
+black = '#33244b'
+blue = '#4851b0'
+cyan = '#006b74'
+green = '#446b00'
+magenta = '#88358e'
+red = '#a23100'
+white = '#c4a968'
+yellow = '#864f02'
+
+[colors.primary]
+background = '#fbe4ad'
+foreground = '#3f2d5b'
+
+[colors.selection]
+background = '#dfbf70'
+text = '#3f2d5b'

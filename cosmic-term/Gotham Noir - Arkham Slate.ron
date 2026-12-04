@@ -1,0 +1,41 @@
+(
+    name: "Gotham Noir - Arkham Slate",
+    foreground: "#dad5c7",
+    background: "#1d1f21",
+    cursor: "#e6c15a",
+    bright_foreground: "#dad5c7",
+    dim_foreground: "#929690",
+
+    normal: (
+        black: "#1d1f21",
+        red: "#e37370",
+        green: "#88c082",
+        yellow: "#e6c15a",
+        blue: "#80b0dc",
+        magenta: "#bc9cd9",
+        cyan: "#74bfbd",
+        white: "#dad5c7"
+    ),
+
+    bright: (
+        black: "#929690",
+        red: "#ec918f",
+        green: "#a0cfa0",
+        yellow: "#eed27e",
+        blue: "#9dc3e6",
+        magenta: "#ceb4e5",
+        cyan: "#92d1cf",
+        white: "#ece7da"
+    ),
+
+    dim: (
+        black: "#1d1f21",
+        red: "#e37370",
+        green: "#88c082",
+        yellow: "#e6c15a",
+        blue: "#80b0dc",
+        magenta: "#bc9cd9",
+        cyan: "#74bfbd",
+        white: "#dad5c7"
+    ),
+)

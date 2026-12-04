@@ -1,0 +1,41 @@
+(
+    name: "One Dark Classic - Dark",
+    foreground: "#abb2bf",
+    background: "#282c34",
+    cursor: "#abb2bf",
+    bright_foreground: "#abb2bf",
+    dim_foreground: "#5c6370",
+
+    normal: (
+        black: "#181a1f",
+        red: "#e86671",
+        green: "#98c379",
+        yellow: "#e5c07b",
+        blue: "#61afef",
+        magenta: "#c678dd",
+        cyan: "#56b6c2",
+        white: "#abb2bf"
+    ),
+
+    bright: (
+        black: "#5c6370",
+        red: "#e86671",
+        green: "#98c379",
+        yellow: "#e5c07b",
+        blue: "#61afef",
+        magenta: "#c678dd",
+        cyan: "#56b6c2",
+        white: "#abb2bf"
+    ),
+
+    dim: (
+        black: "#181a1f",
+        red: "#e86671",
+        green: "#98c379",
+        yellow: "#e5c07b",
+        blue: "#61afef",
+        magenta: "#c678dd",
+        cyan: "#56b6c2",
+        white: "#abb2bf"
+    ),
+)

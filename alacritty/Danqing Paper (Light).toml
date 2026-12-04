@@ -1,0 +1,33 @@
+# Colors (Danqing Paper (Light))
+
+[colors.bright]
+black = '#58564e'
+blue = '#0f6680'
+cyan = '#0e6a62'
+green = '#4a6526'
+magenta = '#7a3f6a'
+red = '#b32d1e'
+white = '#26282a'
+yellow = '#7e5500'
+
+[colors.cursor]
+cursor = '#b32d1e'
+text = '#ece5d4'
+
+[colors.normal]
+black = '#a59c88'
+blue = '#0f6680'
+cyan = '#0e6a62'
+green = '#4a6526'
+magenta = '#7a3f6a'
+red = '#b32d1e'
+white = '#55534d'
+yellow = '#7e5500'
+
+[colors.primary]
+background = '#ece5d4'
+foreground = '#26282a'
+
+[colors.selection]
+background = '#c9dce0'
+text = '#26282a'

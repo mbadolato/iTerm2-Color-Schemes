@@ -1,0 +1,41 @@
+(
+    name: "Demuth — Welcome to Our City",
+    foreground: "#251f0f",
+    background: "#eed49f",
+    cursor: "#b54226",
+    bright_foreground: "#251f0f",
+    dim_foreground: "#6c5945",
+
+    normal: (
+        black: "#251f0f",
+        red: "#ab2913",
+        green: "#65581c",
+        yellow: "#7f5001",
+        blue: "#5d321e",
+        magenta: "#822c2b",
+        cyan: "#6c584e",
+        white: "#ae976a"
+    ),
+
+    bright: (
+        black: "#6c5945",
+        red: "#951701",
+        green: "#574803",
+        yellow: "#6b4202",
+        blue: "#5a2101",
+        magenta: "#800214",
+        cyan: "#634636",
+        white: "#ddc492"
+    ),
+
+    dim: (
+        black: "#251f0f",
+        red: "#ab2913",
+        green: "#65581c",
+        yellow: "#7f5001",
+        blue: "#5d321e",
+        magenta: "#822c2b",
+        cyan: "#6c584e",
+        white: "#ae976a"
+    ),
+)

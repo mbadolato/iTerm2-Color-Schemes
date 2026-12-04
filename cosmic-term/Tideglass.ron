@@ -1,0 +1,41 @@
+(
+    name: "Tideglass",
+    foreground: "#dce8e6",
+    background: "#101e26",
+    cursor: "#7bc5c3",
+    bright_foreground: "#dce8e6",
+    dim_foreground: "#7e969d",
+
+    normal: (
+        black: "#23343d",
+        red: "#e58e8e",
+        green: "#91c6a2",
+        yellow: "#d9bd83",
+        blue: "#91a9e8",
+        magenta: "#c4a1d9",
+        cyan: "#7bc5c3",
+        white: "#c5d4d5"
+    ),
+
+    bright: (
+        black: "#7e969d",
+        red: "#f5adaa",
+        green: "#b1ddb8",
+        yellow: "#f0d6a1",
+        blue: "#b0c3ff",
+        magenta: "#dcc0ed",
+        cyan: "#a0dfd8",
+        white: "#f0f6f2"
+    ),
+
+    dim: (
+        black: "#23343d",
+        red: "#e58e8e",
+        green: "#91c6a2",
+        yellow: "#d9bd83",
+        blue: "#91a9e8",
+        magenta: "#c4a1d9",
+        cyan: "#7bc5c3",
+        white: "#c5d4d5"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Rothko — No. 4",
+    foreground: "#ddd0d8",
+    background: "#130915",
+    cursor: "#c0789b",
+    bright_foreground: "#ddd0d8",
+    dim_foreground: "#685b6b",
+
+    normal: (
+        black: "#08030a",
+        red: "#af6f8e",
+        green: "#af96a3",
+        yellow: "#ccb7be",
+        blue: "#85749a",
+        magenta: "#ae82a3",
+        cyan: "#b3aaba",
+        white: "#c9b8c2"
+    ),
+
+    bright: (
+        black: "#685b6b",
+        red: "#cf7aa4",
+        green: "#c9a7b9",
+        yellow: "#e5cad3",
+        blue: "#9b84b7",
+        magenta: "#ca90bd",
+        cyan: "#c9bdd3",
+        white: "#f4ecf1"
+    ),
+
+    dim: (
+        black: "#08030a",
+        red: "#af6f8e",
+        green: "#af96a3",
+        yellow: "#ccb7be",
+        blue: "#85749a",
+        magenta: "#ae82a3",
+        cyan: "#b3aaba",
+        white: "#c9b8c2"
+    ),
+)

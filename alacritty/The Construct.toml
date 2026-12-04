@@ -1,0 +1,33 @@
+# Colors (The Construct)
+
+[colors.bright]
+black = '#313434'
+blue = '#2b405a'
+cyan = '#1b4447'
+green = '#294432'
+magenta = '#4f364e'
+red = '#6e2228'
+white = '#403d3a'
+yellow = '#52391e'
+
+[colors.cursor]
+cursor = '#365942'
+text = '#f5f6ee'
+
+[colors.normal]
+black = '#414444'
+blue = '#385476'
+cyan = '#235a5d'
+green = '#365942'
+magenta = '#684767'
+red = '#912d34'
+white = '#54504c'
+yellow = '#6c4b27'
+
+[colors.primary]
+background = '#f5f6ee'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#385476'
+text = '#ffffff'

@@ -1,0 +1,33 @@
+# Colors (Gotham Noir - Year One)
+
+[colors.bright]
+black = '#878d96'
+blue = '#93c2f2'
+cyan = '#84d6de'
+green = '#7ed8a9'
+magenta = '#c8aef0'
+red = '#f28b94'
+white = '#eceae4'
+yellow = '#f7d96d'
+
+[colors.cursor]
+cursor = '#f0c946'
+text = '#111316'
+
+[colors.normal]
+black = '#15171a'
+blue = '#74aeeb'
+cyan = '#68c5ce'
+green = '#63c794'
+magenta = '#b695e8'
+red = '#e86a74'
+white = '#d8d6cf'
+yellow = '#f0c946'
+
+[colors.primary]
+background = '#15171a'
+foreground = '#d8d6cf'
+
+[colors.selection]
+background = '#323a46'
+text = '#eceae4'

@@ -1,0 +1,41 @@
+(
+    name: "Peru Puka (Dark)",
+    foreground: "#f8ece0",
+    background: "#720041",
+    cursor: "#97ed9a",
+    bright_foreground: "#f8ece0",
+    dim_foreground: "#d8a8b9",
+
+    normal: (
+        black: "#a0667d",
+        red: "#ff9e96",
+        green: "#97ed9a",
+        yellow: "#f4e382",
+        blue: "#92c9ff",
+        magenta: "#e8b6f3",
+        cyan: "#7ae6e5",
+        white: "#e9d0d8"
+    ),
+
+    bright: (
+        black: "#d8a8b9",
+        red: "#ff9e96",
+        green: "#97ed9a",
+        yellow: "#f4e382",
+        blue: "#92c9ff",
+        magenta: "#e8b6f3",
+        cyan: "#7ae6e5",
+        white: "#f8ece0"
+    ),
+
+    dim: (
+        black: "#a0667d",
+        red: "#ff9e96",
+        green: "#97ed9a",
+        yellow: "#f4e382",
+        blue: "#92c9ff",
+        magenta: "#e8b6f3",
+        cyan: "#7ae6e5",
+        white: "#e9d0d8"
+    ),
+)

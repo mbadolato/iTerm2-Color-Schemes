@@ -1,0 +1,17 @@
+[meta]
+name = "Riley — Nataraja"
+mode = "dark"
+
+[terminal]
+foreground = "#efe4c7"
+background = "#04160e"
+palette = [
+    "#163b2c", "#ea6b5e", "#72ab42", "#c78b09",
+    "#8a8fe1", "#cd76b0", "#599fd8", "#efe4c7",
+    "#476d5c", "#ffa47a", "#bbc949", "#e1b75c",
+    "#b1b7fd", "#eea1d3", "#9bc1f1", "#fdf5df",
+]
+cursor = "#d49824"
+cursor-text = "#04160e"
+selection-background = "#2f3058"
+selection-foreground = "#efe4c7"

@@ -1,0 +1,33 @@
+# Colors (Las Posadas Lanterns)
+
+[colors.bright]
+black = '#bec4c4'
+blue = '#bbd1e8'
+cyan = '#b4d9d5'
+green = '#c1d6b8'
+magenta = '#d9bede'
+red = '#e6b7ae'
+white = '#d3d6cf'
+yellow = '#eed7a5'
+
+[colors.cursor]
+cursor = '#e9ca88'
+text = '#63342a'
+
+[colors.normal]
+black = '#aab1b1'
+blue = '#a6c3e1'
+cyan = '#9ccdc8'
+green = '#aec9a1'
+magenta = '#cdaad3'
+red = '#dea094'
+white = '#c5c9c0'
+yellow = '#e9ca88'
+
+[colors.primary]
+background = '#63342a'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#7c564c'
+text = '#dedcd3'

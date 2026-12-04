@@ -1,0 +1,24 @@
+tags = ["dark"]
+
+[theme.colors]
+background = "#2d211b"
+foreground = "#f8ead5"
+bright-foreground = "#e7e1d8"
+
+[theme.colors.palette]
+0 = "#443934"
+1 = "#c97864"
+2 = "#a7c964"
+3 = "#c9a764"
+4 = "#649fc9"
+5 = "#cc6da4"
+6 = "#64c9b0"
+7 = "#dcd4c7"
+8 = "#928b88"
+9 = "#d9a193"
+10 = "#c1d993"
+11 = "#d9c193"
+12 = "#93bcd9"
+13 = "#db99bf"
+14 = "#93d9c8"
+15 = "#e7e1d8"

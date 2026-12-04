@@ -1,0 +1,43 @@
+!
+! Mistletoe Mode
+!
+*.foreground:  #34383a
+*.background:  #dde7d1
+*.cursorColor: #6e4c20
+!
+! Black
+*.color0:      #414444
+*.color8:      #313434
+!
+! Red
+*.color1:      #7a3237
+*.color9:      #5d262a
+!
+! Green
+*.color2:      #3e623c
+*.color10:     #2f4a2e
+!
+! Yellow
+*.color3:      #6e4c20
+*.color11:     #543a18
+!
+! Blue
+*.color4:      #2f5178
+*.color12:     #243e5b
+!
+! Magenta
+*.color5:      #6a466d
+*.color13:     #513553
+!
+! Cyan
+*.color6:      #26656b
+*.color14:     #1d4d51
+!
+! White
+*.color7:      #54504c
+*.color15:     #403d3a
+!
+! Bold, Italic, Underline
+*.colorBD:     #403d3a
+!*.colorIT:
+!*.colorUL:

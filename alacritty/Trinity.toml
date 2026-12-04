@@ -1,0 +1,33 @@
+# Colors (Trinity)
+
+[colors.bright]
+black = '#b1b8b8'
+blue = '#b2ceea'
+cyan = '#a2e5dc'
+green = '#b4dfce'
+magenta = '#c9c1e1'
+red = '#eeb1bb'
+white = '#d3d6cf'
+yellow = '#dbe4b8'
+
+[colors.cursor]
+cursor = '#9cd5be'
+text = '#0b1116'
+
+[colors.normal]
+black = '#98a1a2'
+blue = '#9abee4'
+cyan = '#85ddd1'
+green = '#9cd5be'
+magenta = '#b8add8'
+red = '#e899a6'
+white = '#c5c9c0'
+yellow = '#d0dba2'
+
+[colors.primary]
+background = '#0b1116'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#353a3c'
+text = '#dedcd3'

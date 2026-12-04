@@ -1,0 +1,33 @@
+# Colors (Punjab Phulkari (Dark))
+
+[colors.bright]
+black = '#9d8e86'
+blue = '#7fa8f5'
+cyan = '#4fd0c8'
+green = '#9ed46a'
+magenta = '#f08ac8'
+red = '#ff7a72'
+white = '#f4ebdd'
+yellow = '#f7c548'
+
+[colors.cursor]
+cursor = '#f7c548'
+text = '#241612'
+
+[colors.normal]
+black = '#64554e'
+blue = '#7fa8f5'
+cyan = '#4fd0c8'
+green = '#9ed46a'
+magenta = '#f08ac8'
+red = '#ff7a72'
+white = '#bbb0a8'
+yellow = '#f7c548'
+
+[colors.primary]
+background = '#241612'
+foreground = '#f4ebdd'
+
+[colors.selection]
+background = '#4a3324'
+text = '#f4ebdd'

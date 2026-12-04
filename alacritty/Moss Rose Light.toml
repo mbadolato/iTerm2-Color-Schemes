@@ -1,0 +1,33 @@
+# Colors (Moss Rose Light)
+
+[colors.bright]
+black = '#748374'
+blue = '#2d6198'
+cyan = '#3d808c'
+green = '#1e754f'
+magenta = '#725d99'
+red = '#ae3c36'
+white = '#acaba6'
+yellow = '#946a2b'
+
+[colors.cursor]
+cursor = '#1c6b48'
+text = '#ffffff'
+
+[colors.normal]
+black = '#393a34'
+blue = '#2d6198'
+cyan = '#3d808c'
+green = '#1e754f'
+magenta = '#725d99'
+red = '#ae3c36'
+white = '#706f68'
+yellow = '#946a2b'
+
+[colors.primary]
+background = '#ffffff'
+foreground = '#393a34'
+
+[colors.selection]
+background = '#dbe7e2'
+text = '#393a34'

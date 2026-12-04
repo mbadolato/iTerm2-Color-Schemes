@@ -1,0 +1,17 @@
+[meta]
+name = "Rothko — Four Darks in Red"
+mode = "dark"
+
+[terminal]
+foreground = "#e1d0cb"
+background = "#34120f"
+palette = [
+    "#240b08", "#e15a50", "#a79d91", "#e8af96",
+    "#a77971", "#c8787b", "#cca2a0", "#cdb9b1",
+    "#836560", "#ff685d", "#beb1a2", "#ffc3a9",
+    "#c5887d", "#ec8287", "#eab3b0", "#f6ece8",
+]
+cursor = "#f0574e"
+cursor-text = "#34120f"
+selection-background = "#622c26"
+selection-foreground = "#e1d0cb"

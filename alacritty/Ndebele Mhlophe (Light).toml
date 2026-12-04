@@ -1,0 +1,33 @@
+# Colors (Ndebele Mhlophe (Light))
+
+[colors.bright]
+black = '#5f5d57'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#46453f'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#b42a1e'
+text = '#f4f2ec'
+
+[colors.normal]
+black = '#a9a7a0'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#5e5c56'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f4f2ec'
+foreground = '#46453f'
+
+[colors.selection]
+background = '#cfdff0'
+text = '#46453f'

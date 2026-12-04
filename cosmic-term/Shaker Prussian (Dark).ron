@@ -1,0 +1,41 @@
+(
+    name: "Shaker Prussian (Dark)",
+    foreground: "#b8bec2",
+    background: "#0f1c28",
+    cursor: "#eeeae0",
+    bright_foreground: "#b8bec2",
+    dim_foreground: "#909aa2",
+
+    normal: (
+        black: "#4e5c68",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#98a2aa"
+    ),
+
+    bright: (
+        black: "#909aa2",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#b8bec2"
+    ),
+
+    dim: (
+        black: "#4e5c68",
+        red: "#f07e6e",
+        green: "#8cc878",
+        yellow: "#eecc5a",
+        blue: "#82aef0",
+        magenta: "#de8ad0",
+        cyan: "#6cccd0",
+        white: "#98a2aa"
+    ),
+)

@@ -1,0 +1,12 @@
+# Eight Bright Nights
+[colors]
+foreground = "#dedcd3"
+background = "#152b56"
+cursor_bg = "#f0d08a"
+cursor_border = "#f0d08a"
+cursor_fg = "#152b56"
+selection_bg = "#3d4e6f"
+selection_fg = "#dedcd3"
+
+ansi = ["#b5bcbc","#e2aea7","#b7cca4","#f0d08a","#a8c7ef","#c5b3df","#a2d4da","#c5c9c0"]
+brights = ["#c7cccc","#e9c1bc","#c8d8ba","#f4dba6","#bdd4f3","#d3c5e7","#b8dee3","#d3d6cf"]

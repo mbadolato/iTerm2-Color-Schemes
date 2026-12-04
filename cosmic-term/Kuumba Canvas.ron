@@ -1,0 +1,41 @@
+(
+    name: "Kuumba Canvas",
+    foreground: "#34383a",
+    background: "#ecd5ba",
+    cursor: "#7b5524",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#993e45",
+        green: "#3e623c",
+        yellow: "#7b5524",
+        blue: "#365c89",
+        magenta: "#774e7b",
+        cyan: "#26656b",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#742f34",
+        green: "#2f4a2e",
+        yellow: "#5d411b",
+        blue: "#294668",
+        magenta: "#5a3b5d",
+        cyan: "#1d4d51",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#993e45",
+        green: "#3e623c",
+        yellow: "#7b5524",
+        blue: "#365c89",
+        magenta: "#774e7b",
+        cyan: "#26656b",
+        white: "#54504c"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (De Amaral — Nébula 8)
+
+[colors.bright]
+black = '#516365'
+blue = '#009ad0'
+cyan = '#31dbe4'
+green = '#5dce7b'
+magenta = '#86b1a1'
+red = '#9d9b8d'
+white = '#e6f1ef'
+yellow = '#cbdf78'
+
+[colors.cursor]
+cursor = '#00a6ad'
+text = '#020f11'
+
+[colors.normal]
+black = '#000607'
+blue = '#1d85b0'
+cyan = '#53c1c7'
+green = '#63b376'
+magenta = '#7a9b8e'
+red = '#88877c'
+white = '#adc4be'
+yellow = '#b8c77c'
+
+[colors.primary]
+background = '#020f11'
+foreground = '#c7d9d5'
+
+[colors.selection]
+background = '#023135'
+text = '#c7d9d5'

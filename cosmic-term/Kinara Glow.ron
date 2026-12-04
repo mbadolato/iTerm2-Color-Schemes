@@ -1,0 +1,41 @@
+(
+    name: "Kinara Glow",
+    foreground: "#dedcd3",
+    background: "#4b201f",
+    cursor: "#e5c275",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#acb3b4",
+
+    normal: (
+        black: "#929b9c",
+        red: "#e69a8b",
+        green: "#a9d29f",
+        yellow: "#e5c275",
+        blue: "#9cbedd",
+        magenta: "#cea2cb",
+        cyan: "#91cbc1",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#acb3b4",
+        red: "#ecb2a7",
+        green: "#beddb6",
+        yellow: "#ebd196",
+        blue: "#b4cee5",
+        magenta: "#dab8d7",
+        cyan: "#abd7d0",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#929b9c",
+        red: "#e69a8b",
+        green: "#a9d29f",
+        yellow: "#e5c275",
+        blue: "#9cbedd",
+        magenta: "#cea2cb",
+        cyan: "#91cbc1",
+        white: "#c5c9c0"
+    ),
+)

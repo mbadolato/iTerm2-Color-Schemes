@@ -1,0 +1,17 @@
+[meta]
+name = "Green Bean Casserole"
+mode = "dark"
+
+[terminal]
+foreground = "#f8ead5"
+background = "#193a32"
+palette = [
+    "#ab9e90", "#d2937f", "#93cf74", "#cdad6e",
+    "#7ea1d2", "#d484c6", "#6bcbb3", "#dcd4c7",
+    "#c4bbb1", "#e0b3a5", "#b3dd9e", "#dcc69a",
+    "#a5bde0", "#e1a9d7", "#97dbca", "#e7e1d8",
+]
+cursor = "#cdad6e"
+cursor-text = "#193a32"
+selection-background = "#7ea1d2"
+selection-foreground = "#193a32"

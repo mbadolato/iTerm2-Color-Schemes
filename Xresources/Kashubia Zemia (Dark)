@@ -1,0 +1,43 @@
+!
+! Kashubia Zemia (Dark)
+!
+*.foreground:  #eee8dc
+*.background:  #1c1814
+*.cursorColor: #959fff
+!
+! Black
+*.color0:      #625a50
+*.color8:      #9a9184
+!
+! Red
+*.color1:      #f07e70
+*.color9:      #f07e70
+!
+! Green
+*.color2:      #95d27e
+*.color10:     #95d27e
+!
+! Yellow
+*.color3:      #e6c35c
+*.color11:     #e6c35c
+!
+! Blue
+*.color4:      #7fb0f5
+*.color12:     #7fb0f5
+!
+! Magenta
+*.color5:      #d795d8
+*.color13:     #d795d8
+!
+! Cyan
+*.color6:      #6dcfd8
+*.color14:     #6dcfd8
+!
+! White
+*.color7:      #b8b0a4
+*.color15:     #eee8dc
+!
+! Bold, Italic, Underline
+*.colorBD:     #eee8dc
+!*.colorIT:
+*.colorUL:     #7fb6f0

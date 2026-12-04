@@ -258,6 +258,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/13th-floor.png)
 
+### 1K Confetti
+
+![Screenshot](/screenshots/1k-confetti.png)
+
 ### 3024 Night
 
 ![Screenshot](/screenshots/3024-night.png)
@@ -314,9 +318,21 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/agave-dusk.png)
 
+### Agent Smith
+
+![Screenshot](/screenshots/agent-smith.png)
+
+### Ainu Kaparamip (Dark)
+
+![Screenshot](/screenshots/ainu-kaparamip-dark.png)
+
 ### Aizen Dark
 
 ![Screenshot](/screenshots/aizen-dark.png)
+
+### Aizome Kachi (Dark)
+
+![Screenshot](/screenshots/aizome-kachi-dark.png)
 
 ### Alien Blood
 
@@ -349,6 +365,10 @@ The screenshots are categorized.
 ### Andromeda
 
 ![Screenshot](/screenshots/andromeda.png)
+
+### Apoc
+
+![Screenshot](/screenshots/apoc.png)
 
 ### Apple Classic
 
@@ -386,6 +406,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/atlas-ragnarok.png)
 
+### Atom Ant
+
+![Screenshot](/screenshots/atom-ant.png)
+
 ### Atom One Dark
 
 ![Screenshot](/screenshots/atom-one-dark.png)
@@ -405,6 +429,10 @@ The screenshots are categorized.
 ### Aurora Drift
 
 ![Screenshot](/screenshots/aurora-drift.png)
+
+### Aurora Pause
+
+![Screenshot](/screenshots/aurora-pause.png)
 
 ### Aurora
 
@@ -433,6 +461,14 @@ The screenshots are categorized.
 ### Banana Blueberry
 
 ![Screenshot](/screenshots/banana-blueberry.png)
+
+### Banana Buggies
+
+![Screenshot](/screenshots/banana-buggies.png)
+
+### Banana Vac
+
+![Screenshot](/screenshots/banana-vac.png)
 
 ### Barbenheimer Bunker
 
@@ -465,6 +501,10 @@ The screenshots are categorized.
 ### Belfry
 
 ![Screenshot](/screenshots/belfry.png)
+
+### Bengal Baluchari (Dark)
+
+![Screenshot](/screenshots/bengal-baluchari-dark.png)
 
 ### Birds Of Paradise
 
@@ -526,6 +566,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/black-metal.png)
 
+### Blade Runner
+
+![Screenshot](/screenshots/blade-runner.png)
+
 ### Blazer
 
 ![Screenshot](/screenshots/blazer.png)
@@ -542,9 +586,17 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/blue-dolphin.png)
 
+### Blue Hour Desk
+
+![Screenshot](/screenshots/blue-hour-desk.png)
+
 ### Blue Matrix
 
 ![Screenshot](/screenshots/blue-matrix.png)
+
+### Blue Pill
+
+![Screenshot](/screenshots/blue-pill.png)
 
 ### Blue Ribbon Turkey
 
@@ -553,6 +605,10 @@ The screenshots are categorized.
 ### Bluloco Dark
 
 ![Screenshot](/screenshots/bluloco-dark.png)
+
+### Bobby B
+
+![Screenshot](/screenshots/bobby-b.png)
 
 ### Borland
 
@@ -609,6 +665,14 @@ The screenshots are categorized.
 ### Callie
 
 ![Screenshot](/screenshots/callie.png)
+
+### Campfire
+
+![Screenshot](/screenshots/campfire.png)
+
+### Candle in the Window
+
+![Screenshot](/screenshots/candle-in-the-window.png)
 
 ### Candlelight
 
@@ -698,6 +762,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/clear-dark.png)
 
+### Clearsight Soft
+
+![Screenshot](/screenshots/clearsight-soft.png)
+
+### Clearsight
+
+![Screenshot](/screenshots/clearsight.png)
+
 ### Clockwork Gold
 
 ![Screenshot](/screenshots/clockwork-gold.png)
@@ -705,6 +777,10 @@ The screenshots are categorized.
 ### Clu
 
 ![Screenshot](/screenshots/clu.png)
+
+### Coal in the Console
+
+![Screenshot](/screenshots/coal-in-the-console.png)
 
 ### Cobalt Foundry
 
@@ -737,6 +813,38 @@ The screenshots are categorized.
 ### Code 2026 Dark
 
 ![Screenshot](/screenshots/code-2026-dark.png)
+
+### Comma Club
+
+![Screenshot](/screenshots/comma-club.png)
+
+### Condo — Dancing to Miles
+
+![Screenshot](/screenshots/condo----dancing-to-miles.png)
+
+### Condo — Green and Purple Head
+
+![Screenshot](/screenshots/condo----green-and-purple-head.png)
+
+### Condo — Lost at Sea
+
+![Screenshot](/screenshots/condo----lost-at-sea.png)
+
+### Condo — Nude 33
+
+![Screenshot](/screenshots/condo----nude-33.png)
+
+### Condo — The Fallen Butler
+
+![Screenshot](/screenshots/condo----the-fallen-butler.png)
+
+### Condo — Untitled 1983
+
+![Screenshot](/screenshots/condo----untitled-1983.png)
+
+### Confetti Countdown
+
+![Screenshot](/screenshots/confetti-countdown.png)
 
 ### Cool Night
 
@@ -806,9 +914,21 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/cyberpunk.png)
 
+### Cypher
+
+![Screenshot](/screenshots/cypher.png)
+
 ### Dalton Dark
 
 ![Screenshot](/screenshots/dalton-dark.png)
+
+### Danger Island
+
+![Screenshot](/screenshots/danger-island.png)
+
+### Danqing Ink (Dark)
+
+![Screenshot](/screenshots/danqing-ink-dark.png)
 
 ### Dark 2026
 
@@ -842,6 +962,30 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/datum-dark.png)
 
+### De Amaral — Alquimia Plata
+
+![Screenshot](/screenshots/de-amaral----alquimia-plata.png)
+
+### De Amaral — Cenit 2
+
+![Screenshot](/screenshots/de-amaral----cenit-2.png)
+
+### De Amaral — Lienzo B
+
+![Screenshot](/screenshots/de-amaral----lienzo-b.png)
+
+### De Amaral — Moya F
+
+![Screenshot](/screenshots/de-amaral----moya-f.png)
+
+### De Amaral — Nébula 8
+
+![Screenshot](/screenshots/de-amaral----nebula-8.png)
+
+### De Amaral — Pirámide D
+
+![Screenshot](/screenshots/de-amaral----piramide-d.png)
+
 ### Dead Letter Office
 
 ![Screenshot](/screenshots/dead-letter-office.png)
@@ -854,9 +998,17 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/deep-in-purple.png)
 
+### Deep Orchard
+
+![Screenshot](/screenshots/deep-orchard.png)
+
 ### Deep
 
 ![Screenshot](/screenshots/deep.png)
+
+### Demuth — Calla Lilies
+
+![Screenshot](/screenshots/demuth----calla-lilies.png)
 
 ### Desert Bloom
 
@@ -898,6 +1050,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/dimmed-monokai.png)
 
+### Disco Diff
+
+![Screenshot](/screenshots/disco-diff.png)
+
 ### Django Reborn Again
 
 ![Screenshot](/screenshots/django-reborn-again.png)
@@ -909,6 +1065,10 @@ The screenshots are categorized.
 ### Django
 
 ![Screenshot](/screenshots/django.png)
+
+### Dogbody
+
+![Screenshot](/screenshots/dogbody.png)
 
 ### Dogxi Misty
 
@@ -930,6 +1090,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/dot-gov.png)
 
+### Dozer
+
+![Screenshot](/screenshots/dozer.png)
+
 ### Dracula+ High Contrast
 
 ![Screenshot](/screenshots/dracula-high-contrast.png)
@@ -945,6 +1109,10 @@ The screenshots are categorized.
 ### Dream Onward
 
 ![Screenshot](/screenshots/dream-onward.png)
+
+### Dreidel Spin
+
+![Screenshot](/screenshots/dreidel-spin.png)
 
 ### Driftwood
 
@@ -962,6 +1130,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/duskfox.png)
 
+### Duskwater
+
+![Screenshot](/screenshots/duskwater.png)
+
 ### Earthsong
 
 ![Screenshot](/screenshots/earthsong.png)
@@ -973,6 +1145,14 @@ The screenshots are categorized.
 ### Ectoplasm
 
 ![Screenshot](/screenshots/ectoplasm.png)
+
+### Edo Cha (Dark)
+
+![Screenshot](/screenshots/edo-cha-dark.png)
+
+### Eight Bright Nights
+
+![Screenshot](/screenshots/eight-bright-nights.png)
 
 ### Eight Hundred
 
@@ -1054,6 +1234,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/everforest-dark-soft.png)
 
+### Evergreen Escape
+
+![Screenshot](/screenshots/evergreen-escape.png)
+
 ### Evergreen
 
 ![Screenshot](/screenshots/evergreen.png)
@@ -1081,6 +1265,10 @@ The screenshots are categorized.
 ### Farmhouse Dark
 
 ![Screenshot](/screenshots/farmhouse-dark.png)
+
+### Festival of Bytes
+
+![Screenshot](/screenshots/festival-of-bytes.png)
 
 ### Fideloper
 
@@ -1162,9 +1350,17 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/ghostty-default-style-dark.png)
 
+### Gift Wrap Party
+
+![Screenshot](/screenshots/gift-wrap-party.png)
+
 ### Gilded-Forest-Dark
 
 ![Screenshot](/screenshots/gilded-forest-dark.png)
+
+### Gingerbread Debugger
+
+![Screenshot](/screenshots/gingerbread-debugger.png)
 
 ### GitHub Dark Colorblind
 
@@ -1206,6 +1402,26 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/gleam.png)
 
+### Gotham Noir - Arkham Slate
+
+![Screenshot](/screenshots/gotham-noir---arkham-slate.png)
+
+### Gotham Noir - Batcomputer
+
+![Screenshot](/screenshots/gotham-noir---batcomputer.png)
+
+### Gotham Noir - Vengeance
+
+![Screenshot](/screenshots/gotham-noir---vengeance.png)
+
+### Gotham Noir - Year One
+
+![Screenshot](/screenshots/gotham-noir---year-one.png)
+
+### Grand Terminal
+
+![Screenshot](/screenshots/grand-terminal.png)
+
 ### Grape
 
 ![Screenshot](/screenshots/grape.png)
@@ -1225,6 +1441,10 @@ The screenshots are categorized.
 ### Gravy
 
 ![Screenshot](/screenshots/gravy.png)
+
+### Great Hall
+
+![Screenshot](/screenshots/great-hall.png)
 
 ### Green Bean Casserole
 
@@ -1274,6 +1494,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/guezwhoz.png)
 
+### Gujarat Navratri (Dark)
+
+![Screenshot](/screenshots/gujarat-navratri-dark.png)
+
 ### Hacktober
 
 ![Screenshot](/screenshots/hacktober.png)
@@ -1281,6 +1505,10 @@ The screenshots are categorized.
 ### Hadal Bloom
 
 ![Screenshot](/screenshots/hadal-bloom.png)
+
+### Happy New Year
+
+![Screenshot](/screenshots/happy-new-year.png)
 
 ### Hardcore
 
@@ -1318,6 +1546,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/hax0r-r3d.png)
 
+### Hearthside Pages
+
+![Screenshot](/screenshots/hearthside-pages.png)
+
 ### Heeler
 
 ![Screenshot](/screenshots/heeler.png)
@@ -1342,6 +1574,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/hivacruz.png)
 
+### Hmong Batik (Dark)
+
+![Screenshot](/screenshots/hmong-batik-dark.png)
+
 ### HN After Dark
 
 ![Screenshot](/screenshots/hn-after-dark.png)
@@ -1349,6 +1585,10 @@ The screenshots are categorized.
 ### Hocus Pocus
 
 ![Screenshot](/screenshots/hocus-pocus.png)
+
+### Holi Night
+
+![Screenshot](/screenshots/holi-night.png)
 
 ### Homebrew
 
@@ -1417,6 +1657,10 @@ The screenshots are categorized.
 ### iglass Dark
 
 ![Screenshot](/screenshots/iglass-dark.png)
+
+### Inkstone
+
+![Screenshot](/screenshots/inkstone.png)
 
 ### IR Black
 
@@ -1494,6 +1738,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/jute-espresso.png)
 
+### Kalaallisuut Qernertoq (Dark)
+
+![Screenshot](/screenshots/kalaallisuut-qernertoq-dark.png)
+
+### Kalamkari Indigo (Dark)
+
+![Screenshot](/screenshots/kalamkari-indigo-dark.png)
+
 ### Kanagawa Dragon
 
 ![Screenshot](/screenshots/kanagawa-dragon.png)
@@ -1522,6 +1774,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/karasu-night.png)
 
+### Karazuri Umi
+
+![Screenshot](/screenshots/karazuri-umi.png)
+
+### Karazuri Yoru
+
+![Screenshot](/screenshots/karazuri-yoru.png)
+
 ### Karma Dark Dimmed
 
 ![Screenshot](/screenshots/karma-dark-dimmed.png)
@@ -1538,6 +1798,18 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/kashmir-nights.png)
 
+### Kashubia Zemia (Dark)
+
+![Screenshot](/screenshots/kashubia-zemia-dark.png)
+
+### Kente Cadence
+
+![Screenshot](/screenshots/kente-cadence.png)
+
+### Kerala Backwaters (Dark)
+
+![Screenshot](/screenshots/kerala-backwaters-dark.png)
+
 ### Keys Ocean Sunset HC
 
 ![Screenshot](/screenshots/keys-ocean-sunset-hc.png)
@@ -1549,6 +1821,10 @@ The screenshots are categorized.
 ### Kibble
 
 ![Screenshot](/screenshots/kibble.png)
+
+### Kinara Glow
+
+![Screenshot](/screenshots/kinara-glow.png)
 
 ### Kitty Default
 
@@ -1574,6 +1850,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/konsolas.png)
 
+### Kujichagulia
+
+![Screenshot](/screenshots/kujichagulia.png)
+
 ### Kurokula
 
 ![Screenshot](/screenshots/kurokula.png)
@@ -1586,6 +1866,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/lab-fox.png)
 
+### Las Posadas Lanterns
+
+![Screenshot](/screenshots/las-posadas-lanterns.png)
+
 ### Laser
 
 ![Screenshot](/screenshots/laser.png)
@@ -1594,9 +1878,17 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/last-broadcast.png)
 
+### Last Save of the Year
+
+![Screenshot](/screenshots/last-save-of-the-year.png)
+
 ### Later This Evening
 
 ![Screenshot](/screenshots/later-this-evening.png)
+
+### Laughing Loon
+
+![Screenshot](/screenshots/laughing-loon.png)
 
 ### Lavandula
 
@@ -1629,6 +1921,10 @@ The screenshots are categorized.
 ### London Soho Night
 
 ![Screenshot](/screenshots/london-soho-night.png)
+
+### Longest Night
+
+![Screenshot](/screenshots/longest-night.png)
 
 ### Lovelace
 
@@ -1710,6 +2006,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/maple-jute.png)
 
+### Maramureș Zadie (Dark)
+
+![Screenshot](/screenshots/maramures-zadie-dark.png)
+
 ### Mariana
 
 ![Screenshot](/screenshots/mariana.png)
@@ -1741,6 +2041,10 @@ The screenshots are categorized.
 ### Matte Black
 
 ![Screenshot](/screenshots/matte-black.png)
+
+### Maya Corte (Dark)
+
+![Screenshot](/screenshots/maya-corte-dark.png)
 
 ### Mayflower
 
@@ -1786,9 +2090,17 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/miasma.png)
 
+### Micro Ventures
+
+![Screenshot](/screenshots/micro-ventures.png)
+
 ### Midnight Arcade
 
 ![Screenshot](/screenshots/midnight-arcade.png)
+
+### Midnight Commit
+
+![Screenshot](/screenshots/midnight-commit.png)
 
 ### Midnight In Mojave
 
@@ -1801,6 +2113,10 @@ The screenshots are categorized.
 ### Midnight Tundra
 
 ![Screenshot](/screenshots/midnight-tundra.png)
+
+### Midwinter Moss
+
+![Screenshot](/screenshots/midwinter-moss.png)
 
 ### Mindcrime
 
@@ -1845,6 +2161,26 @@ The screenshots are categorized.
 ### Mona Lisa
 
 ![Screenshot](/screenshots/mona-lisa.png)
+
+### Monet — Brume
+
+![Screenshot](/screenshots/monet----brume.png)
+
+### Monet — Crépuscule
+
+![Screenshot](/screenshots/monet----crepuscule.png)
+
+### Monet — Effet du Matin
+
+![Screenshot](/screenshots/monet----effet-du-matin.png)
+
+### Monet — Nymphéas
+
+![Screenshot](/screenshots/monet----nympheas.png)
+
+### Monet — Soleil Couchant
+
+![Screenshot](/screenshots/monet----soleil-couchant.png)
 
 ### Monokai Classic
 
@@ -1902,17 +2238,49 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/moonfly.png)
 
+### Morocco Majorelle (Dark)
+
+![Screenshot](/screenshots/morocco-majorelle-dark.png)
+
+### Morocco Marrakech (Dark)
+
+![Screenshot](/screenshots/morocco-marrakech-dark.png)
+
+### Morocco Zellige (Dark)
+
+![Screenshot](/screenshots/morocco-zellige-dark.png)
+
+### Morpheus
+
+![Screenshot](/screenshots/morpheus.png)
+
 ### Moss & Ember
 
 ![Screenshot](/screenshots/moss--ember.png)
+
+### Moss Rose
+
+![Screenshot](/screenshots/moss-rose.png)
 
 ### Motel Vacancy
 
 ![Screenshot](/screenshots/motel-vacancy.png)
 
+### Mouse
+
+![Screenshot](/screenshots/mouse.png)
+
 ### Moving Signals
 
 ![Screenshot](/screenshots/moving-signals.png)
+
+### Mudhif Qir (Dark)
+
+![Screenshot](/screenshots/mudhif-qir-dark.png)
+
+### Mughal Night
+
+![Screenshot](/screenshots/mughal-night.png)
 
 ### N0Tch2K
 
@@ -1922,9 +2290,21 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/nachtschicht.png)
 
+### Ndebele Nzima (Dark)
+
+![Screenshot](/screenshots/ndebele-nzima-dark.png)
+
+### Nebuchadnezzar
+
+![Screenshot](/screenshots/nebuchadnezzar.png)
+
 ### Nebula Drift
 
 ![Screenshot](/screenshots/nebula-drift.png)
+
+### Neo
+
+![Screenshot](/screenshots/neo.png)
 
 ### Neobones Dark
 
@@ -1970,6 +2350,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/neutron.png)
 
+### Nia by Night
+
+![Screenshot](/screenshots/nia-by-night.png)
+
 ### Night Lion V1
 
 ![Screenshot](/screenshots/night-lion-v1.png)
@@ -1993,6 +2377,10 @@ The screenshots are categorized.
 ### Nightfox
 
 ![Screenshot](/screenshots/nightfox.png)
+
+### Nightjar
+
+![Screenshot](/screenshots/nightjar.png)
 
 ### Niji
 
@@ -2102,6 +2490,30 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/ollie.png)
 
+### One Dark Classic - Cool
+
+![Screenshot](/screenshots/one-dark-classic---cool.png)
+
+### One Dark Classic - Dark
+
+![Screenshot](/screenshots/one-dark-classic---dark.png)
+
+### One Dark Classic - Darker
+
+![Screenshot](/screenshots/one-dark-classic---darker.png)
+
+### One Dark Classic - Deep
+
+![Screenshot](/screenshots/one-dark-classic---deep.png)
+
+### One Dark Classic - Warm
+
+![Screenshot](/screenshots/one-dark-classic---warm.png)
+
+### One Dark Classic - Warmer
+
+![Screenshot](/screenshots/one-dark-classic---warmer.png)
+
 ### One Dark Two
 
 ![Screenshot](/screenshots/one-dark-two.png)
@@ -2149,6 +2561,10 @@ The screenshots are categorized.
 ### Oxide
 
 ![Screenshot](/screenshots/oxide.png)
+
+### Oxocarbon Grey
+
+![Screenshot](/screenshots/oxocarbon-grey.png)
 
 ### Oxocarbon
 
@@ -2206,13 +2622,65 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/pecan-pie.png)
 
+### Pelton — Ahmi in Egypt
+
+![Screenshot](/screenshots/pelton----ahmi-in-egypt.png)
+
+### Pelton — Messengers
+
+![Screenshot](/screenshots/pelton----messengers.png)
+
+### Pelton — Orbits
+
+![Screenshot](/screenshots/pelton----orbits.png)
+
+### Pelton — Sea Change
+
+![Screenshot](/screenshots/pelton----sea-change.png)
+
+### Pelton — Tall Ginger
+
+![Screenshot](/screenshots/pelton----tall-ginger.png)
+
 ### Pencil Dark
 
 ![Screenshot](/screenshots/pencil-dark.png)
 
+### Penumbra Dark (Semantic 6)
+
+![Screenshot](/screenshots/penumbra-dark-semantic-6.png)
+
+### Penumbra Dark+ (Semantic 6)
+
+![Screenshot](/screenshots/penumbra-dark-semantic-6.png)
+
+### Penumbra Dark++ (Semantic 6)
+
+![Screenshot](/screenshots/penumbra-dark-semantic-6.png)
+
+### Penumbra Dark++
+
+![Screenshot](/screenshots/penumbra-dark.png)
+
+### Penumbra Dark+
+
+![Screenshot](/screenshots/penumbra-dark.png)
+
+### Penumbra Dark
+
+![Screenshot](/screenshots/penumbra-dark.png)
+
 ### Peppermint
 
 ![Screenshot](/screenshots/peppermint.png)
+
+### Peru Kulli (Dark)
+
+![Screenshot](/screenshots/peru-kulli-dark.png)
+
+### Peru Puka (Dark)
+
+![Screenshot](/screenshots/peru-puka-dark.png)
 
 ### Petrified
 
@@ -2230,6 +2698,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/pharaohs-voltage.png)
 
+### Phosglow
+
+![Screenshot](/screenshots/phosglow.png)
+
 ### Pierre Dark
 
 ![Screenshot](/screenshots/pierre-dark.png)
@@ -2245,6 +2717,10 @@ The screenshots are categorized.
 ### Pnevma
 
 ![Screenshot](/screenshots/pnevma.png)
+
+### Podhale Kłobuk (Dark)
+
+![Screenshot](/screenshots/podhale-klobuk-dark.png)
 
 ### Poimandres Darker
 
@@ -2277,6 +2753,10 @@ The screenshots are categorized.
 ### Powershell
 
 ![Screenshot](/screenshots/powershell.png)
+
+### Presents Tense
+
+![Screenshot](/screenshots/presents-tense.png)
 
 ### Prickly Pear
 
@@ -2317,6 +2797,10 @@ The screenshots are categorized.
 ### Pumpkin Spice
 
 ![Screenshot](/screenshots/pumpkin-spice.png)
+
+### Punjab Phulkari (Dark)
+
+![Screenshot](/screenshots/punjab-phulkari-dark.png)
 
 ### Puppet's Master
 
@@ -2378,6 +2862,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/rainbows-and-unicorns.png)
 
+### Rajasthan Blue City (Dark)
+
+![Screenshot](/screenshots/rajasthan-blue-city-dark.png)
+
 ### Rapture
 
 ![Screenshot](/screenshots/rapture.png)
@@ -2393,6 +2881,10 @@ The screenshots are categorized.
 ### Red Alert
 
 ![Screenshot](/screenshots/red-alert.png)
+
+### Red Pill
+
+![Screenshot](/screenshots/red-pill.png)
 
 ### Red Planet
 
@@ -2434,9 +2926,33 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/rhoads-tribute.png)
 
+### Ribbon & Return
+
+![Screenshot](/screenshots/ribbon--return.png)
+
 ### Ride the Current
 
 ![Screenshot](/screenshots/ride-the-current.png)
+
+### Riley — Cataract
+
+![Screenshot](/screenshots/riley----cataract.png)
+
+### Riley — Fall
+
+![Screenshot](/screenshots/riley----fall.png)
+
+### Riley — Ka
+
+![Screenshot](/screenshots/riley----ka.png)
+
+### Riley — Nataraja
+
+![Screenshot](/screenshots/riley----nataraja.png)
+
+### Riley — To a Summer's Day
+
+![Screenshot](/screenshots/riley----to-a-summers-day.png)
 
 ### Rippedcasts
 
@@ -2454,6 +2970,38 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/rose-pine.png)
 
+### Rosewood Ink
+
+![Screenshot](/screenshots/rosewood-ink.png)
+
+### Rothko — Black and Gray
+
+![Screenshot](/screenshots/rothko----black-and-gray.png)
+
+### Rothko — Blue and Gray
+
+![Screenshot](/screenshots/rothko----blue-and-gray.png)
+
+### Rothko — Blue Divided by Blue
+
+![Screenshot](/screenshots/rothko----blue-divided-by-blue.png)
+
+### Rothko — Four Darks in Red
+
+![Screenshot](/screenshots/rothko----four-darks-in-red.png)
+
+### Rothko — No. 4
+
+![Screenshot](/screenshots/rothko----no-4.png)
+
+### Rothko — Untitled 1957
+
+![Screenshot](/screenshots/rothko----untitled-1957.png)
+
+### Rothko — Untitled 1969
+
+![Screenshot](/screenshots/rothko----untitled-1969.png)
+
 ### Rouge 2
 
 ![Screenshot](/screenshots/rouge-2.png)
@@ -2461,6 +3009,10 @@ The screenshots are categorized.
 ### Royal
 
 ![Screenshot](/screenshots/royal.png)
+
+### Rudolph the Red-Nosed Renderer
+
+![Screenshot](/screenshots/rudolph-the-red-nosed-renderer.png)
 
 ### Ryuuko
 
@@ -2486,6 +3038,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/salem.png)
 
+### Santa Syntax
+
+![Screenshot](/screenshots/santa-syntax.png)
+
+### Sardinia Orbace (Dark)
+
+![Screenshot](/screenshots/sardinia-orbace-dark.png)
+
 ### Scabos Sand
 
 ![Screenshot](/screenshots/scabos-sand.png)
@@ -2505,6 +3065,10 @@ The screenshots are categorized.
 ### Seance
 
 ![Screenshot](/screenshots/seance.png)
+
+### Secret Squirrel
+
+![Screenshot](/screenshots/secret-squirrel.png)
 
 ### Sedona
 
@@ -2590,9 +3154,17 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/shades-of-purple.png)
 
+### Shaker Prussian (Dark)
+
+![Screenshot](/screenshots/shaker-prussian-dark.png)
+
 ### Shaman
 
 ![Screenshot](/screenshots/shaman.png)
+
+### Shuimo Night
+
+![Screenshot](/screenshots/shuimo-night.png)
 
 ### Sierra Gold
 
@@ -2605,6 +3177,10 @@ The screenshots are categorized.
 ### Silent Empire
 
 ![Screenshot](/screenshots/silent-empire.png)
+
+### Silent Night Shift
+
+![Screenshot](/screenshots/silent-night-shift.png)
 
 ### SilkCircuit Glow
 
@@ -2630,6 +3206,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/sleepy-hollow.png)
 
+### Sleigh Ride
+
+![Screenshot](/screenshots/sleigh-ride.png)
+
 ### SLOMP
 
 ![Screenshot](/screenshots/slomp.png)
@@ -2649,6 +3229,10 @@ The screenshots are categorized.
 ### Snazzy
 
 ![Screenshot](/screenshots/snazzy.png)
+
+### Snipe
+
+![Screenshot](/screenshots/snipe.png)
 
 ### Soft Server
 
@@ -2686,6 +3270,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/sonoran-dusk.png)
 
+### Sour Grapes
+
+![Screenshot](/screenshots/sour-grapes.png)
+
 ### Spacedust
 
 ![Screenshot](/screenshots/spacedust.png)
@@ -2709,6 +3297,10 @@ The screenshots are categorized.
 ### Spiderman
 
 ![Screenshot](/screenshots/spiderman.png)
+
+### Splits Clubhouse
+
+![Screenshot](/screenshots/splits-clubhouse.png)
 
 ### Square
 
@@ -2738,6 +3330,30 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/stone.png)
 
+### Stranger Theme Dimension X
+
+![Screenshot](/screenshots/stranger-theme-dimension-x.png)
+
+### Stranger Theme Hawkins
+
+![Screenshot](/screenshots/stranger-theme-hawkins.png)
+
+### Stranger Theme Starcourt
+
+![Screenshot](/screenshots/stranger-theme-starcourt.png)
+
+### Stranger Theme The Lab
+
+![Screenshot](/screenshots/stranger-theme-the-lab.png)
+
+### Stranger Theme Tigers
+
+![Screenshot](/screenshots/stranger-theme-tigers.png)
+
+### Stranger Theme Upside Down
+
+![Screenshot](/screenshots/stranger-theme-upside-down.png)
+
 ### Sublette
 
 ![Screenshot](/screenshots/sublette.png)
@@ -2745,6 +3361,10 @@ The screenshots are categorized.
 ### Subliminal
 
 ![Screenshot](/screenshots/subliminal.png)
+
+### Sugarplum Syntax
+
+![Screenshot](/screenshots/sugarplum-syntax.png)
 
 ### Sugarplum
 
@@ -2806,6 +3426,30 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/tailwind-dark.png)
 
+### Tamil Kolam (Dark)
+
+![Screenshot](/screenshots/tamil-kolam-dark.png)
+
+### Tanaka — Electric Dress
+
+![Screenshot](/screenshots/tanaka----electric-dress.png)
+
+### Tanaka — Gate of Hell
+
+![Screenshot](/screenshots/tanaka----gate-of-hell.png)
+
+### Tanaka — Thanks Sam
+
+![Screenshot](/screenshots/tanaka----thanks-sam.png)
+
+### Tanaka — The Void
+
+![Screenshot](/screenshots/tanaka----the-void.png)
+
+### Tank
+
+![Screenshot](/screenshots/tank.png)
+
 ### Tearout
 
 ![Screenshot](/screenshots/tearout.png)
@@ -2838,13 +3482,33 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/thayer-bright.png)
 
+### The Adventures of Gulliver
+
+![Screenshot](/screenshots/the-adventures-of-gulliver.png)
+
 ### The Fog
 
 ![Screenshot](/screenshots/the-fog.png)
 
+### The Hillbilly Bears
+
+![Screenshot](/screenshots/the-hillbilly-bears.png)
+
 ### The Hulk
 
 ![Screenshot](/screenshots/the-hulk.png)
+
+### The Matrix
+
+![Screenshot](/screenshots/the-matrix.png)
+
+### The Three Musketeers
+
+![Screenshot](/screenshots/the-three-musketeers.png)
+
+### The Waterfront
+
+![Screenshot](/screenshots/the-waterfront.png)
 
 ### Thirteen
 
@@ -2861,6 +3525,10 @@ The screenshots are categorized.
 ### Tinacious Design Dark
 
 ![Screenshot](/screenshots/tinacious-design-dark.png)
+
+### Tinsel Town
+
+![Screenshot](/screenshots/tinsel-town.png)
 
 ### Token Dark
 
@@ -2902,6 +3570,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/tomorrow-night.png)
 
+### Towering Pines
+
+![Screenshot](/screenshots/towering-pines.png)
+
 ### Toy Chest
 
 ![Screenshot](/screenshots/toy-chest.png)
@@ -2921,6 +3593,10 @@ The screenshots are categorized.
 ### Trick or Treat
 
 ![Screenshot](/screenshots/trick-or-treat.png)
+
+### Trinity
+
+![Screenshot](/screenshots/trinity.png)
 
 ### Tumbling Stones
 
@@ -2942,6 +3618,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/ubuntu.png)
 
+### Ujima Workshop
+
+![Screenshot](/screenshots/ujima-workshop.png)
+
 ### Ultra Dark
 
 ![Screenshot](/screenshots/ultra-dark.png)
@@ -2949,6 +3629,10 @@ The screenshots are categorized.
 ### Ultra Violent
 
 ![Screenshot](/screenshots/ultra-violent.png)
+
+### Umoja Afterglow
+
+![Screenshot](/screenshots/umoja-afterglow.png)
 
 ### Unalive 'Em All
 
@@ -2989,6 +3673,14 @@ The screenshots are categorized.
 ### Velvet Court
 
 ![Screenshot](/screenshots/velvet-court.png)
+
+### Velvet Noel
+
+![Screenshot](/screenshots/velvet-noel.png)
+
+### Velvet Slate
+
+![Screenshot](/screenshots/velvet-slate.png)
 
 ### Vercel
 
@@ -3054,6 +3746,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/witching-hour.png)
 
+### Wixárika Haramara (Dark)
+
+![Screenshot](/screenshots/wixarika-haramara-dark.png)
+
 ### Wombat
 
 ![Screenshot](/screenshots/wombat.png)
@@ -3061,6 +3757,10 @@ The screenshots are categorized.
 ### Wryan
 
 ![Screenshot](/screenshots/wryan.png)
+
+### Wuxing Night
+
+![Screenshot](/screenshots/wuxing-night.png)
 
 ### X Berlin
 
@@ -3110,6 +3810,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/xcode-wwdc.png)
 
+### Yolŋu Galawu (Dark)
+
+![Screenshot](/screenshots/yolngu-galawu-dark.png)
+
+### Yule Log On
+
+![Screenshot](/screenshots/yule-log-on.png)
+
 ### Zacess Dark
 
 ![Screenshot](/screenshots/zacess-dark.png)
@@ -3130,6 +3838,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/zacess-yellow-on-black.png)
 
+### Zalipie Sadza (Dark)
+
+![Screenshot](/screenshots/zalipie-sadza-dark.png)
+
 ### Zenbones Dark
 
 ![Screenshot](/screenshots/zenbones-dark.png)
@@ -3145,6 +3857,18 @@ The screenshots are categorized.
 ### Zenwritten Dark
 
 ![Screenshot](/screenshots/zenwritten-dark.png)
+
+### Złotnica Aksamit (Dark)
+
+![Screenshot](/screenshots/zlotnica-aksamit-dark.png)
+
+### Łowicz Wycinanka (Dark)
+
+![Screenshot](/screenshots/lowicz-wycinanka-dark.png)
+
+### Ōmisoka Quiet
+
+![Screenshot](/screenshots/omisoka-quiet.png)
 
 ### 🇺🇸 U.S. Air Force
 
@@ -3180,9 +3904,17 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/afterimage.png)
 
+### Ainu Attus (Light)
+
+![Screenshot](/screenshots/ainu-attus-light.png)
+
 ### Aizen Light
 
 ![Screenshot](/screenshots/aizen-light.png)
+
+### Aizome Kamenozoki (Light)
+
+![Screenshot](/screenshots/aizome-kamenozoki-light.png)
 
 ### Alabaster
 
@@ -3208,6 +3940,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/apple-system-colors-light.png)
 
+### Arabian Knights
+
+![Screenshot](/screenshots/arabian-knights.png)
+
 ### Atom One Light
 
 ![Screenshot](/screenshots/atom-one-light.png)
@@ -3232,6 +3968,18 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/belafonte-day.png)
 
+### Bengal Laal Paar (Light)
+
+![Screenshot](/screenshots/bengal-laal-paar-light.png)
+
+### Bingo
+
+![Screenshot](/screenshots/bingo.png)
+
+### Blue on Blue Hour
+
+![Screenshot](/screenshots/blue-on-blue-hour.png)
+
 ### Blueprint
 
 ![Screenshot](/screenshots/blueprint.png)
@@ -3243,6 +3991,10 @@ The screenshots are categorized.
 ### Bone Yard
 
 ![Screenshot](/screenshots/bone-yard.png)
+
+### Boxing Day Breather
+
+![Screenshot](/screenshots/boxing-day-breather.png)
 
 ### Breadog
 
@@ -3268,6 +4020,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/callie-light.png)
 
+### Candy Cane
+
+![Screenshot](/screenshots/candy-cane.png)
+
 ### Candy Corn
 
 ![Screenshot](/screenshots/candy-corn.png)
@@ -3284,6 +4040,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/catppuccin-latte.png)
 
+### Champagne Buffer
+
+![Screenshot](/screenshots/champagne-buffer.png)
+
+### Champagne
+
+![Screenshot](/screenshots/champagne.png)
+
 ### Claude Light
 
 ![Screenshot](/screenshots/claude-light.png)
@@ -3295,6 +4059,10 @@ The screenshots are categorized.
 ### Clear Light
 
 ![Screenshot](/screenshots/clear-light.png)
+
+### Clearsight Light
+
+![Screenshot](/screenshots/clearsight-light.png)
 
 ### CLRS
 
@@ -3312,6 +4080,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/cold-storage.png)
 
+### Condo — Couple on Blue Striped Chair
+
+![Screenshot](/screenshots/condo----couple-on-blue-striped-chair.png)
+
 ### Corn
 
 ![Screenshot](/screenshots/corn.png)
@@ -3319,6 +4091,10 @@ The screenshots are categorized.
 ### Cursor Light
 
 ![Screenshot](/screenshots/cursor-light.png)
+
+### Danqing Paper (Light)
+
+![Screenshot](/screenshots/danqing-paper-light.png)
 
 ### datum (light)
 
@@ -3340,9 +4116,45 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/dayfox.png)
 
+### Daylight
+
+![Screenshot](/screenshots/daylight.png)
+
+### De Amaral — Bruma D1
+
+![Screenshot](/screenshots/de-amaral----bruma-d1.png)
+
+### Demuth — Buildings Lancaster
+
+![Screenshot](/screenshots/demuth----buildings-lancaster.png)
+
+### Demuth — End of the Parade
+
+![Screenshot](/screenshots/demuth----end-of-the-parade.png)
+
+### Demuth — My Egypt
+
+![Screenshot](/screenshots/demuth----my-egypt.png)
+
+### Demuth — Provincetown Dunes
+
+![Screenshot](/screenshots/demuth----provincetown-dunes.png)
+
+### Demuth — Sail in Two Movements
+
+![Screenshot](/screenshots/demuth----sail-in-two-movements.png)
+
+### Demuth — Welcome to Our City
+
+![Screenshot](/screenshots/demuth----welcome-to-our-city.png)
+
 ### Desert Morning
 
 ![Screenshot](/screenshots/desert-morning.png)
+
+### Drooper
+
+![Screenshot](/screenshots/drooper.png)
 
 ### Earl Grey
 
@@ -3351,6 +4163,10 @@ The screenshots are categorized.
 ### Edge Light
 
 ![Screenshot](/screenshots/edge-light.png)
+
+### Edo Nezumi (Light)
+
+![Screenshot](/screenshots/edo-nezumi-light.png)
 
 ### Electron Highlighter Day
 
@@ -3376,17 +4192,37 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/first-frost.png)
 
+### Fleegle
+
+![Screenshot](/screenshots/fleegle.png)
+
 ### Flexoki Light
 
 ![Screenshot](/screenshots/flexoki-light.png)
+
+### Fresh Page Pending
+
+![Screenshot](/screenshots/fresh-page-pending.png)
 
 ### Frostbyte
 
 ![Screenshot](/screenshots/frostbyte.png)
 
+### Frosted Fern
+
+![Screenshot](/screenshots/frosted-fern.png)
+
 ### Frostline
 
 ![Screenshot](/screenshots/frostline.png)
+
+### Frosty the Snowterminal
+
+![Screenshot](/screenshots/frosty-the-snowterminal.png)
+
+### Gelt Trip
+
+![Screenshot](/screenshots/gelt-trip.png)
 
 ### GitHub Light Colorblind
 
@@ -3428,6 +4264,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/golden-retriever-red.png)
 
+### Golden Stocking
+
+![Screenshot](/screenshots/golden-stocking.png)
+
 ### Great Pumpkin
 
 ![Screenshot](/screenshots/great-pumpkin.png)
@@ -3448,6 +4288,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/gruvbox-material-light.png)
 
+### Gujarat Rann (Light)
+
+![Screenshot](/screenshots/gujarat-rann-light.png)
+
 ### Havn Daggry
 
 ![Screenshot](/screenshots/havn-daggry.png)
@@ -3456,9 +4300,17 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/high-desert-snow.png)
 
+### Hmong Hemp (Light)
+
+![Screenshot](/screenshots/hmong-hemp-light.png)
+
 ### HN Classic
 
 ![Screenshot](/screenshots/hn-classic.png)
+
+### Holi Day
+
+![Screenshot](/screenshots/holi-day.png)
 
 ### Horizon Bright
 
@@ -3484,6 +4336,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/iglass-light.png)
 
+### Imani Dawn
+
+![Screenshot](/screenshots/imani-dawn.png)
+
+### Inside the Cabins
+
+![Screenshot](/screenshots/inside-the-cabins.png)
+
 ### Isocon Light
 
 ![Screenshot](/screenshots/isocon-light.png)
@@ -3504,6 +4364,18 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/jetcalm-light.png)
 
+### Jingle Bells
+
+![Screenshot](/screenshots/jingle-bells.png)
+
+### Kalaallisuut Qaqortoq (Light)
+
+![Screenshot](/screenshots/kalaallisuut-qaqortoq-light.png)
+
+### Kalamkari Cotton (Light)
+
+![Screenshot](/screenshots/kalamkari-cotton-light.png)
+
 ### Kanagawa Lotus
 
 ![Screenshot](/screenshots/kanagawa-lotus.png)
@@ -3516,6 +4388,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/karasu-snow.png)
 
+### Karazuri Kami
+
+![Screenshot](/screenshots/karazuri-kami.png)
+
 ### Karma Light Dimmed
 
 ![Screenshot](/screenshots/karma-light-dimmed.png)
@@ -3527,6 +4403,22 @@ The screenshots are categorized.
 ### Karma Light
 
 ![Screenshot](/screenshots/karma-light.png)
+
+### Kashubia Niebò (Light)
+
+![Screenshot](/screenshots/kashubia-niebo-light.png)
+
+### Kerala Kasavu (Light)
+
+![Screenshot](/screenshots/kerala-kasavu-light.png)
+
+### Kuumba Canvas
+
+![Screenshot](/screenshots/kuumba-canvas.png)
+
+### Latke Break
+
+![Screenshot](/screenshots/latke-break.png)
 
 ### Leftover Sandwich
 
@@ -3543,6 +4435,10 @@ The screenshots are categorized.
 ### Light Owl
 
 ![Screenshot](/screenshots/light-owl.png)
+
+### Lilac Paper
+
+![Screenshot](/screenshots/lilac-paper.png)
 
 ### Lit Cell Light
 
@@ -3624,6 +4520,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/man-page.png)
 
+### Maramureș Cânepă (Light)
+
+![Screenshot](/screenshots/maramures-canepa-light.png)
+
 ### Mashed Potatoes
 
 ![Screenshot](/screenshots/mashed-potatoes.png)
@@ -3636,6 +4536,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/material.png)
 
+### Maya Huipil (Light)
+
+![Screenshot](/screenshots/maya-huipil-light.png)
+
+### Mazao Morning
+
+![Screenshot](/screenshots/mazao-morning.png)
+
 ### Melange Light
 
 ![Screenshot](/screenshots/melange-light.png)
@@ -3643,6 +4551,10 @@ The screenshots are categorized.
 ### Merino Light
 
 ![Screenshot](/screenshots/merino-light.png)
+
+### Mistletoe Mode
+
+![Screenshot](/screenshots/mistletoe-mode.png)
 
 ### Modus Operandi Deuteranopia
 
@@ -3660,6 +4572,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/modus-operandi.png)
 
+### Monet — Lumière Dorée
+
+![Screenshot](/screenshots/monet----lumiere-doree.png)
+
+### Monet — Plein Soleil
+
+![Screenshot](/screenshots/monet----plein-soleil.png)
+
 ### Monokai Pro Light Sun
 
 ![Screenshot](/screenshots/monokai-pro-light-sun.png)
@@ -3675,6 +4595,22 @@ The screenshots are categorized.
 ### Moonwalk
 
 ![Screenshot](/screenshots/moonwalk.png)
+
+### Moss Rose Light
+
+![Screenshot](/screenshots/moss-rose-light.png)
+
+### Mudhif Qasab (Light)
+
+![Screenshot](/screenshots/mudhif-qasab-light.png)
+
+### Mughal Wasli (Light)
+
+![Screenshot](/screenshots/mughal-wasli-light.png)
+
+### Ndebele Mhlophe (Light)
+
+![Screenshot](/screenshots/ndebele-mhlophe-light.png)
 
 ### Neobones Light
 
@@ -3712,6 +4648,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/nord-light.png)
 
+### North Pole Post Office
+
+![Screenshot](/screenshots/north-pole-post-office.png)
+
+### North Woods
+
+![Screenshot](/screenshots/north-woods.png)
+
 ### Novel
 
 ![Screenshot](/screenshots/novel.png)
@@ -3728,6 +4672,34 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/nvim-light.png)
 
+### Oatmilk
+
+![Screenshot](/screenshots/oatmilk.png)
+
+### One Dark Classic - Cool Light
+
+![Screenshot](/screenshots/one-dark-classic---cool-light.png)
+
+### One Dark Classic - Darker Light
+
+![Screenshot](/screenshots/one-dark-classic---darker-light.png)
+
+### One Dark Classic - Deep Light
+
+![Screenshot](/screenshots/one-dark-classic---deep-light.png)
+
+### One Dark Classic - Light
+
+![Screenshot](/screenshots/one-dark-classic---light.png)
+
+### One Dark Classic - Warm Light
+
+![Screenshot](/screenshots/one-dark-classic---warm-light.png)
+
+### One Dark Classic - Warmer Light
+
+![Screenshot](/screenshots/one-dark-classic---warmer-light.png)
+
 ### One Double Light
 
 ![Screenshot](/screenshots/one-double-light.png)
@@ -3736,9 +4708,17 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/one-half-light.png)
 
+### One More Candle
+
+![Screenshot](/screenshots/one-more-candle.png)
+
 ### Onenord Light
 
 ![Screenshot](/screenshots/onenord-light.png)
+
+### Open Sky
+
+![Screenshot](/screenshots/open-sky.png)
 
 ### OpenCode Light
 
@@ -3768,9 +4748,29 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/patina-stellar.png)
 
+### Pelton — The Fountains
+
+![Screenshot](/screenshots/pelton----the-fountains.png)
+
+### Pelton — Winter
+
+![Screenshot](/screenshots/pelton----winter.png)
+
 ### Pencil Light
 
 ![Screenshot](/screenshots/pencil-light.png)
+
+### Penumbra Light (Semantic 6)
+
+![Screenshot](/screenshots/penumbra-light-semantic-6.png)
+
+### Penumbra Light
+
+![Screenshot](/screenshots/penumbra-light.png)
+
+### Peppermint Plot
+
+![Screenshot](/screenshots/peppermint-plot.png)
 
 ### Piatto Light
 
@@ -3784,13 +4784,25 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/pilgrim-linen.png)
 
+### Podhale Sukno (Light)
+
+![Screenshot](/screenshots/podhale-sukno-light.png)
+
 ### Poimandres White
 
 ![Screenshot](/screenshots/poimandres-white.png)
 
+### Porcelain Field
+
+![Screenshot](/screenshots/porcelain-field.png)
+
 ### Porcelain
 
 ![Screenshot](/screenshots/porcelain.png)
+
+### Precious Pupp
+
+![Screenshot](/screenshots/precious-pupp.png)
 
 ### Primary
 
@@ -3800,13 +4812,25 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/pro-light.png)
 
+### Punjab Basant (Light)
+
+![Screenshot](/screenshots/punjab-basant-light.png)
+
 ### Pyrokai Light
 
 ![Screenshot](/screenshots/pyrokai-light.png)
 
+### Quiet Sage
+
+![Screenshot](/screenshots/quiet-sage.png)
+
 ### Rainbows and Unicorns Paper White
 
 ![Screenshot](/screenshots/rainbows-and-unicorns-paper-white.png)
+
+### Rajasthan Pink City (Light)
+
+![Screenshot](/screenshots/rajasthan-pink-city-light.png)
 
 ### Raycast Light
 
@@ -3816,6 +4840,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/redacted.png)
 
+### Returning Light
+
+![Screenshot](/screenshots/returning-light.png)
+
 ### Rhoads Concord
 
 ![Screenshot](/screenshots/rhoads-concord.png)
@@ -3823,6 +4851,14 @@ The screenshots are categorized.
 ### Rhoads LP
 
 ![Screenshot](/screenshots/rhoads-lp.png)
+
+### Riley — Late Morning
+
+![Screenshot](/screenshots/riley----late-morning.png)
+
+### Riley — Red with Red 1
+
+![Screenshot](/screenshots/riley----red-with-red-1.png)
 
 ### Rose Pine Dawn
 
@@ -3836,6 +4872,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/safety-glass.png)
 
+### Saint Lucia Morning
+
+![Screenshot](/screenshots/saint-lucia-morning.png)
+
 ### Sandstone Classic
 
 ![Screenshot](/screenshots/sandstone-classic.png)
@@ -3847,6 +4887,10 @@ The screenshots are categorized.
 ### Sandstone Warm
 
 ![Screenshot](/screenshots/sandstone-warm.png)
+
+### Sardinia Camisa (Light)
+
+![Screenshot](/screenshots/sardinia-camisa-light.png)
 
 ### Sauber
 
@@ -3896,13 +4940,37 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/serendipity-morning.png)
 
+### Shaker Plaster (Light)
+
+![Screenshot](/screenshots/shaker-plaster-light.png)
+
+### Shirley's Shop
+
+![Screenshot](/screenshots/shirleys-shop.png)
+
 ### Shokunin
 
 ![Screenshot](/screenshots/shokunin.png)
 
+### Shuimo Day
+
+![Screenshot](/screenshots/shuimo-day.png)
+
 ### SilkCircuit Dawn
 
 ![Screenshot](/screenshots/silkcircuit-dawn.png)
+
+### Silver Shamash
+
+![Screenshot](/screenshots/silver-shamash.png)
+
+### Snorky
+
+![Screenshot](/screenshots/snorky.png)
+
+### Snowglobe Stories
+
+![Screenshot](/screenshots/snowglobe-stories.png)
 
 ### Solar Flare
 
@@ -3940,9 +5008,29 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/sun-bleached.png)
 
+### Switch
+
+![Screenshot](/screenshots/switch.png)
+
 ### Tailwind Light
 
 ![Screenshot](/screenshots/tailwind-light.png)
+
+### Tamil Olai (Light)
+
+![Screenshot](/screenshots/tamil-olai-light.png)
+
+### Tanaka — Late Clarity
+
+![Screenshot](/screenshots/tanaka----late-clarity.png)
+
+### Tanaka — Neon District
+
+![Screenshot](/screenshots/tanaka----neon-district.png)
+
+### Tanaka — Red and Black
+
+![Screenshot](/screenshots/tanaka----red-and-black.png)
 
 ### Tango Adapted
 
@@ -3959,6 +5047,22 @@ The screenshots are categorized.
 ### Termius Light
 
 ![Screenshot](/screenshots/termius-light.png)
+
+### The Construct
+
+![Screenshot](/screenshots/the-construct.png)
+
+### The Great Road
+
+![Screenshot](/screenshots/the-great-road.png)
+
+### The New Adventures of Huckleberry Finn
+
+![Screenshot](/screenshots/the-new-adventures-of-huckleberry-finn.png)
+
+### The Oracle
+
+![Screenshot](/screenshots/the-oracle.png)
 
 ### Thermal Receipt
 
@@ -3980,6 +5084,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/tomorrow.png)
 
+### Tra La La
+
+![Screenshot](/screenshots/tra-la-la.png)
+
+### Ujamaa Market
+
+![Screenshot](/screenshots/ujamaa-market.png)
+
 ### Unikitty
 
 ![Screenshot](/screenshots/unikitty.png)
@@ -3995,6 +5107,10 @@ The screenshots are categorized.
 ### Violet Light
 
 ![Screenshot](/screenshots/violet-light.png)
+
+### Wake Up Bell
+
+![Screenshot](/screenshots/wake-up-bell.png)
 
 ### Warm Burnout Light
 
@@ -4015,6 +5131,14 @@ The screenshots are categorized.
 ### Wishbone
 
 ![Screenshot](/screenshots/wishbone.png)
+
+### Wixárika Wirikuta (Light)
+
+![Screenshot](/screenshots/wixarika-wirikuta-light.png)
+
+### Wuxing Day
+
+![Screenshot](/screenshots/wuxing-day.png)
 
 ### X Helsinki
 
@@ -4044,6 +5168,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/yngwies-strat.png)
 
+### Yolŋu Gapaṉ (Light)
+
+![Screenshot](/screenshots/yolngu-gapan-light.png)
+
 ### Zacess Cream
 
 ![Screenshot](/screenshots/zacess-cream.png)
@@ -4064,6 +5192,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/zacess-warm-light.png)
 
+### Zalipie Wapno (Light)
+
+![Screenshot](/screenshots/zalipie-wapno-light.png)
+
 ### Zenbones
 
 ![Screenshot](/screenshots/zenbones.png)
@@ -4071,6 +5203,14 @@ The screenshots are categorized.
 ### Zenwritten Light
 
 ![Screenshot](/screenshots/zenwritten-light.png)
+
+### Złotnica Płótno (Light)
+
+![Screenshot](/screenshots/zlotnica-plotno-light.png)
+
+### Łowicz Kodra (Light)
+
+![Screenshot](/screenshots/lowicz-kodra-light.png)
 
 ### 🇺🇸 U.S. Coast Guard
 

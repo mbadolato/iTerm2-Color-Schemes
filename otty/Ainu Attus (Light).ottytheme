@@ -1,0 +1,18 @@
+[meta]
+name = "Ainu Attus (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#34384a"
+background = "#eee6d4"
+palette = [
+    "#a8a08e", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#55576a",
+    "#57575d", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#34384a",
+]
+cursor = "#b0281c"
+cursor-text = "#eee6d4"
+selection-background = "#d0d5e4"
+selection-foreground = "#34384a"

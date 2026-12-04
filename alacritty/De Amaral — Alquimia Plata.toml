@@ -1,0 +1,33 @@
+# Colors (De Amaral — Alquimia Plata)
+
+[colors.bright]
+black = '#6d6a53'
+blue = '#82a271'
+cyan = '#c4c796'
+green = '#a3c050'
+magenta = '#a9a69b'
+red = '#c48e3c'
+white = '#f1efe6'
+yellow = '#f6cd66'
+
+[colors.cursor]
+cursor = '#b38c15'
+text = '#1e1b06'
+
+[colors.normal]
+black = '#131103'
+blue = '#748c67'
+cyan = '#afb18d'
+green = '#93a958'
+magenta = '#94928a'
+red = '#a67e44'
+white = '#c3beab'
+yellow = '#d9ba70'
+
+[colors.primary]
+background = '#1e1b06'
+foreground = '#d8d4c6'
+
+[colors.selection]
+background = '#423b11'
+text = '#d8d4c6'

@@ -1,0 +1,18 @@
+[meta]
+name = "Kashubia Niebò (Light)"
+mode = "light"
+author = "Heritage Themes (https://github.com/heritage-themes/heritage-themes)"
+
+[terminal]
+foreground = "#1e1f24"
+background = "#f5f2ea"
+palette = [
+    "#a8a296", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#55524c",
+    "#615d55", "#a3201e", "#2d6b26", "#7a5800",
+    "#1f55a8", "#8e2a90", "#0a6a78", "#1e1f24",
+]
+cursor = "#3045c4"
+cursor-text = "#f5f2ea"
+selection-background = "#d3deee"
+selection-foreground = "#1e1f24"

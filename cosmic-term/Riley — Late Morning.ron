@@ -1,0 +1,41 @@
+(
+    name: "Riley — Late Morning",
+    foreground: "#17202b",
+    background: "#f0f1e9",
+    cursor: "#d33d29",
+    bright_foreground: "#17202b",
+    dim_foreground: "#6c7278",
+
+    normal: (
+        black: "#242f3d",
+        red: "#b91600",
+        green: "#21771a",
+        yellow: "#825b00",
+        blue: "#3d5abd",
+        magenta: "#973f6f",
+        cyan: "#006f84",
+        white: "#b7b8b0"
+    ),
+
+    bright: (
+        black: "#6c7278",
+        red: "#aa1400",
+        green: "#086f00",
+        yellow: "#775300",
+        blue: "#304cc0",
+        magenta: "#932d68",
+        cyan: "#006679",
+        white: "#deded9"
+    ),
+
+    dim: (
+        black: "#242f3d",
+        red: "#b91600",
+        green: "#21771a",
+        yellow: "#825b00",
+        blue: "#3d5abd",
+        magenta: "#973f6f",
+        cyan: "#006f84",
+        white: "#b7b8b0"
+    ),
+)

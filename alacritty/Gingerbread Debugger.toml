@@ -1,0 +1,33 @@
+# Colors (Gingerbread Debugger)
+
+[colors.bright]
+black = '#9fa2a2'
+blue = '#b3cee8'
+cyan = '#b4ded7'
+green = '#bddabb'
+magenta = '#e0c1de'
+red = '#eeabae'
+white = '#d3d6cf'
+yellow = '#efd09e'
+
+[colors.cursor]
+cursor = '#eac17f'
+text = '#4a3026'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#9bbee1'
+cyan = '#9cd4cb'
+green = '#a8cea6'
+magenta = '#d6add3'
+red = '#e89194'
+white = '#c5c9c0'
+yellow = '#eac17f'
+
+[colors.primary]
+background = '#4a3026'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#685249'
+text = '#dedcd3'

@@ -1,0 +1,33 @@
+# Colors (Sweet Potato Casserole)
+
+[colors.bright]
+black = '#a8979d'
+blue = '#9ebcdd'
+cyan = '#93d9c8'
+green = '#b6d993'
+magenta = '#e1a8c4'
+red = '#dbaf99'
+white = '#e7e1d8'
+yellow = '#d9c193'
+
+[colors.cursor]
+cursor = '#c9a764'
+text = '#4b2634'
+
+[colors.normal]
+black = '#5f3e4a'
+blue = '#759fcf'
+cyan = '#64c9b0'
+green = '#96c964'
+magenta = '#d482ab'
+red = '#cc8d6d'
+white = '#dcd4c7'
+yellow = '#c9a764'
+
+[colors.primary]
+background = '#4b2634'
+foreground = '#f8ead5'
+
+[colors.selection]
+background = '#759fcf'
+text = '#4b2634'

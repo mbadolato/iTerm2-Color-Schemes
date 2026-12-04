@@ -1,0 +1,33 @@
+# Colors (Wixárika Wirikuta (Light))
+
+[colors.bright]
+black = '#605c54'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#3f3d38'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#b0164f'
+text = '#f5f1e6'
+
+[colors.normal]
+black = '#a9a498'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#5e5b54'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f5f1e6'
+foreground = '#3f3d38'
+
+[colors.selection]
+background = '#cfddf2'
+text = '#3f3d38'

@@ -1,0 +1,41 @@
+(
+    name: "Cypher",
+    foreground: "#dedcd3",
+    background: "#3b1c1f",
+    cursor: "#b2ca8b",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#8c8f8f",
+
+    normal: (
+        black: "#151b1b",
+        red: "#eb9789",
+        green: "#b2ca8b",
+        yellow: "#dec08a",
+        blue: "#9bbacc",
+        magenta: "#caa0b2",
+        cyan: "#8bc5b0",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#8c8f8f",
+        red: "#f0b0a5",
+        green: "#c4d7a7",
+        yellow: "#e6cfa6",
+        blue: "#b3cbd8",
+        magenta: "#d7b7c4",
+        cyan: "#a7d3c3",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#eb9789",
+        green: "#b2ca8b",
+        yellow: "#dec08a",
+        blue: "#9bbacc",
+        magenta: "#caa0b2",
+        cyan: "#8bc5b0",
+        white: "#c5c9c0"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (Shaker Plaster (Light))
+
+[colors.bright]
+black = '#625e58'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#34302c'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#1f3f7a'
+text = '#f5f3ee'
+
+[colors.normal]
+black = '#aba69c'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#5e5a54'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f5f3ee'
+foreground = '#34302c'
+
+[colors.selection]
+background = '#d4deea'
+text = '#34302c'

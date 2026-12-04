@@ -1,0 +1,33 @@
+# Colors (Demuth — Sail in Two Movements)
+
+[colors.bright]
+black = '#5b5e71'
+blue = '#032bb0'
+cyan = '#01528b'
+green = '#385170'
+magenta = '#71307b'
+red = '#801e5f'
+white = '#c4caea'
+yellow = '#514297'
+
+[colors.cursor]
+cursor = '#8a2f5c'
+text = '#d4dafc'
+
+[colors.normal]
+black = '#1d1d49'
+blue = '#1d43a2'
+cyan = '#2a6394'
+green = '#506076'
+magenta = '#77497f'
+red = '#833c67'
+white = '#989dbb'
+yellow = '#605797'
+
+[colors.primary]
+background = '#d4dafc'
+foreground = '#1d1d49'
+
+[colors.selection]
+background = '#b7c0f5'
+text = '#1d1d49'

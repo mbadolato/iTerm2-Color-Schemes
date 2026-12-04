@@ -1,0 +1,43 @@
+!
+! Cypher
+!
+*.foreground:  #dedcd3
+*.background:  #3b1c1f
+*.cursorColor: #b2ca8b
+!
+! Black
+*.color0:      #151b1b
+*.color8:      #8c8f8f
+!
+! Red
+*.color1:      #eb9789
+*.color9:      #f0b0a5
+!
+! Green
+*.color2:      #b2ca8b
+*.color10:     #c4d7a7
+!
+! Yellow
+*.color3:      #dec08a
+*.color11:     #e6cfa6
+!
+! Blue
+*.color4:      #9bbacc
+*.color12:     #b3cbd8
+!
+! Magenta
+*.color5:      #caa0b2
+*.color13:     #d7b7c4
+!
+! Cyan
+*.color6:      #8bc5b0
+*.color14:     #a7d3c3
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

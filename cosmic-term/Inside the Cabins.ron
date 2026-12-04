@@ -1,0 +1,41 @@
+(
+    name: "Inside the Cabins",
+    foreground: "#232b24",
+    background: "#a4937b",
+    cursor: "#3d280e",
+    bright_foreground: "#232b24",
+    dim_foreground: "#1e1b16",
+
+    normal: (
+        black: "#29251e",
+        red: "#48211c",
+        green: "#1b311e",
+        yellow: "#3d280e",
+        blue: "#1a2d45",
+        magenta: "#3b253a",
+        cyan: "#143033",
+        white: "#332b23"
+    ),
+
+    bright: (
+        black: "#1e1b16",
+        red: "#351814",
+        green: "#142416",
+        yellow: "#2d1d0a",
+        blue: "#132132",
+        magenta: "#2b1b2a",
+        cyan: "#0f2325",
+        white: "#251f1a"
+    ),
+
+    dim: (
+        black: "#29251e",
+        red: "#48211c",
+        green: "#1b311e",
+        yellow: "#3d280e",
+        blue: "#1a2d45",
+        magenta: "#3b253a",
+        cyan: "#143033",
+        white: "#332b23"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Edo Nezumi (Light)",
+    foreground: "#3a342f",
+    background: "#f2f0ec",
+    cursor: "#ba2b2e",
+    bright_foreground: "#3a342f",
+    dim_foreground: "#625c56",
+
+    normal: (
+        black: "#a9a49e",
+        red: "#ac3031",
+        green: "#2f6d34",
+        yellow: "#7d5e07",
+        blue: "#23588a",
+        magenta: "#793974",
+        cyan: "#086a73",
+        white: "#68625c"
+    ),
+
+    bright: (
+        black: "#625c56",
+        red: "#ac3031",
+        green: "#2f6d34",
+        yellow: "#7d5e07",
+        blue: "#23588a",
+        magenta: "#793974",
+        cyan: "#086a73",
+        white: "#3a342f"
+    ),
+
+    dim: (
+        black: "#a9a49e",
+        red: "#ac3031",
+        green: "#2f6d34",
+        yellow: "#7d5e07",
+        blue: "#23588a",
+        magenta: "#793974",
+        cyan: "#086a73",
+        white: "#68625c"
+    ),
+)

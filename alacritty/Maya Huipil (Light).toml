@@ -1,0 +1,33 @@
+# Colors (Maya Huipil (Light))
+
+[colors.bright]
+black = '#615e57'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#403e39'
+yellow = '#7a5800'
+
+[colors.cursor]
+cursor = '#a8201e'
+text = '#f6f4ee'
+
+[colors.normal]
+black = '#a9a69e'
+blue = '#1f55a8'
+cyan = '#0a6a78'
+green = '#2d6b26'
+magenta = '#8e2a90'
+red = '#a3201e'
+white = '#5e5c55'
+yellow = '#7a5800'
+
+[colors.primary]
+background = '#f6f4ee'
+foreground = '#403e39'
+
+[colors.selection]
+background = '#d2dcf2'
+text = '#403e39'

@@ -1,0 +1,33 @@
+# Colors (Ndebele Nzima (Dark))
+
+[colors.bright]
+black = '#908e86'
+blue = '#7cb4f2'
+cyan = '#6dcfd8'
+green = '#8cd47e'
+magenta = '#e08ada'
+red = '#f07e70'
+white = '#bdbbb3'
+yellow = '#f2cf5a'
+
+[colors.cursor]
+cursor = '#f07a68'
+text = '#161615'
+
+[colors.normal]
+black = '#565550'
+blue = '#7cb4f2'
+cyan = '#6dcfd8'
+green = '#8cd47e'
+magenta = '#e08ada'
+red = '#f07e70'
+white = '#a19f97'
+yellow = '#f2cf5a'
+
+[colors.primary]
+background = '#161615'
+foreground = '#bdbbb3'
+
+[colors.selection]
+background = '#2c3a4a'
+text = '#bdbbb3'

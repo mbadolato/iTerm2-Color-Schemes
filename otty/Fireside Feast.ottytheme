@@ -1,0 +1,17 @@
+[meta]
+name = "Fireside Feast"
+mode = "dark"
+
+[terminal]
+foreground = "#f8ead5"
+background = "#2d1210"
+palette = [
+    "#b1a597", "#d69888", "#9fc964", "#c9a464",
+    "#81aad3", "#d890c0", "#64c9b0", "#dcd4c7",
+    "#c8c0b6", "#e2b7ac", "#bcd993", "#d9bf93",
+    "#a7c4e0", "#e4b1d3", "#93d9c8", "#e7e1d8",
+]
+cursor = "#c9a464"
+cursor-text = "#2d1210"
+selection-background = "#81aad3"
+selection-foreground = "#2d1210"

@@ -1,0 +1,41 @@
+(
+    name: "Switch",
+    foreground: "#34383a",
+    background: "#eff1de",
+    cursor: "#36553e",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#823541",
+        green: "#36553e",
+        yellow: "#654a24",
+        blue: "#33516a",
+        magenta: "#634462",
+        cyan: "#225657",
+        white: "#524e4b"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#632831",
+        green: "#29412f",
+        yellow: "#4d381b",
+        blue: "#273e51",
+        magenta: "#4b344a",
+        cyan: "#1a4142",
+        white: "#3e3b39"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#823541",
+        green: "#36553e",
+        yellow: "#654a24",
+        blue: "#33516a",
+        magenta: "#634462",
+        cyan: "#225657",
+        white: "#524e4b"
+    ),
+)

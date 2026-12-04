@@ -1,0 +1,17 @@
+[meta]
+name = "North Woods"
+mode = "light"
+
+[terminal]
+foreground = "#232b24"
+background = "#fefeff"
+palette = [
+    "#182e24", "#9a4b41", "#0c553e", "#84622b",
+    "#315f7d", "#795773", "#28696a", "#526258",
+    "#12221a", "#70372f", "#093e2d", "#60481f",
+    "#24455b", "#584054", "#1d4d4d", "#3c4840",
+]
+cursor = "#84622b"
+cursor-text = "#fefeff"
+selection-background = "#0c553e"
+selection-foreground = "#fefeff"

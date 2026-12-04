@@ -1,0 +1,43 @@
+!
+! Tanaka — Red and Black
+!
+*.foreground:  #231714
+*.background:  #f8ecde
+*.cursorColor: #da3301
+!
+! Black
+*.color0:      #101a2d
+*.color8:      #687284
+!
+! Red
+*.color1:      #ab0b01
+*.color9:      #db4501
+!
+! Green
+*.color2:      #516b56
+*.color10:     #708774
+!
+! Yellow
+*.color3:      #896027
+*.color11:     #d0a260
+!
+! Blue
+*.color4:      #3860ac
+*.color12:     #5581c1
+!
+! Magenta
+*.color5:      #924958
+*.color13:     #b26678
+!
+! Cyan
+*.color6:      #4a6875
+*.color14:     #678692
+!
+! White
+*.color7:      #bbaa97
+*.color15:     #fef9f4
+!
+! Bold, Italic, Underline
+*.colorBD:     #150a08
+!*.colorIT:
+!*.colorUL:

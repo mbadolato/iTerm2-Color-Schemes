@@ -1,0 +1,41 @@
+(
+    name: "Micro Ventures",
+    foreground: "#fff3d9",
+    background: "#46613d",
+    cursor: "#edc9ef",
+    bright_foreground: "#fff3d9",
+    dim_foreground: "#d3d4d5",
+
+    normal: (
+        black: "#1f2027",
+        red: "#f9c9cc",
+        green: "#c0df8e",
+        yellow: "#f4d084",
+        blue: "#c1d5f7",
+        magenta: "#edc9ef",
+        cyan: "#a6dfd5",
+        white: "#ded3c6"
+    ),
+
+    bright: (
+        black: "#d3d4d5",
+        red: "#fbd8da",
+        green: "#d1e8ad",
+        yellow: "#f7dda5",
+        blue: "#d2e0f9",
+        magenta: "#f2d8f3",
+        cyan: "#bee8e0",
+        white: "#e7dfd5"
+    ),
+
+    dim: (
+        black: "#1f2027",
+        red: "#f9c9cc",
+        green: "#c0df8e",
+        yellow: "#f4d084",
+        blue: "#c1d5f7",
+        magenta: "#edc9ef",
+        cyan: "#a6dfd5",
+        white: "#ded3c6"
+    ),
+)

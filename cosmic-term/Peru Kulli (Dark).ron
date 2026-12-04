@@ -1,0 +1,41 @@
+(
+    name: "Peru Kulli (Dark)",
+    foreground: "#f8ece0",
+    background: "#480f50",
+    cursor: "#f4d660",
+    bright_foreground: "#f8ece0",
+    dim_foreground: "#caabcf",
+
+    normal: (
+        black: "#916a97",
+        red: "#ff7e76",
+        green: "#93e195",
+        yellow: "#f4d660",
+        blue: "#80bdfb",
+        magenta: "#f19fd6",
+        cyan: "#73dfdf",
+        white: "#d7c8da"
+    ),
+
+    bright: (
+        black: "#caabcf",
+        red: "#ff7e76",
+        green: "#93e195",
+        yellow: "#f4d660",
+        blue: "#80bdfb",
+        magenta: "#f19fd6",
+        cyan: "#73dfdf",
+        white: "#f8ece0"
+    ),
+
+    dim: (
+        black: "#916a97",
+        red: "#ff7e76",
+        green: "#93e195",
+        yellow: "#f4d660",
+        blue: "#80bdfb",
+        magenta: "#f19fd6",
+        cyan: "#73dfdf",
+        white: "#d7c8da"
+    ),
+)

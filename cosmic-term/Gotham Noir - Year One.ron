@@ -1,0 +1,41 @@
+(
+    name: "Gotham Noir - Year One",
+    foreground: "#d8d6cf",
+    background: "#15171a",
+    cursor: "#f0c946",
+    bright_foreground: "#d8d6cf",
+    dim_foreground: "#878d96",
+
+    normal: (
+        black: "#15171a",
+        red: "#e86a74",
+        green: "#63c794",
+        yellow: "#f0c946",
+        blue: "#74aeeb",
+        magenta: "#b695e8",
+        cyan: "#68c5ce",
+        white: "#d8d6cf"
+    ),
+
+    bright: (
+        black: "#878d96",
+        red: "#f28b94",
+        green: "#7ed8a9",
+        yellow: "#f7d96d",
+        blue: "#93c2f2",
+        magenta: "#c8aef0",
+        cyan: "#84d6de",
+        white: "#eceae4"
+    ),
+
+    dim: (
+        black: "#15171a",
+        red: "#e86a74",
+        green: "#63c794",
+        yellow: "#f0c946",
+        blue: "#74aeeb",
+        magenta: "#b695e8",
+        cyan: "#68c5ce",
+        white: "#d8d6cf"
+    ),
+)

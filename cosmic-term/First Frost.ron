@@ -1,0 +1,41 @@
+(
+    name: "First Frost",
+    foreground: "#30251f",
+    background: "#edf5f4",
+    cursor: "#694c1b",
+    bright_foreground: "#30251f",
+    dim_foreground: "#3d362e",
+
+    normal: (
+        black: "#51483d",
+        red: "#832131",
+        green: "#235d18",
+        yellow: "#694c1b",
+        blue: "#214983",
+        magenta: "#832183",
+        cyan: "#175b50",
+        white: "#5c4f3a"
+    ),
+
+    bright: (
+        black: "#3d362e",
+        red: "#621925",
+        green: "#1a4612",
+        yellow: "#4f3914",
+        blue: "#193762",
+        magenta: "#621962",
+        cyan: "#11443c",
+        white: "#453b2c"
+    ),
+
+    dim: (
+        black: "#51483d",
+        red: "#832131",
+        green: "#235d18",
+        yellow: "#694c1b",
+        blue: "#214983",
+        magenta: "#832183",
+        cyan: "#175b50",
+        white: "#5c4f3a"
+    ),
+)
