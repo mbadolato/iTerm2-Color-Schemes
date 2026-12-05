@@ -1,0 +1,33 @@
+# Colors (Quiet Momentum Lavender)
+
+[colors.bright]
+black = '#313434'
+blue = '#2b4160'
+cyan = '#1e4e51'
+green = '#344b34'
+magenta = '#53375a'
+red = '#5b2c37'
+white = '#403d3a'
+yellow = '#543c1d'
+
+[colors.cursor]
+cursor = '#6e4f26'
+text = '#e4daf0'
+
+[colors.normal]
+black = '#414444'
+blue = '#38567e'
+cyan = '#28676b'
+green = '#456345'
+magenta = '#6d4976'
+red = '#783a48'
+white = '#54504c'
+yellow = '#6e4f26'
+
+[colors.primary]
+background = '#e4daf0'
+foreground = '#3e344c'
+
+[colors.selection]
+background = '#38567e'
+text = '#ffffff'

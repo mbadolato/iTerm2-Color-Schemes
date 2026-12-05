@@ -1,0 +1,33 @@
+# Colors (Quiet Momentum)
+
+[colors.bright]
+black = '#acb3b4'
+blue = '#b5cce7'
+cyan = '#a9d7d2'
+green = '#c0d1b3'
+magenta = '#cebde1'
+red = '#e2aeaf'
+white = '#d3d6cf'
+yellow = '#e4cfa8'
+
+[colors.cursor]
+cursor = '#dcc08d'
+text = '#172230'
+
+[colors.normal]
+black = '#929b9c'
+blue = '#9dbce0'
+cyan = '#8ecbc4'
+green = '#acc29b'
+magenta = '#bfa8d8'
+red = '#d99496'
+white = '#c5c9c0'
+yellow = '#dcc08d'
+
+[colors.primary]
+background = '#172230'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3f4751'
+text = '#dedcd3'

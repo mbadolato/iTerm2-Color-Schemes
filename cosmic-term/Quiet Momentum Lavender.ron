@@ -1,0 +1,41 @@
+(
+    name: "Quiet Momentum Lavender",
+    foreground: "#3e344c",
+    background: "#e4daf0",
+    cursor: "#6e4f26",
+    bright_foreground: "#3e344c",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#783a48",
+        green: "#456345",
+        yellow: "#6e4f26",
+        blue: "#38567e",
+        magenta: "#6d4976",
+        cyan: "#28676b",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#5b2c37",
+        green: "#344b34",
+        yellow: "#543c1d",
+        blue: "#2b4160",
+        magenta: "#53375a",
+        cyan: "#1e4e51",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#783a48",
+        green: "#456345",
+        yellow: "#6e4f26",
+        blue: "#38567e",
+        magenta: "#6d4976",
+        cyan: "#28676b",
+        white: "#54504c"
+    ),
+)

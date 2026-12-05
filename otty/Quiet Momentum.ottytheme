@@ -1,0 +1,17 @@
+[meta]
+name = "Quiet Momentum"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#172230"
+palette = [
+    "#929b9c", "#d99496", "#acc29b", "#dcc08d",
+    "#9dbce0", "#bfa8d8", "#8ecbc4", "#c5c9c0",
+    "#acb3b4", "#e2aeaf", "#c0d1b3", "#e4cfa8",
+    "#b5cce7", "#cebde1", "#a9d7d2", "#d3d6cf",
+]
+cursor = "#dcc08d"
+cursor-text = "#172230"
+selection-background = "#3f4751"
+selection-foreground = "#dedcd3"

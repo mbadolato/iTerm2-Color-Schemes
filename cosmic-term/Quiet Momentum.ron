@@ -1,0 +1,41 @@
+(
+    name: "Quiet Momentum",
+    foreground: "#dedcd3",
+    background: "#172230",
+    cursor: "#dcc08d",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#acb3b4",
+
+    normal: (
+        black: "#929b9c",
+        red: "#d99496",
+        green: "#acc29b",
+        yellow: "#dcc08d",
+        blue: "#9dbce0",
+        magenta: "#bfa8d8",
+        cyan: "#8ecbc4",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#acb3b4",
+        red: "#e2aeaf",
+        green: "#c0d1b3",
+        yellow: "#e4cfa8",
+        blue: "#b5cce7",
+        magenta: "#cebde1",
+        cyan: "#a9d7d2",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#929b9c",
+        red: "#d99496",
+        green: "#acc29b",
+        yellow: "#dcc08d",
+        blue: "#9dbce0",
+        magenta: "#bfa8d8",
+        cyan: "#8ecbc4",
+        white: "#c5c9c0"
+    ),
+)

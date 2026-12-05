@@ -2822,6 +2822,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/pyrokai.png)
 
+### Quiet Momentum
+
+![Screenshot](/screenshots/quiet-momentum.png)
+
 ### RadicalReborn
 
 ![Screenshot](/screenshots/radicalreborn.png)
@@ -4819,6 +4823,10 @@ The screenshots are categorized.
 ### Pyrokai Light
 
 ![Screenshot](/screenshots/pyrokai-light.png)
+
+### Quiet Momentum Lavender
+
+![Screenshot](/screenshots/quiet-momentum-lavender.png)
 
 ### Quiet Sage
 
