@@ -15,46 +15,46 @@ hi Normal guifg=#000000 guibg=#ffffff
 
 " Syntax highlighting groups
 hi Comment guifg=#404040
-hi Constant guifg=#ad6500
-hi Identifier guifg=#0040ff
-hi Statement guifg=#d14100
-hi PreProc guifg=#db009a
-hi Type guifg=#00884f
-hi Special guifg=#0178c1
+hi Constant guifg=#6d3d00
+hi Identifier guifg=#0030cf
+hi Statement guifg=#a13102
+hi PreProc guifg=#a90276
+hi Type guifg=#04653a
+hi Special guifg=#015b94
 hi Underlined guifg=#0d00ff gui=underline
-hi Error guifg=#ca0000 guibg=#ffffff
-hi Todo guifg=#907300 guibg=#ffffff
+hi Error guifg=#960101 guibg=#ffffff
+hi Todo guifg=#6b5503 guibg=#ffffff
 
 " Additional groups for better compatibility
-hi String guifg=#00892e
-hi Character guifg=#00892e
-hi Number guifg=#ad6500
-hi Boolean guifg=#ad6500
-hi Float guifg=#ad6500
+hi String guifg=#005519
+hi Character guifg=#005519
+hi Number guifg=#6d3d00
+hi Boolean guifg=#6d3d00
+hi Float guifg=#6d3d00
 
-hi Function guifg=#0040ff
+hi Function guifg=#0030cf
 
-hi Conditional guifg=#d14100
-hi Repeat guifg=#d14100
-hi Label guifg=#d14100
+hi Conditional guifg=#a13102
+hi Repeat guifg=#a13102
+hi Label guifg=#a13102
 hi Operator guifg=#595959
-hi Keyword guifg=#d14100
-hi Exception guifg=#ca0000
+hi Keyword guifg=#a13102
+hi Exception guifg=#960101
 
-hi Include guifg=#db009a
-hi Define guifg=#db009a
-hi Macro guifg=#db009a
-hi PreCondit guifg=#db009a
+hi Include guifg=#a90276
+hi Define guifg=#a90276
+hi Macro guifg=#a90276
+hi PreCondit guifg=#a90276
 
-hi StorageClass guifg=#00884f
-hi Structure guifg=#00884f
-hi Typedef guifg=#00884f
+hi StorageClass guifg=#04653a
+hi Structure guifg=#04653a
+hi Typedef guifg=#04653a
 
-hi SpecialChar guifg=#0178c1
-hi Tag guifg=#0178c1
+hi SpecialChar guifg=#015b94
+hi Tag guifg=#015b94
 hi Delimiter guifg=#595959
 hi SpecialComment guifg=#404040
-hi Debug guifg=#907300
+hi Debug guifg=#6b5503
 
 hi Ignore guifg=#ffffff
 
@@ -67,8 +67,8 @@ hi CursorColumn guibg=#990098
 hi Visual guibg=#990098
 
 " Search highlighting
-hi Search guibg=#907300 guifg=#ffffff
-hi IncSearch guibg=#907300 guifg=#ffffff
+hi Search guibg=#6b5503 guifg=#ffffff
+hi IncSearch guibg=#6b5503 guifg=#ffffff
 
 " Line numbers
 hi LineNr guifg=#404040
@@ -90,35 +90,35 @@ hi PmenuSbar guibg=#404040
 hi PmenuThumb guibg=#000000
 
 " Diff highlighting
-hi DiffAdd guibg=#00892e
-hi DiffChange guibg=#ad6500
-hi DiffDelete guibg=#ca0000
-hi DiffText guibg=#0040ff
+hi DiffAdd guibg=#005519
+hi DiffChange guibg=#6d3d00
+hi DiffDelete guibg=#960101
+hi DiffText guibg=#0030cf
 
 " Fold highlighting
 hi Folded guifg=#404040 guibg=#ffffff
 hi FoldColumn guifg=#404040 guibg=#ffffff
 
 " Spell checking
-hi SpellBad gui=undercurl guisp=#ca0000
-hi SpellCap gui=undercurl guisp=#0040ff
-hi SpellRare gui=undercurl guisp=#cd01cd
-hi SpellLocal gui=undercurl guisp=#016e78
+hi SpellBad gui=undercurl guisp=#960101
+hi SpellCap gui=undercurl guisp=#0030cf
+hi SpellRare gui=undercurl guisp=#840284
+hi SpellLocal gui=undercurl guisp=#025058
 
 " Error and warning messages
-hi ErrorMsg guifg=#ca0000
-hi WarningMsg guifg=#ad6500
-hi MoreMsg guifg=#0040ff
-hi Question guifg=#00892e
+hi ErrorMsg guifg=#960101
+hi WarningMsg guifg=#6d3d00
+hi MoreMsg guifg=#0030cf
+hi Question guifg=#005519
 
 " Mode message
-hi ModeMsg guifg=#00892e
+hi ModeMsg guifg=#005519
 
 " Directory
-hi Directory guifg=#0040ff
+hi Directory guifg=#0030cf
 
 " Title
-hi Title guifg=#cd01cd
+hi Title guifg=#840284
 
 " Match parenthesis
 hi MatchParen guibg=#404040
