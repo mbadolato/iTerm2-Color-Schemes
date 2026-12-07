@@ -1,318 +1,306 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Tanaka — Red and Black · Gallery Zero · CC BY 4.0 · https://bigcactuslabs.github.io/gallery-zero/#tanaka-red-and-black -->
 <plist version="1.0">
 <dict>
 	<key>Ansi 0 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.1765</real>
+		<real>0.176471</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.102</real>
+		<real>0.101961</real>
 		<key>Red Component</key>
-		<real>0.0627</real>
+		<real>0.062745</real>
 	</dict>
 	<key>Ansi 1 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.0039</real>
+		<real>0.003922</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.0431</real>
+		<real>0.043137</real>
 		<key>Red Component</key>
-		<real>0.6706</real>
+		<real>0.670588</real>
 	</dict>
 	<key>Ansi 10 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.4549</real>
+		<real>0.454902</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.5294</real>
+		<real>0.529412</real>
 		<key>Red Component</key>
-		<real>0.4392</real>
+		<real>0.439216</real>
 	</dict>
 	<key>Ansi 11 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.3765</real>
+		<real>0.376471</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.6353</real>
+		<real>0.635294</real>
 		<key>Red Component</key>
-		<real>0.8157</real>
+		<real>0.815686</real>
 	</dict>
 	<key>Ansi 12 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.7569</real>
+		<real>0.756863</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.5059</real>
+		<real>0.505882</real>
 		<key>Red Component</key>
-		<real>0.3333</real>
+		<real>0.333333</real>
 	</dict>
 	<key>Ansi 13 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.4706</real>
+		<real>0.470588</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
 		<real>0.4</real>
 		<key>Red Component</key>
-		<real>0.698</real>
+		<real>0.698039</real>
 	</dict>
 	<key>Ansi 14 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.5725</real>
+		<real>0.572549</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.5255</real>
+		<real>0.52549</real>
 		<key>Red Component</key>
-		<real>0.4039</real>
+		<real>0.403922</real>
 	</dict>
 	<key>Ansi 15 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.9569</real>
+		<real>0.956863</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.9765</real>
+		<real>0.976471</real>
 		<key>Red Component</key>
-		<real>0.9961</real>
+		<real>0.996078</real>
 	</dict>
 	<key>Ansi 2 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.3373</real>
+		<real>0.337255</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.4196</real>
+		<real>0.419608</real>
 		<key>Red Component</key>
-		<real>0.3176</real>
+		<real>0.317647</real>
 	</dict>
 	<key>Ansi 3 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.1529</real>
+		<real>0.152941</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.3765</real>
+		<real>0.376471</real>
 		<key>Red Component</key>
-		<real>0.5373</real>
+		<real>0.537255</real>
 	</dict>
 	<key>Ansi 4 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.6745</real>
+		<real>0.67451</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.3765</real>
+		<real>0.376471</real>
 		<key>Red Component</key>
-		<real>0.2196</real>
+		<real>0.219608</real>
 	</dict>
 	<key>Ansi 5 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.3451</real>
+		<real>0.345098</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.2863</real>
+		<real>0.286275</real>
 		<key>Red Component</key>
-		<real>0.5725</real>
+		<real>0.572549</real>
 	</dict>
 	<key>Ansi 6 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.4588</real>
+		<real>0.458824</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.4078</real>
+		<real>0.407843</real>
 		<key>Red Component</key>
-		<real>0.2902</real>
+		<real>0.290196</real>
 	</dict>
 	<key>Ansi 7 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.5922</real>
+		<real>0.694118</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.6667</real>
+		<real>0.768627</real>
 		<key>Red Component</key>
-		<real>0.7333</real>
+		<real>0.835294</real>
 	</dict>
 	<key>Ansi 8 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.5176</real>
+		<real>0.517647</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.4471</real>
+		<real>0.447059</real>
 		<key>Red Component</key>
-		<real>0.4078</real>
+		<real>0.407843</real>
 	</dict>
 	<key>Ansi 9 Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.0039</real>
+		<real>0.003922</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.2706</real>
+		<real>0.270588</real>
 		<key>Red Component</key>
-		<real>0.8588</real>
+		<real>0.858824</real>
 	</dict>
 	<key>Background Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.8706</real>
+		<real>0.870588</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.9255</real>
+		<real>0.92549</real>
 		<key>Red Component</key>
-		<real>0.9725</real>
+		<real>0.972549</real>
 	</dict>
 	<key>Bold Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.0314</real>
+		<real>0.031373</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.0392</real>
+		<real>0.039216</real>
 		<key>Red Component</key>
-		<real>0.0824</real>
+		<real>0.082353</real>
 	</dict>
 	<key>Cursor Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.0039</real>
+		<real>0.003922</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
 		<real>0.2</real>
 		<key>Red Component</key>
-		<real>0.8549</real>
-	</dict>
-	<key>Cursor Guide Color</key>
-	<dict>
-		<key>Alpha Component</key>
-		<real>1</real>
-		<key>Blue Component</key>
-		<real>0.0039</real>
-		<key>Color Space</key>
-		<string>sRGB</string>
-		<key>Green Component</key>
-		<real>0.2</real>
-		<key>Red Component</key>
-		<real>0.8549</real>
+		<real>0.854902</real>
 	</dict>
 	<key>Cursor Text Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.8706</real>
+		<real>0.870588</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.9255</real>
+		<real>0.92549</real>
 		<key>Red Component</key>
-		<real>0.9725</real>
+		<real>0.972549</real>
 	</dict>
 	<key>Foreground Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.0784</real>
+		<real>0.078431</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.0902</real>
+		<real>0.090196</real>
 		<key>Red Component</key>
-		<real>0.1373</real>
+		<real>0.137255</real>
 	</dict>
 	<key>Selected Text Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.0784</real>
+		<real>0.078431</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.0902</real>
+		<real>0.090196</real>
 		<key>Red Component</key>
-		<real>0.1373</real>
+		<real>0.137255</real>
 	</dict>
 	<key>Selection Color</key>
 	<dict>
 		<key>Alpha Component</key>
-		<real>1</real>
+		<real>1.0</real>
 		<key>Blue Component</key>
-		<real>0.7765</real>
+		<real>0.776471</real>
 		<key>Color Space</key>
 		<string>sRGB</string>
 		<key>Green Component</key>
-		<real>0.8039</real>
+		<real>0.803922</real>
 		<key>Red Component</key>
-		<real>0.9569</real>
+		<real>0.956863</real>
 	</dict>
 </dict>
 </plist>

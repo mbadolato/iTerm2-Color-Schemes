@@ -1435,3 +1435,17 @@ The Trinity theme was created by Mark Badolato.
 The Quiet Momentum theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
 
 The Quiet Momentum Lavender theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The Tanaka — Electric Dress theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Gate of Hell theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Late Clarity theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Neon District theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Red and Black theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — Thanks Sam theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
+
+The Tanaka — The Void theme was created by [BigCactusLabs](https://github.com/BigCactusLabs/gallery-zero).
