@@ -1,0 +1,41 @@
+(
+    name: "Clear Paper",
+    foreground: "#1a1713",
+    background: "#faf7f0",
+    cursor: "#1a1713",
+    bright_foreground: "#1a1713",
+    dim_foreground: "#4a4239",
+
+    normal: (
+        black: "#1a1713",
+        red: "#891919",
+        green: "#095225",
+        yellow: "#594300",
+        blue: "#0a3c8c",
+        magenta: "#6b1a63",
+        cyan: "#004d61",
+        white: "#3d372f"
+    ),
+
+    bright: (
+        black: "#4a4239",
+        red: "#8b171c",
+        green: "#095227",
+        yellow: "#5a4300",
+        blue: "#13419a",
+        magenta: "#781e72",
+        cyan: "#004d62",
+        white: "#26221c"
+    ),
+
+    dim: (
+        black: "#1a1713",
+        red: "#891919",
+        green: "#095225",
+        yellow: "#594300",
+        blue: "#0a3c8c",
+        magenta: "#6b1a63",
+        cyan: "#004d61",
+        white: "#3d372f"
+    ),
+)

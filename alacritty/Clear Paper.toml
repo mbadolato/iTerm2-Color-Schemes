@@ -1,0 +1,33 @@
+# Colors (Clear Paper)
+
+[colors.bright]
+black = '#4a4239'
+blue = '#13419a'
+cyan = '#004d62'
+green = '#095227'
+magenta = '#781e72'
+red = '#8b171c'
+white = '#26221c'
+yellow = '#5a4300'
+
+[colors.cursor]
+cursor = '#1a1713'
+text = '#faf7f0'
+
+[colors.normal]
+black = '#1a1713'
+blue = '#0a3c8c'
+cyan = '#004d61'
+green = '#095225'
+magenta = '#6b1a63'
+red = '#891919'
+white = '#3d372f'
+yellow = '#594300'
+
+[colors.primary]
+background = '#faf7f0'
+foreground = '#1a1713'
+
+[colors.selection]
+background = '#f5e08c'
+text = '#1a1713'

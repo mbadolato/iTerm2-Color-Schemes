@@ -4064,6 +4064,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/clear-light.png)
 
+### Clear Paper
+
+![Screenshot](/screenshots/clear-paper.png)
+
 ### Clearsight Light
 
 ![Screenshot](/screenshots/clearsight-light.png)
