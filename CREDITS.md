@@ -101,6 +101,8 @@ The Chester theme was created by [KH](https://github.com/spectralkh)
 
 The Citruszest theme was created by [zootedb0t](https://github.com/zootedb0t)
 
+The Clear Paper theme was created by [Chirag Singhal](https://github.com/chirag127/clear-paper)
+
 The CLRS theme was created by [jasonlong](https://github.com/jasonlong/iterm-clrs)
 
 The Cobalt2 theme was created by [wesbos](https://github.com/wesbos/Cobalt2-iterm)
