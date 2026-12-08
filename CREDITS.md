@@ -1437,3 +1437,5 @@ The Trinity theme was created by Mark Badolato.
 The Quiet Momentum theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
 
 The Quiet Momentum Lavender theme was created by [Mark Badolato](https://terminalthemes.com/users/01M38A2BPFG85ZT6EQ6PFA2WTM).
+
+The High Ocean theme was created by [TmNguyen12](https://github.com/TmNguyen12/high-ocean).
