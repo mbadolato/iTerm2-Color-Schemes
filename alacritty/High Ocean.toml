@@ -1,0 +1,33 @@
+# Colors (High Ocean)
+
+[colors.bright]
+black = '#8fa1b0'
+blue = '#96c4ee'
+cyan = '#8fdcd3'
+green = '#b2dca0'
+magenta = '#d3b3e6'
+red = '#f2a596'
+white = '#f4f1ea'
+yellow = '#ecd197'
+
+[colors.cursor]
+cursor = '#e3e7ea'
+text = '#1f2d3a'
+
+[colors.normal]
+black = '#16212b'
+blue = '#78b2e8'
+cyan = '#6fcfc4'
+green = '#9bcf86'
+magenta = '#c39be0'
+red = '#ec8a7a'
+white = '#c9d1d8'
+yellow = '#e3c07a'
+
+[colors.primary]
+background = '#1f2d3a'
+foreground = '#e3e7ea'
+
+[colors.selection]
+background = '#3d566a'
+text = '#f4f1ea'

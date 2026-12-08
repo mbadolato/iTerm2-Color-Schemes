@@ -1,0 +1,41 @@
+(
+    name: "High Ocean",
+    foreground: "#e3e7ea",
+    background: "#1f2d3a",
+    cursor: "#e3e7ea",
+    bright_foreground: "#e3e7ea",
+    dim_foreground: "#8fa1b0",
+
+    normal: (
+        black: "#16212b",
+        red: "#ec8a7a",
+        green: "#9bcf86",
+        yellow: "#e3c07a",
+        blue: "#78b2e8",
+        magenta: "#c39be0",
+        cyan: "#6fcfc4",
+        white: "#c9d1d8"
+    ),
+
+    bright: (
+        black: "#8fa1b0",
+        red: "#f2a596",
+        green: "#b2dca0",
+        yellow: "#ecd197",
+        blue: "#96c4ee",
+        magenta: "#d3b3e6",
+        cyan: "#8fdcd3",
+        white: "#f4f1ea"
+    ),
+
+    dim: (
+        black: "#16212b",
+        red: "#ec8a7a",
+        green: "#9bcf86",
+        yellow: "#e3c07a",
+        blue: "#78b2e8",
+        magenta: "#c39be0",
+        cyan: "#6fcfc4",
+        white: "#c9d1d8"
+    ),
+)
