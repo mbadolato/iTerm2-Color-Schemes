@@ -1,0 +1,41 @@
+(
+    name: "Kurayami Original",
+    foreground: "#e2e2ee",
+    background: "#0d0d12",
+    cursor: "#ff2e63",
+    bright_foreground: "#e2e2ee",
+    dim_foreground: "#5c5c70",
+
+    normal: (
+        black: "#171721",
+        red: "#fb4934",
+        green: "#36f57a",
+        yellow: "#fabd2f",
+        blue: "#83a598",
+        magenta: "#d3869b",
+        cyan: "#9ec0cc",
+        white: "#fe8019"
+    ),
+
+    bright: (
+        black: "#5c5c70",
+        red: "#ff7a7a",
+        green: "#4de096",
+        yellow: "#fff59d",
+        blue: "#82c4ff",
+        magenta: "#ff6b93",
+        cyan: "#5ef2ef",
+        white: "#ffffff"
+    ),
+
+    dim: (
+        black: "#171721",
+        red: "#fb4934",
+        green: "#36f57a",
+        yellow: "#fabd2f",
+        blue: "#83a598",
+        magenta: "#d3869b",
+        cyan: "#9ec0cc",
+        white: "#fe8019"
+    ),
+)

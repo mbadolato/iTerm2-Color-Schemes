@@ -1620,6 +1620,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/kujichagulia.png)
 
+### Kurayami Original
+
+![Screenshot](/screenshots/kurayami-original.png)
+
 ### Kurokula
 
 ![Screenshot](/screenshots/kurokula.png)

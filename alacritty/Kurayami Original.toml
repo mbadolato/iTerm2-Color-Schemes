@@ -1,0 +1,33 @@
+# Colors (Kurayami Original)
+
+[colors.bright]
+black = '#5c5c70'
+blue = '#82c4ff'
+cyan = '#5ef2ef'
+green = '#4de096'
+magenta = '#ff6b93'
+red = '#ff7a7a'
+white = '#ffffff'
+yellow = '#fff59d'
+
+[colors.cursor]
+cursor = '#ff2e63'
+text = '#0d0d12'
+
+[colors.normal]
+black = '#171721'
+blue = '#83a598'
+cyan = '#9ec0cc'
+green = '#36f57a'
+magenta = '#d3869b'
+red = '#fb4934'
+white = '#fe8019'
+yellow = '#fabd2f'
+
+[colors.primary]
+background = '#0d0d12'
+foreground = '#e2e2ee'
+
+[colors.selection]
+background = '#ffa8be'
+text = '#0d0d12'
