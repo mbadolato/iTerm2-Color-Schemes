@@ -14,47 +14,47 @@ let g:colors_name = "Blade-Runner"
 hi Normal guifg=#e8eef5 guibg=#141a28
 
 " Syntax highlighting groups
-hi Comment guifg=#606d80
-hi Constant guifg=#f0b040
+hi Comment guifg=#606870
+hi Constant guifg=#ffd088
 hi Identifier guifg=#3878d0
-hi Statement guifg=#ff6488
-hi PreProc guifg=#ff88b4
+hi Statement guifg=#ff876d
+hi PreProc guifg=#ff83a8
 hi Type guifg=#72e7cc
-hi Special guifg=#8ce6f5
-hi Underlined guifg=#80a8d0 gui=underline
+hi Special guifg=#84f9fc
+hi Underlined guifg=#62c8ff gui=underline
 hi Error guifg=#f2245c guibg=#141a28
-hi Todo guifg=#f8d080 guibg=#141a28
+hi Todo guifg=#fef998 guibg=#141a28
 
 " Additional groups for better compatibility
 hi String guifg=#34ba9a
 hi Character guifg=#34ba9a
-hi Number guifg=#f0b040
-hi Boolean guifg=#f0b040
-hi Float guifg=#f0b040
+hi Number guifg=#ffd088
+hi Boolean guifg=#ffd088
+hi Float guifg=#ffd088
 
 hi Function guifg=#3878d0
 
-hi Conditional guifg=#ff6488
-hi Repeat guifg=#ff6488
-hi Label guifg=#ff6488
+hi Conditional guifg=#ff876d
+hi Repeat guifg=#ff876d
+hi Label guifg=#ff876d
 hi Operator guifg=#e8eef5
-hi Keyword guifg=#ff6488
+hi Keyword guifg=#ff876d
 hi Exception guifg=#f2245c
 
-hi Include guifg=#ff88b4
-hi Define guifg=#ff88b4
-hi Macro guifg=#ff88b4
-hi PreCondit guifg=#ff88b4
+hi Include guifg=#ff83a8
+hi Define guifg=#ff83a8
+hi Macro guifg=#ff83a8
+hi PreCondit guifg=#ff83a8
 
 hi StorageClass guifg=#72e7cc
 hi Structure guifg=#72e7cc
 hi Typedef guifg=#72e7cc
 
-hi SpecialChar guifg=#8ce6f5
-hi Tag guifg=#8ce6f5
+hi SpecialChar guifg=#84f9fc
+hi Tag guifg=#84f9fc
 hi Delimiter guifg=#e8eef5
-hi SpecialComment guifg=#606d80
-hi Debug guifg=#f8d080
+hi SpecialComment guifg=#606870
+hi Debug guifg=#fef998
 
 hi Ignore guifg=#141a28
 
@@ -67,47 +67,47 @@ hi CursorColumn guibg=#1858a8
 hi Visual guibg=#1858a8
 
 " Search highlighting
-hi Search guibg=#f8d080 guifg=#141a28
-hi IncSearch guibg=#f8d080 guifg=#141a28
+hi Search guibg=#fef998 guifg=#141a28
+hi IncSearch guibg=#fef998 guifg=#141a28
 
 " Line numbers
-hi LineNr guifg=#606d80
+hi LineNr guifg=#606870
 hi CursorLineNr guifg=#e8eef5
 
 " Status line
-hi StatusLine guifg=#e8eef5 guibg=#606d80
-hi StatusLineNC guifg=#606d80 guibg=#141a28
+hi StatusLine guifg=#e8eef5 guibg=#606870
+hi StatusLineNC guifg=#606870 guibg=#141a28
 
 " Tab line
-hi TabLine guifg=#606d80 guibg=#141a28
+hi TabLine guifg=#606870 guibg=#141a28
 hi TabLineSel guifg=#e8eef5 guibg=#1858a8
 hi TabLineFill guibg=#141a28
 
 " Popup menu
-hi Pmenu guifg=#e8eef5 guibg=#606d80
+hi Pmenu guifg=#e8eef5 guibg=#606870
 hi PmenuSel guifg=#141a28 guibg=#1858a8
-hi PmenuSbar guibg=#606d80
+hi PmenuSbar guibg=#606870
 hi PmenuThumb guibg=#e8eef5
 
 " Diff highlighting
 hi DiffAdd guibg=#34ba9a
-hi DiffChange guibg=#f0b040
+hi DiffChange guibg=#ffd088
 hi DiffDelete guibg=#f2245c
 hi DiffText guibg=#3878d0
 
 " Fold highlighting
-hi Folded guifg=#606d80 guibg=#141a28
-hi FoldColumn guifg=#606d80 guibg=#141a28
+hi Folded guifg=#606870 guibg=#141a28
+hi FoldColumn guifg=#606870 guibg=#141a28
 
 " Spell checking
 hi SpellBad gui=undercurl guisp=#f2245c
 hi SpellCap gui=undercurl guisp=#3878d0
 hi SpellRare gui=undercurl guisp=#ff2870
-hi SpellLocal gui=undercurl guisp=#20c8d0
+hi SpellLocal gui=undercurl guisp=#1db6bd
 
 " Error and warning messages
 hi ErrorMsg guifg=#f2245c
-hi WarningMsg guifg=#f0b040
+hi WarningMsg guifg=#ffd088
 hi MoreMsg guifg=#3878d0
 hi Question guifg=#34ba9a
 
@@ -121,7 +121,7 @@ hi Directory guifg=#3878d0
 hi Title guifg=#ff2870
 
 " Match parenthesis
-hi MatchParen guibg=#606d80
+hi MatchParen guibg=#606870
 
 " Sign column
-hi SignColumn guifg=#606d80 guibg=#141a28
+hi SignColumn guifg=#606870 guibg=#141a28

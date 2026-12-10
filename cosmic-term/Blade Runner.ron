@@ -4,27 +4,27 @@
     background: "#141a28",
     cursor: "#ff2870",
     bright_foreground: "#e8eef5",
-    dim_foreground: "#606d80",
+    dim_foreground: "#606870",
 
     normal: (
         black: "#3b4658",
         red: "#f2245c",
         green: "#34ba9a",
-        yellow: "#f0b040",
+        yellow: "#ffd088",
         blue: "#3878d0",
         magenta: "#ff2870",
-        cyan: "#20c8d0",
+        cyan: "#1db6bd",
         white: "#e8eef5"
     ),
 
     bright: (
-        black: "#606d80",
-        red: "#ff6488",
+        black: "#606870",
+        red: "#ff876d",
         green: "#72e7cc",
-        yellow: "#f8d080",
-        blue: "#80a8d0",
-        magenta: "#ff88b4",
-        cyan: "#8ce6f5",
+        yellow: "#fef998",
+        blue: "#62c8ff",
+        magenta: "#ff83a8",
+        cyan: "#84f9fc",
         white: "#ffffff"
     ),
 
@@ -32,10 +32,10 @@
         black: "#3b4658",
         red: "#f2245c",
         green: "#34ba9a",
-        yellow: "#f0b040",
+        yellow: "#ffd088",
         blue: "#3878d0",
         magenta: "#ff2870",
-        cyan: "#20c8d0",
+        cyan: "#1db6bd",
         white: "#e8eef5"
     ),
 )

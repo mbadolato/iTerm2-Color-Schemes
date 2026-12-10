@@ -1,14 +1,14 @@
 # Colors (Blade Runner)
 
 [colors.bright]
-black = '#606d80'
-blue = '#80a8d0'
-cyan = '#8ce6f5'
+black = '#606870'
+blue = '#62c8ff'
+cyan = '#84f9fc'
 green = '#72e7cc'
-magenta = '#ff88b4'
-red = '#ff6488'
+magenta = '#ff83a8'
+red = '#ff876d'
 white = '#ffffff'
-yellow = '#f8d080'
+yellow = '#fef998'
 
 [colors.cursor]
 cursor = '#ff2870'
@@ -17,12 +17,12 @@ text = '#141a28'
 [colors.normal]
 black = '#3b4658'
 blue = '#3878d0'
-cyan = '#20c8d0'
+cyan = '#1db6bd'
 green = '#34ba9a'
 magenta = '#ff2870'
 red = '#f2245c'
 white = '#e8eef5'
-yellow = '#f0b040'
+yellow = '#ffd088'
 
 [colors.primary]
 background = '#141a28'
