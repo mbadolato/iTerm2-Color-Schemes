@@ -1,0 +1,41 @@
+(
+    name: "Karawang Industrial",
+    foreground: "#dce3ea",
+    background: "#1e242b",
+    cursor: "#e5a952",
+    bright_foreground: "#dce3ea",
+    dim_foreground: "#5f6d7a",
+
+    normal: (
+        black: "#252c35",
+        red: "#e87a64",
+        green: "#34d399",
+        yellow: "#e5a952",
+        blue: "#56b6c2",
+        magenta: "#b49bf5",
+        cyan: "#2dd4bf",
+        white: "#c8d1da"
+    ),
+
+    bright: (
+        black: "#5f6d7a",
+        red: "#f59885",
+        green: "#6ee7b7",
+        yellow: "#f2ca85",
+        blue: "#7ad0dc",
+        magenta: "#cbb9f8",
+        cyan: "#5eead4",
+        white: "#dce3ea"
+    ),
+
+    dim: (
+        black: "#252c35",
+        red: "#e87a64",
+        green: "#34d399",
+        yellow: "#e5a952",
+        blue: "#56b6c2",
+        magenta: "#b49bf5",
+        cyan: "#2dd4bf",
+        white: "#c8d1da"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (Karawang Pakisjaya)
+
+[colors.bright]
+black = '#56665e'
+blue = '#0284c7'
+cyan = '#0d9488'
+green = '#059669'
+magenta = '#7c3aed'
+red = '#d14635'
+white = '#f7f5ee'
+yellow = '#b45309'
+
+[colors.cursor]
+cursor = '#047857'
+text = '#ffffff'
+
+[colors.normal]
+black = '#161b18'
+blue = '#0369a1'
+cyan = '#0f766e'
+green = '#047857'
+magenta = '#6d28d9'
+red = '#b93829'
+white = '#b6bab6'
+yellow = '#9a4809'
+
+[colors.primary]
+background = '#f7f5ee'
+foreground = '#161b18'
+
+[colors.selection]
+background = '#dcece3'
+text = '#161b18'

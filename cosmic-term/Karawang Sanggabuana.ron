@@ -1,0 +1,41 @@
+(
+    name: "Karawang Sanggabuana",
+    foreground: "#e4ece7",
+    background: "#090e0c",
+    cursor: "#34d399",
+    bright_foreground: "#e4ece7",
+    dim_foreground: "#556c60",
+
+    normal: (
+        black: "#101714",
+        red: "#e87a64",
+        green: "#34d399",
+        yellow: "#e5b567",
+        blue: "#56ccf2",
+        magenta: "#b49bf5",
+        cyan: "#2dd4bf",
+        white: "#c8d6ce"
+    ),
+
+    bright: (
+        black: "#556c60",
+        red: "#f59885",
+        green: "#6ee7b7",
+        yellow: "#f2ca85",
+        blue: "#7dd8f6",
+        magenta: "#cbb9f8",
+        cyan: "#5eead4",
+        white: "#e4ece7"
+    ),
+
+    dim: (
+        black: "#101714",
+        red: "#e87a64",
+        green: "#34d399",
+        yellow: "#e5b567",
+        blue: "#56ccf2",
+        magenta: "#b49bf5",
+        cyan: "#2dd4bf",
+        white: "#c8d6ce"
+    ),
+)

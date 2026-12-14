@@ -1,0 +1,41 @@
+(
+    name: "Karawang Pakisjaya",
+    foreground: "#161b18",
+    background: "#f7f5ee",
+    cursor: "#047857",
+    bright_foreground: "#161b18",
+    dim_foreground: "#56665e",
+
+    normal: (
+        black: "#161b18",
+        red: "#b93829",
+        green: "#047857",
+        yellow: "#9a4809",
+        blue: "#0369a1",
+        magenta: "#6d28d9",
+        cyan: "#0f766e",
+        white: "#b6bab6"
+    ),
+
+    bright: (
+        black: "#56665e",
+        red: "#d14635",
+        green: "#059669",
+        yellow: "#b45309",
+        blue: "#0284c7",
+        magenta: "#7c3aed",
+        cyan: "#0d9488",
+        white: "#f7f5ee"
+    ),
+
+    dim: (
+        black: "#161b18",
+        red: "#b93829",
+        green: "#047857",
+        yellow: "#9a4809",
+        blue: "#0369a1",
+        magenta: "#6d28d9",
+        cyan: "#0f766e",
+        white: "#b6bab6"
+    ),
+)

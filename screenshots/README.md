@@ -1540,6 +1540,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/karasu-night.png)
 
+### Karawang Industrial
+
+![Screenshot](/screenshots/karawang-industrial.png)
+
+### Karawang Sanggabuana
+
+![Screenshot](/screenshots/karawang-sanggabuana.png)
+
 ### Karazuri Umi
 
 ![Screenshot](/screenshots/karazuri-umi.png)
@@ -4165,6 +4173,10 @@ The screenshots are categorized.
 ### Karasu Snow
 
 ![Screenshot](/screenshots/karasu-snow.png)
+
+### Karawang Pakisjaya
+
+![Screenshot](/screenshots/karawang-pakisjaya.png)
 
 ### Karazuri Kami
 

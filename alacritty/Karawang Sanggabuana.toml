@@ -1,0 +1,33 @@
+# Colors (Karawang Sanggabuana)
+
+[colors.bright]
+black = '#556c60'
+blue = '#7dd8f6'
+cyan = '#5eead4'
+green = '#6ee7b7'
+magenta = '#cbb9f8'
+red = '#f59885'
+white = '#e4ece7'
+yellow = '#f2ca85'
+
+[colors.cursor]
+cursor = '#34d399'
+text = '#05140e'
+
+[colors.normal]
+black = '#101714'
+blue = '#56ccf2'
+cyan = '#2dd4bf'
+green = '#34d399'
+magenta = '#b49bf5'
+red = '#e87a64'
+white = '#c8d6ce'
+yellow = '#e5b567'
+
+[colors.primary]
+background = '#090e0c'
+foreground = '#e4ece7'
+
+[colors.selection]
+background = '#1f2e27'
+text = '#e4ece7'
