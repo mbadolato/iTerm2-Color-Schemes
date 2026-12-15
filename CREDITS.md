@@ -1465,3 +1465,5 @@ The Mulberry Room theme was created by Mark Badolato.
 The Periwinkle Postscript theme was created by Mark Badolato.
 
 The Petrol Hours theme was created by Mark Badolato.
+
+The Stag Dark theme was created by [AntlerCode](https://github.com/AntlerCode) as part of [Stag Theme](https://github.com/AntlerCode/stag-theme).
