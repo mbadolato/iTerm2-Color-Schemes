@@ -1,0 +1,41 @@
+(
+    name: "Stag Dark",
+    foreground: "#d0d3cf",
+    background: "#1a1a1b",
+    cursor: "#b87333",
+    bright_foreground: "#d0d3cf",
+    dim_foreground: "#7d8a8c",
+
+    normal: (
+        black: "#242426",
+        red: "#9e3a3e",
+        green: "#4a9e5c",
+        yellow: "#d9be8e",
+        blue: "#7f9cf5",
+        magenta: "#c9a0dc",
+        cyan: "#f2b43c",
+        white: "#9a9c98"
+    ),
+
+    bright: (
+        black: "#7d8a8c",
+        red: "#ffa24a",
+        green: "#4a9e5c",
+        yellow: "#f2b43c",
+        blue: "#6fc3c7",
+        magenta: "#9e3a3e",
+        cyan: "#f2b43c",
+        white: "#d0d3cf"
+    ),
+
+    dim: (
+        black: "#242426",
+        red: "#9e3a3e",
+        green: "#4a9e5c",
+        yellow: "#d9be8e",
+        blue: "#7f9cf5",
+        magenta: "#c9a0dc",
+        cyan: "#f2b43c",
+        white: "#9a9c98"
+    ),
+)

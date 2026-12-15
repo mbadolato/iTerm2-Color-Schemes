@@ -3124,6 +3124,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/srcery.png)
 
+### Stag Dark
+
+![Screenshot](/screenshots/stag-dark.png)
+
 ### Stairway Skies
 
 ![Screenshot](/screenshots/stairway-skies.png)

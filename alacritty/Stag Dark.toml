@@ -1,0 +1,33 @@
+# Colors (Stag Dark)
+
+[colors.bright]
+black = '#7d8a8c'
+blue = '#6fc3c7'
+cyan = '#f2b43c'
+green = '#4a9e5c'
+magenta = '#9e3a3e'
+red = '#ffa24a'
+white = '#d0d3cf'
+yellow = '#f2b43c'
+
+[colors.cursor]
+cursor = '#b87333'
+text = '#1a1a1b'
+
+[colors.normal]
+black = '#242426'
+blue = '#7f9cf5'
+cyan = '#f2b43c'
+green = '#4a9e5c'
+magenta = '#c9a0dc'
+red = '#9e3a3e'
+white = '#9a9c98'
+yellow = '#d9be8e'
+
+[colors.primary]
+background = '#1a1a1b'
+foreground = '#d0d3cf'
+
+[colors.selection]
+background = '#513923'
+text = '#d0d3cf'
