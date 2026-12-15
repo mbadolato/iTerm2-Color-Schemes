@@ -1,0 +1,41 @@
+(
+    name: "Juniper Glass",
+    foreground: "#34383a",
+    background: "#d8e9e4",
+    cursor: "#6c4f26",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#753a3e",
+        green: "#41644d",
+        yellow: "#6c4f26",
+        blue: "#37577c",
+        magenta: "#6d4569",
+        cyan: "#28666b",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#592c2f",
+        green: "#314c3b",
+        yellow: "#523c1d",
+        blue: "#2a425e",
+        magenta: "#533450",
+        cyan: "#1e4e51",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#753a3e",
+        green: "#41644d",
+        yellow: "#6c4f26",
+        blue: "#37577c",
+        magenta: "#6d4569",
+        cyan: "#28666b",
+        white: "#54504c"
+    ),
+)

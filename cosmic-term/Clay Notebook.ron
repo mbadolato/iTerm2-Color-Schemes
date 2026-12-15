@@ -1,0 +1,41 @@
+(
+    name: "Clay Notebook",
+    foreground: "#34383a",
+    background: "#e6ccc5",
+    cursor: "#755028",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#903d4e",
+        green: "#415f40",
+        yellow: "#755028",
+        blue: "#385a81",
+        magenta: "#704c72",
+        cyan: "#276067",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#6d2e3b",
+        green: "#314831",
+        yellow: "#593d1e",
+        blue: "#2b4462",
+        magenta: "#553a57",
+        cyan: "#1e494e",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#903d4e",
+        green: "#415f40",
+        yellow: "#755028",
+        blue: "#385a81",
+        magenta: "#704c72",
+        cyan: "#276067",
+        white: "#54504c"
+    ),
+)

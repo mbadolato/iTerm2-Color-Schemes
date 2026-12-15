@@ -1,0 +1,33 @@
+# Colors (Mulberry Room)
+
+[colors.bright]
+black = '#969999'
+blue = '#c1cfe7'
+cyan = '#b5d8d1'
+green = '#cbd4b5'
+magenta = '#d7bce5'
+red = '#e8b5bf'
+white = '#d3d6cf'
+yellow = '#ead0aa'
+
+[colors.cursor]
+cursor = '#e3c18f'
+text = '#412638'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#adc0df'
+cyan = '#9dccc3'
+green = '#bbc79e'
+magenta = '#cba7dd'
+red = '#e19dab'
+white = '#c5c9c0'
+yellow = '#e3c18f'
+
+[colors.primary]
+background = '#412638'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#604a57'
+text = '#dedcd3'

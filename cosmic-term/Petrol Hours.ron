@@ -1,0 +1,41 @@
+(
+    name: "Petrol Hours",
+    foreground: "#dedcd3",
+    background: "#143941",
+    cursor: "#e4c58c",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b4babb",
+
+    normal: (
+        black: "#9ca4a5",
+        red: "#e49d91",
+        green: "#b5cca0",
+        yellow: "#e4c58c",
+        blue: "#a1c3e3",
+        magenta: "#cdb0d8",
+        cyan: "#94d3c5",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b4babb",
+        red: "#eab5ab",
+        green: "#c7d8b7",
+        yellow: "#ead3a8",
+        blue: "#b8d1ea",
+        magenta: "#d9c3e1",
+        cyan: "#aeded3",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#9ca4a5",
+        red: "#e49d91",
+        green: "#b5cca0",
+        yellow: "#e4c58c",
+        blue: "#a1c3e3",
+        magenta: "#cdb0d8",
+        cyan: "#94d3c5",
+        white: "#c5c9c0"
+    ),
+)

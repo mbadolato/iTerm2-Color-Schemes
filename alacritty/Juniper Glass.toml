@@ -1,0 +1,33 @@
+# Colors (Juniper Glass)
+
+[colors.bright]
+black = '#313434'
+blue = '#2a425e'
+cyan = '#1e4e51'
+green = '#314c3b'
+magenta = '#533450'
+red = '#592c2f'
+white = '#403d3a'
+yellow = '#523c1d'
+
+[colors.cursor]
+cursor = '#6c4f26'
+text = '#d8e9e4'
+
+[colors.normal]
+black = '#414444'
+blue = '#37577c'
+cyan = '#28666b'
+green = '#41644d'
+magenta = '#6d4569'
+red = '#753a3e'
+white = '#54504c'
+yellow = '#6c4f26'
+
+[colors.primary]
+background = '#d8e9e4'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#37577c'
+text = '#ffffff'

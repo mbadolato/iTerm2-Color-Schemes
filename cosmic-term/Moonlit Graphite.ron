@@ -1,0 +1,41 @@
+(
+    name: "Moonlit Graphite",
+    foreground: "#dedcd3",
+    background: "#222c37",
+    cursor: "#e1c891",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c5cbcb",
+
+    normal: (
+        black: "#b3baba",
+        red: "#e2abac",
+        green: "#b4cba5",
+        yellow: "#e1c891",
+        blue: "#a4c2e2",
+        magenta: "#cab3dd",
+        cyan: "#9ad1ca",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c5cbcb",
+        red: "#e9bfc0",
+        green: "#c6d7bb",
+        yellow: "#e8d5ab",
+        blue: "#bad1e9",
+        magenta: "#d7c5e5",
+        cyan: "#b2dcd7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#b3baba",
+        red: "#e2abac",
+        green: "#b4cba5",
+        yellow: "#e1c891",
+        blue: "#a4c2e2",
+        magenta: "#cab3dd",
+        cyan: "#9ad1ca",
+        white: "#c5c9c0"
+    ),
+)

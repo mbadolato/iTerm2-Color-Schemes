@@ -1,0 +1,33 @@
+# Colors (Moonlit Graphite)
+
+[colors.bright]
+black = '#c5cbcb'
+blue = '#bad1e9'
+cyan = '#b2dcd7'
+green = '#c6d7bb'
+magenta = '#d7c5e5'
+red = '#e9bfc0'
+white = '#d3d6cf'
+yellow = '#e8d5ab'
+
+[colors.cursor]
+cursor = '#e1c891'
+text = '#222c37'
+
+[colors.normal]
+black = '#b3baba'
+blue = '#a4c2e2'
+cyan = '#9ad1ca'
+green = '#b4cba5'
+magenta = '#cab3dd'
+red = '#e2abac'
+white = '#c5c9c0'
+yellow = '#e1c891'
+
+[colors.primary]
+background = '#222c37'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#484f56'
+text = '#dedcd3'

@@ -1,0 +1,33 @@
+# Colors (Cobalt Reverie)
+
+[colors.bright]
+black = '#b8bebe'
+blue = '#bfd6f3'
+cyan = '#b7e1db'
+green = '#caddb5'
+magenta = '#dcc5ec'
+red = '#ebb8bf'
+white = '#d3d6cf'
+yellow = '#eedbad'
+
+[colors.cursor]
+cursor = '#e9d093'
+text = '#233a67'
+
+[colors.normal]
+black = '#a1a9aa'
+blue = '#abc9ef'
+cyan = '#a0d7d0'
+green = '#b9d29e'
+magenta = '#d1b3e6'
+red = '#e5a1ab'
+white = '#c5c9c0'
+yellow = '#e9d093'
+
+[colors.primary]
+background = '#233a67'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#485a7d'
+text = '#dedcd3'

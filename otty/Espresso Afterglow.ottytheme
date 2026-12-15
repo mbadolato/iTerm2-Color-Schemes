@@ -1,0 +1,17 @@
+[meta]
+name = "Espresso Afterglow"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#30231e"
+palette = [
+    "#151b1b", "#dea38f", "#b9c69e", "#e6c28c",
+    "#a9bfd2", "#caaac4", "#9ac7bc", "#c5c9c0",
+    "#8c8f8f", "#e6b9aa", "#cad4b5", "#ecd1a8",
+    "#becedd", "#d7bed2", "#b2d4cc", "#d3d6cf",
+]
+cursor = "#e6c28c"
+cursor-text = "#30231e"
+selection-background = "#534842"
+selection-foreground = "#dedcd3"

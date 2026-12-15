@@ -1,0 +1,41 @@
+(
+    name: "Mulberry Room",
+    foreground: "#dedcd3",
+    background: "#412638",
+    cursor: "#e3c18f",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#969999",
+
+    normal: (
+        black: "#151b1b",
+        red: "#e19dab",
+        green: "#bbc79e",
+        yellow: "#e3c18f",
+        blue: "#adc0df",
+        magenta: "#cba7dd",
+        cyan: "#9dccc3",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#969999",
+        red: "#e8b5bf",
+        green: "#cbd4b5",
+        yellow: "#ead0aa",
+        blue: "#c1cfe7",
+        magenta: "#d7bce5",
+        cyan: "#b5d8d1",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#e19dab",
+        green: "#bbc79e",
+        yellow: "#e3c18f",
+        blue: "#adc0df",
+        magenta: "#cba7dd",
+        cyan: "#9dccc3",
+        white: "#c5c9c0"
+    ),
+)

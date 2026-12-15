@@ -1,0 +1,43 @@
+!
+! Moonlit Graphite
+!
+*.foreground:  #dedcd3
+*.background:  #222c37
+*.cursorColor: #e1c891
+!
+! Black
+*.color0:      #b3baba
+*.color8:      #c5cbcb
+!
+! Red
+*.color1:      #e2abac
+*.color9:      #e9bfc0
+!
+! Green
+*.color2:      #b4cba5
+*.color10:     #c6d7bb
+!
+! Yellow
+*.color3:      #e1c891
+*.color11:     #e8d5ab
+!
+! Blue
+*.color4:      #a4c2e2
+*.color12:     #bad1e9
+!
+! Magenta
+*.color5:      #cab3dd
+*.color13:     #d7c5e5
+!
+! Cyan
+*.color6:      #9ad1ca
+*.color14:     #b2dcd7
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

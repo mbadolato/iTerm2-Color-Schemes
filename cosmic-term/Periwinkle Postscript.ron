@@ -1,0 +1,41 @@
+(
+    name: "Periwinkle Postscript",
+    foreground: "#34383a",
+    background: "#dfe3f7",
+    cursor: "#5f421e",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#76323f",
+        green: "#354e31",
+        yellow: "#5f421e",
+        blue: "#31486c",
+        magenta: "#5b3e5f",
+        cyan: "#1f4f52",
+        white: "#4b4744"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#5a2630",
+        green: "#283b25",
+        yellow: "#483217",
+        blue: "#253752",
+        magenta: "#452f48",
+        cyan: "#183c3e",
+        white: "#393634"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#76323f",
+        green: "#354e31",
+        yellow: "#5f421e",
+        blue: "#31486c",
+        magenta: "#5b3e5f",
+        cyan: "#1f4f52",
+        white: "#4b4744"
+    ),
+)

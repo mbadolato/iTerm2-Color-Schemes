@@ -1,0 +1,33 @@
+# Colors (Lemon Linen)
+
+[colors.bright]
+black = '#313434'
+blue = '#273c5a'
+cyan = '#1b4145'
+green = '#2d4128'
+magenta = '#4c334e'
+red = '#612935'
+white = '#3e3b38'
+yellow = '#4f3718'
+
+[colors.cursor]
+cursor = '#684820'
+text = '#f4f0ce'
+
+[colors.normal]
+black = '#414444'
+blue = '#334f76'
+cyan = '#23555b'
+green = '#3b5535'
+magenta = '#644367'
+red = '#803646'
+white = '#514d4a'
+yellow = '#684820'
+
+[colors.primary]
+background = '#f4f0ce'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#334f76'
+text = '#ffffff'

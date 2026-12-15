@@ -1,0 +1,33 @@
+# Colors (Clay Notebook)
+
+[colors.bright]
+black = '#313434'
+blue = '#2b4462'
+cyan = '#1e494e'
+green = '#314831'
+magenta = '#553a57'
+red = '#6d2e3b'
+white = '#403d3a'
+yellow = '#593d1e'
+
+[colors.cursor]
+cursor = '#755028'
+text = '#e6ccc5'
+
+[colors.normal]
+black = '#414444'
+blue = '#385a81'
+cyan = '#276067'
+green = '#415f40'
+magenta = '#704c72'
+red = '#903d4e'
+white = '#54504c'
+yellow = '#755028'
+
+[colors.primary]
+background = '#e6ccc5'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#385a81'
+text = '#ffffff'

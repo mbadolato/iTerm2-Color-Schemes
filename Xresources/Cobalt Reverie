@@ -1,0 +1,43 @@
+!
+! Cobalt Reverie
+!
+*.foreground:  #dedcd3
+*.background:  #233a67
+*.cursorColor: #e9d093
+!
+! Black
+*.color0:      #a1a9aa
+*.color8:      #b8bebe
+!
+! Red
+*.color1:      #e5a1ab
+*.color9:      #ebb8bf
+!
+! Green
+*.color2:      #b9d29e
+*.color10:     #caddb5
+!
+! Yellow
+*.color3:      #e9d093
+*.color11:     #eedbad
+!
+! Blue
+*.color4:      #abc9ef
+*.color12:     #bfd6f3
+!
+! Magenta
+*.color5:      #d1b3e6
+*.color13:     #dcc5ec
+!
+! Cyan
+*.color6:      #a0d7d0
+*.color14:     #b7e1db
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

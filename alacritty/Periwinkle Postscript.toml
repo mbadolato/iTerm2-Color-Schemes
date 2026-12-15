@@ -1,0 +1,33 @@
+# Colors (Periwinkle Postscript)
+
+[colors.bright]
+black = '#313434'
+blue = '#253752'
+cyan = '#183c3e'
+green = '#283b25'
+magenta = '#452f48'
+red = '#5a2630'
+white = '#393634'
+yellow = '#483217'
+
+[colors.cursor]
+cursor = '#5f421e'
+text = '#dfe3f7'
+
+[colors.normal]
+black = '#414444'
+blue = '#31486c'
+cyan = '#1f4f52'
+green = '#354e31'
+magenta = '#5b3e5f'
+red = '#76323f'
+white = '#4b4744'
+yellow = '#5f421e'
+
+[colors.primary]
+background = '#dfe3f7'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#31486c'
+text = '#ffffff'

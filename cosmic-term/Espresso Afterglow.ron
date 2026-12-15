@@ -1,0 +1,41 @@
+(
+    name: "Espresso Afterglow",
+    foreground: "#dedcd3",
+    background: "#30231e",
+    cursor: "#e6c28c",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#8c8f8f",
+
+    normal: (
+        black: "#151b1b",
+        red: "#dea38f",
+        green: "#b9c69e",
+        yellow: "#e6c28c",
+        blue: "#a9bfd2",
+        magenta: "#caaac4",
+        cyan: "#9ac7bc",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#8c8f8f",
+        red: "#e6b9aa",
+        green: "#cad4b5",
+        yellow: "#ecd1a8",
+        blue: "#becedd",
+        magenta: "#d7bed2",
+        cyan: "#b2d4cc",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#dea38f",
+        green: "#b9c69e",
+        yellow: "#e6c28c",
+        blue: "#a9bfd2",
+        magenta: "#caaac4",
+        cyan: "#9ac7bc",
+        white: "#c5c9c0"
+    ),
+)

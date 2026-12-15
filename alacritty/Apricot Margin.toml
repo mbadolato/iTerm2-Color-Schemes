@@ -1,0 +1,33 @@
+# Colors (Apricot Margin)
+
+[colors.bright]
+black = '#313434'
+blue = '#2c4966'
+cyan = '#1e4f51'
+green = '#364a2d'
+magenta = '#5d3e61'
+red = '#77313c'
+white = '#403d3a'
+yellow = '#63421d'
+
+[colors.cursor]
+cursor = '#825726'
+text = '#f4dfc9'
+
+[colors.normal]
+black = '#414444'
+blue = '#3a6086'
+cyan = '#28686a'
+green = '#47613b'
+magenta = '#7a527f'
+red = '#9c404f'
+white = '#54504c'
+yellow = '#825726'
+
+[colors.primary]
+background = '#f4dfc9'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#3a6086'
+text = '#ffffff'

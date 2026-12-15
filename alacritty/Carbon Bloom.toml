@@ -1,0 +1,33 @@
+# Colors (Carbon Bloom)
+
+[colors.bright]
+black = '#b5bbbc'
+blue = '#baceea'
+cyan = '#b5ded7'
+green = '#c9dbba'
+magenta = '#dbc2eb'
+red = '#e7b7c2'
+white = '#d3d6cf'
+yellow = '#e7d4a8'
+
+[colors.cursor]
+cursor = '#dfc68d'
+text = '#19171f'
+
+[colors.normal]
+black = '#9ea6a7'
+blue = '#a4bfe4'
+cyan = '#9dd4cb'
+green = '#b8cfa4'
+magenta = '#d0afe5'
+red = '#e0a0af'
+white = '#c5c9c0'
+yellow = '#dfc68d'
+
+[colors.primary]
+background = '#19171f'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#403e43'
+text = '#dedcd3'

@@ -1,0 +1,33 @@
+# Colors (Petrol Hours)
+
+[colors.bright]
+black = '#b4babb'
+blue = '#b8d1ea'
+cyan = '#aeded3'
+green = '#c7d8b7'
+magenta = '#d9c3e1'
+red = '#eab5ab'
+white = '#d3d6cf'
+yellow = '#ead3a8'
+
+[colors.cursor]
+cursor = '#e4c58c'
+text = '#143941'
+
+[colors.normal]
+black = '#9ca4a5'
+blue = '#a1c3e3'
+cyan = '#94d3c5'
+green = '#b5cca0'
+magenta = '#cdb0d8'
+red = '#e49d91'
+white = '#c5c9c0'
+yellow = '#e4c58c'
+
+[colors.primary]
+background = '#143941'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3c5a5e'
+text = '#dedcd3'

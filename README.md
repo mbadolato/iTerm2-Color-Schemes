@@ -690,6 +690,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/canyon-walnut.png)
 
+### Carbon Bloom
+
+![Screenshot](/screenshots/carbon-bloom.png)
+
 ### Carbonfox
 
 ![Screenshot](/screenshots/carbonfox.png)
@@ -801,6 +805,10 @@ The screenshots are categorized.
 ### Cobalt Next
 
 ![Screenshot](/screenshots/cobalt-next.png)
+
+### Cobalt Reverie
+
+![Screenshot](/screenshots/cobalt-reverie.png)
 
 ### Cobalt2
 
@@ -1205,6 +1213,10 @@ The screenshots are categorized.
 ### ENCOM
 
 ![Screenshot](/screenshots/encom.png)
+
+### Espresso Afterglow
+
+![Screenshot](/screenshots/espresso-afterglow.png)
 
 ### Espresso Libre
 
@@ -2254,6 +2266,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/moonfly.png)
 
+### Moonlit Graphite
+
+![Screenshot](/screenshots/moonlit-graphite.png)
+
 ### Morocco Majorelle (Dark)
 
 ![Screenshot](/screenshots/morocco-majorelle-dark.png)
@@ -2278,6 +2294,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/moss-rose.png)
 
+### Mosslight
+
+![Screenshot](/screenshots/mosslight.png)
+
 ### Motel Vacancy
 
 ![Screenshot](/screenshots/motel-vacancy.png)
@@ -2297,6 +2317,10 @@ The screenshots are categorized.
 ### Mughal Night
 
 ![Screenshot](/screenshots/mughal-night.png)
+
+### Mulberry Room
+
+![Screenshot](/screenshots/mulberry-room.png)
 
 ### N0Tch2K
 
@@ -2701,6 +2725,10 @@ The screenshots are categorized.
 ### Petrified
 
 ![Screenshot](/screenshots/petrified.png)
+
+### Petrol Hours
+
+![Screenshot](/screenshots/petrol-hours.png)
 
 ### Petrol Lagoon
 
@@ -3960,6 +3988,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/apple-system-colors-light.png)
 
+### Apricot Margin
+
+![Screenshot](/screenshots/apricot-margin.png)
+
 ### Arabian Knights
 
 ![Screenshot](/screenshots/arabian-knights.png)
@@ -4075,6 +4107,10 @@ The screenshots are categorized.
 ### Claude
 
 ![Screenshot](/screenshots/claude.png)
+
+### Clay Notebook
+
+![Screenshot](/screenshots/clay-notebook.png)
 
 ### Clear Light
 
@@ -4392,6 +4428,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/jingle-bells.png)
 
+### Juniper Glass
+
+![Screenshot](/screenshots/juniper-glass.png)
+
 ### Kalaallisuut Qaqortoq (Light)
 
 ![Screenshot](/screenshots/kalaallisuut-qaqortoq-light.png)
@@ -4451,6 +4491,10 @@ The screenshots are categorized.
 ### Leftover Sandwich
 
 ![Screenshot](/screenshots/leftover-sandwich.png)
+
+### Lemon Linen
+
+![Screenshot](/screenshots/lemon-linen.png)
 
 ### Letterpress
 
@@ -4799,6 +4843,10 @@ The screenshots are categorized.
 ### Peppermint Plot
 
 ![Screenshot](/screenshots/peppermint-plot.png)
+
+### Periwinkle Postscript
+
+![Screenshot](/screenshots/periwinkle-postscript.png)
 
 ### Piatto Light
 

@@ -1,0 +1,41 @@
+(
+    name: "Cobalt Reverie",
+    foreground: "#dedcd3",
+    background: "#233a67",
+    cursor: "#e9d093",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b8bebe",
+
+    normal: (
+        black: "#a1a9aa",
+        red: "#e5a1ab",
+        green: "#b9d29e",
+        yellow: "#e9d093",
+        blue: "#abc9ef",
+        magenta: "#d1b3e6",
+        cyan: "#a0d7d0",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b8bebe",
+        red: "#ebb8bf",
+        green: "#caddb5",
+        yellow: "#eedbad",
+        blue: "#bfd6f3",
+        magenta: "#dcc5ec",
+        cyan: "#b7e1db",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#a1a9aa",
+        red: "#e5a1ab",
+        green: "#b9d29e",
+        yellow: "#e9d093",
+        blue: "#abc9ef",
+        magenta: "#d1b3e6",
+        cyan: "#a0d7d0",
+        white: "#c5c9c0"
+    ),
+)
