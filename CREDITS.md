@@ -1441,3 +1441,27 @@ The Quiet Momentum Lavender theme was created by [Mark Badolato](https://termina
 The High Ocean theme was created by [TmNguyen12](https://github.com/TmNguyen12/high-ocean-theme).
 
 The Kurayami Original theme was created by [Kevin M](https://github.com/kevinm6/kurayami.nvim).
+
+The Apricot Margin theme was created by Mark Badolato.
+
+The Carbon Bloom theme was created by Mark Badolato.
+
+The Clay Notebook theme was created by Mark Badolato.
+
+The Cobalt Reverie theme was created by Mark Badolato.
+
+The Espresso Afterglow theme was created by Mark Badolato.
+
+The Juniper Glass theme was created by Mark Badolato.
+
+The Lemon Linen theme was created by Mark Badolato.
+
+The Moonlit Graphite theme was created by Mark Badolato.
+
+The Mosslight theme was created by Mark Badolato.
+
+The Mulberry Room theme was created by Mark Badolato.
+
+The Periwinkle Postscript theme was created by Mark Badolato.
+
+The Petrol Hours theme was created by Mark Badolato.
