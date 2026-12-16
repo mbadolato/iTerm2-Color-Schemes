@@ -1,0 +1,33 @@
+# Colors (Basileous Dark)
+
+[colors.bright]
+black = '#958a8c'
+blue = '#b48cff'
+cyan = '#7aeee8'
+green = '#bcf590'
+magenta = '#ff8fd0'
+red = '#ff7a92'
+white = '#ffffff'
+yellow = '#ffdc8c'
+
+[colors.cursor]
+cursor = '#ff4d6d'
+text = '#150c0d'
+
+[colors.normal]
+black = '#1e1214'
+blue = '#6cb6ff'
+cyan = '#4de8e0'
+green = '#a6f26b'
+magenta = '#ff6ac1'
+red = '#ff4d6d'
+white = '#d4cacc'
+yellow = '#ffd166'
+
+[colors.primary]
+background = '#150c0d'
+foreground = '#eee6e8'
+
+[colors.selection]
+background = '#3f1820'
+text = '#eee6e8'

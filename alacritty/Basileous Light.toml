@@ -1,0 +1,33 @@
+# Colors (Basileous Light)
+
+[colors.bright]
+black = '#6f6466'
+blue = '#7c4ddb'
+cyan = '#066461'
+green = '#336806'
+magenta = '#a01f72'
+red = '#b01a3c'
+white = '#3d3133'
+yellow = '#7a5300'
+
+[colors.cursor]
+cursor = '#d6234a'
+text = '#f8f3f3'
+
+[colors.normal]
+black = '#1c1415'
+blue = '#1c66cc'
+cyan = '#087a75'
+green = '#3f7d08'
+magenta = '#c2288a'
+red = '#d6234a'
+white = '#6f6466'
+yellow = '#946500'
+
+[colors.primary]
+background = '#f8f3f3'
+foreground = '#1c1415'
+
+[colors.selection]
+background = '#f2d0d6'
+text = '#1c1415'

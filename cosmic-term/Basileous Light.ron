@@ -1,0 +1,41 @@
+(
+    name: "Basileous Light",
+    foreground: "#1c1415",
+    background: "#f8f3f3",
+    cursor: "#d6234a",
+    bright_foreground: "#1c1415",
+    dim_foreground: "#6f6466",
+
+    normal: (
+        black: "#1c1415",
+        red: "#d6234a",
+        green: "#3f7d08",
+        yellow: "#946500",
+        blue: "#1c66cc",
+        magenta: "#c2288a",
+        cyan: "#087a75",
+        white: "#6f6466"
+    ),
+
+    bright: (
+        black: "#6f6466",
+        red: "#b01a3c",
+        green: "#336806",
+        yellow: "#7a5300",
+        blue: "#7c4ddb",
+        magenta: "#a01f72",
+        cyan: "#066461",
+        white: "#3d3133"
+    ),
+
+    dim: (
+        black: "#1c1415",
+        red: "#d6234a",
+        green: "#3f7d08",
+        yellow: "#946500",
+        blue: "#1c66cc",
+        magenta: "#c2288a",
+        cyan: "#087a75",
+        white: "#6f6466"
+    ),
+)

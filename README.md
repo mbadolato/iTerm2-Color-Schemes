@@ -490,6 +490,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/base16-icy.png)
 
+### Basileous Dark
+
+![Screenshot](/screenshots/basileous-dark.png)
+
 ### Batman
 
 ![Screenshot](/screenshots/batman.png)
@@ -4087,6 +4091,10 @@ The screenshots are categorized.
 ### Barbenheimer Dreamhouse
 
 ![Screenshot](/screenshots/barbenheimer-dreamhouse.png)
+
+### Basileous Light
+
+![Screenshot](/screenshots/basileous-light.png)
 
 ### Bauhaus Light
 
