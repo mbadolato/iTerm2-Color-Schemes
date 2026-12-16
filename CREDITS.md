@@ -1467,3 +1467,69 @@ The Periwinkle Postscript theme was created by Mark Badolato.
 The Petrol Hours theme was created by Mark Badolato.
 
 The Stag Dark theme was created by [AntlerCode](https://github.com/AntlerCode) as part of [Stag Theme](https://github.com/AntlerCode/stag-theme).
+
+The Aubergine Royale theme was created by Mark Badolato.
+
+The Black Tie Starlight theme was created by Mark Badolato.
+
+The Bordeaux Bijou theme was created by Mark Badolato.
+
+The Burnished Copper theme was created by Mark Badolato.
+
+The Buttercup theme was created by Mark Badolato.
+
+The Celadon Halo theme was created by Mark Badolato.
+
+The Copper Cuvée theme was created by Mark Badolato.
+
+The Coral Cameo theme was created by Mark Badolato.
+
+The Damson theme was created by Mark Badolato.
+
+The Deep Laurel theme was created by Mark Badolato.
+
+The Dusk in Cashmere theme was created by Mark Badolato.
+
+The Emerald Encore theme was created by Mark Badolato.
+
+The Evening Iris theme was created by Mark Badolato.
+
+The Gilded Porcelain theme was created by Mark Badolato.
+
+The Golden Hush theme was created by Mark Badolato.
+
+The Lilac Chandelier theme was created by Mark Badolato.
+
+The Lucky Thirteen Hundred theme was created by Mark Badolato.
+
+The Malachite Moon theme was created by Mark Badolato.
+
+The Obsidian Afterhours theme was created by Mark Badolato.
+
+The Olive Grove theme was created by Mark Badolato.
+
+The Opaline Hour theme was created by Mark Badolato.
+
+The Peach Parasol theme was created by Mark Badolato.
+
+The Peacock Soirée theme was created by Mark Badolato.
+
+The Pistachio Prive theme was created by Mark Badolato.
+
+The Rose Quartz Fizz theme was created by Mark Badolato.
+
+The Rosewater theme was created by Mark Badolato.
+
+The Sandstone theme was created by Mark Badolato.
+
+The Sapphire Marquee theme was created by Mark Badolato.
+
+The Sea Glass theme was created by Mark Badolato.
+
+The Skylark theme was created by Mark Badolato.
+
+The Stillwater theme was created by Mark Badolato.
+
+The Velvet Undertow theme was created by Mark Badolato.
+
+The Wisteria Waltz theme was created by Mark Badolato.
