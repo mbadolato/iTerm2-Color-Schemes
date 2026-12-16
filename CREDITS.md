@@ -1533,3 +1533,5 @@ The Stillwater theme was created by Mark Badolato.
 The Velvet Undertow theme was created by Mark Badolato.
 
 The Wisteria Waltz theme was created by Mark Badolato.
+
+The Basileous Dark and Basileous Light themes were created by [Vasil Vasilev](https://github.com/afterdamage) ([basileous.com](https://basileous.com)).
