@@ -1,0 +1,41 @@
+(
+    name: "Olive Grove",
+    foreground: "#dedcd3",
+    background: "#3b412d",
+    cursor: "#e7cf9d",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#bcc1c2",
+
+    normal: (
+        black: "#a7aeaf",
+        red: "#e3aa9f",
+        green: "#c2d2ac",
+        yellow: "#e7cf9d",
+        blue: "#b3c9e3",
+        magenta: "#d7bfdf",
+        cyan: "#abd8cc",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#bcc1c2",
+        red: "#eabeb6",
+        green: "#d1ddc0",
+        yellow: "#eddbb5",
+        blue: "#c5d6ea",
+        magenta: "#e1cee7",
+        cyan: "#bfe1d8",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#a7aeaf",
+        red: "#e3aa9f",
+        green: "#c2d2ac",
+        yellow: "#e7cf9d",
+        blue: "#b3c9e3",
+        magenta: "#d7bfdf",
+        cyan: "#abd8cc",
+        white: "#c5c9c0"
+    ),
+)

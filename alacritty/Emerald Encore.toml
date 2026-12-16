@@ -1,0 +1,33 @@
+# Colors (Emerald Encore)
+
+[colors.bright]
+black = '#b0b7b8'
+blue = '#bbd2ed'
+cyan = '#a8e0d6'
+green = '#bae3c3'
+magenta = '#e1c2e9'
+red = '#f3b9ba'
+white = '#d3d6cf'
+yellow = '#f1d79f'
+
+[colors.cursor]
+cursor = '#eccb81'
+text = '#123b2b'
+
+[colors.normal]
+black = '#97a0a1'
+blue = '#a5c4e7'
+cyan = '#8cd6c9'
+green = '#a4dab0'
+magenta = '#d8afe2'
+red = '#efa3a4'
+white = '#c5c9c0'
+yellow = '#eccb81'
+
+[colors.primary]
+background = '#123b2b'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3b5b4d'
+text = '#dedcd3'

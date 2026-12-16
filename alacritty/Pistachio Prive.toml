@@ -1,0 +1,33 @@
+# Colors (Pistachio Prive)
+
+[colors.bright]
+black = '#313434'
+blue = '#233b56'
+cyan = '#1b494b'
+green = '#2e472a'
+magenta = '#4a3051'
+red = '#5d2434'
+white = '#403d3a'
+yellow = '#553715'
+
+[colors.cursor]
+cursor = '#70491b'
+text = '#dde6bf'
+
+[colors.normal]
+black = '#414444'
+blue = '#2e4d71'
+cyan = '#236063'
+green = '#3d5d37'
+magenta = '#613f6a'
+red = '#7a3044'
+white = '#54504c'
+yellow = '#70491b'
+
+[colors.primary]
+background = '#dde6bf'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2e4d71'
+text = '#ffffff'

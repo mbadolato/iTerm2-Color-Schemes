@@ -1,0 +1,41 @@
+(
+    name: "Lucky Thirteen Hundred",
+    foreground: "#dedcd3",
+    background: "#29213f",
+    cursor: "#f0d28a",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c1c6c6",
+
+    normal: (
+        black: "#adb4b4",
+        red: "#f0adbd",
+        green: "#bed8ac",
+        yellow: "#f0d28a",
+        blue: "#adc9f0",
+        magenta: "#d9b9ef",
+        cyan: "#a1ded2",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c1c6c6",
+        red: "#f4c1cd",
+        green: "#cee1c0",
+        yellow: "#f4dda6",
+        blue: "#c1d6f4",
+        magenta: "#e2caf3",
+        cyan: "#b8e6dd",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#adb4b4",
+        red: "#f0adbd",
+        green: "#bed8ac",
+        yellow: "#f0d28a",
+        blue: "#adc9f0",
+        magenta: "#d9b9ef",
+        cyan: "#a1ded2",
+        white: "#c5c9c0"
+    ),
+)

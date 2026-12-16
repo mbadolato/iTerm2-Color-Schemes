@@ -1,0 +1,41 @@
+(
+    name: "Stillwater",
+    foreground: "#dedcd3",
+    background: "#1a4148",
+    cursor: "#e5cb94",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#bbc1c1",
+
+    normal: (
+        black: "#a6adae",
+        red: "#e3a195",
+        green: "#bad0a6",
+        yellow: "#e5cb94",
+        blue: "#a9c9e6",
+        magenta: "#d2b4de",
+        cyan: "#9bd4cc",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#bbc1c1",
+        red: "#eab8ae",
+        green: "#cbdbbb",
+        yellow: "#ebd7ae",
+        blue: "#bed6ec",
+        magenta: "#ddc6e6",
+        cyan: "#b3ded8",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#a6adae",
+        red: "#e3a195",
+        green: "#bad0a6",
+        yellow: "#e5cb94",
+        blue: "#a9c9e6",
+        magenta: "#d2b4de",
+        cyan: "#9bd4cc",
+        white: "#c5c9c0"
+    ),
+)

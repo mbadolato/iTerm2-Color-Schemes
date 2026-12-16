@@ -1,0 +1,41 @@
+(
+    name: "Sea Glass",
+    foreground: "#34383a",
+    background: "#e0efe5",
+    cursor: "#664621",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#7b363e",
+        green: "#395335",
+        yellow: "#664621",
+        blue: "#2f4e6f",
+        magenta: "#604165",
+        cyan: "#215358",
+        white: "#4f4c48"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#5d292f",
+        green: "#2b3f28",
+        yellow: "#4e3519",
+        blue: "#243b54",
+        magenta: "#49314d",
+        cyan: "#193f43",
+        white: "#3c3a37"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#7b363e",
+        green: "#395335",
+        yellow: "#664621",
+        blue: "#2f4e6f",
+        magenta: "#604165",
+        cyan: "#215358",
+        white: "#4f4c48"
+    ),
+)

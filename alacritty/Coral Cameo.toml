@@ -1,0 +1,33 @@
+# Colors (Coral Cameo)
+
+[colors.bright]
+black = '#313434'
+blue = '#284264'
+cyan = '#1a484d'
+green = '#2e472f'
+magenta = '#59345a'
+red = '#6b273a'
+white = '#403d3a'
+yellow = '#5a3c18'
+
+[colors.cursor]
+cursor = '#764f20'
+text = '#edc8bb'
+
+[colors.normal]
+black = '#414444'
+blue = '#345783'
+cyan = '#225f65'
+green = '#3c5d3e'
+magenta = '#754476'
+red = '#8d334c'
+white = '#54504c'
+yellow = '#764f20'
+
+[colors.primary]
+background = '#edc8bb'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#345783'
+text = '#ffffff'

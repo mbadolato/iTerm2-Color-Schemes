@@ -1,0 +1,33 @@
+# Colors (Celadon Halo)
+
+[colors.bright]
+black = '#313434'
+blue = '#243e5a'
+cyan = '#1b4a50'
+green = '#2e4731'
+magenta = '#513154'
+red = '#592531'
+white = '#403d3a'
+yellow = '#513718'
+
+[colors.cursor]
+cursor = '#6b491f'
+text = '#d5e7d4'
+
+[colors.normal]
+black = '#414444'
+blue = '#305176'
+cyan = '#246269'
+green = '#3c5e40'
+magenta = '#6a416e'
+red = '#753140'
+white = '#54504c'
+yellow = '#6b491f'
+
+[colors.primary]
+background = '#d5e7d4'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#305176'
+text = '#ffffff'

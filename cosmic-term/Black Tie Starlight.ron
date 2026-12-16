@@ -1,0 +1,41 @@
+(
+    name: "Black Tie Starlight",
+    foreground: "#dedcd3",
+    background: "#15151d",
+    cursor: "#edd098",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b5bbbb",
+
+    normal: (
+        black: "#9da5a6",
+        red: "#eaa4b1",
+        green: "#b3d4b1",
+        yellow: "#edd098",
+        blue: "#abc7f0",
+        magenta: "#d8b5ea",
+        cyan: "#99dcd6",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b5bbbb",
+        red: "#efbac4",
+        green: "#c5dec4",
+        yellow: "#f1dbb1",
+        blue: "#bfd4f4",
+        magenta: "#e1c7ef",
+        cyan: "#b1e4e0",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#9da5a6",
+        red: "#eaa4b1",
+        green: "#b3d4b1",
+        yellow: "#edd098",
+        blue: "#abc7f0",
+        magenta: "#d8b5ea",
+        cyan: "#99dcd6",
+        white: "#c5c9c0"
+    ),
+)

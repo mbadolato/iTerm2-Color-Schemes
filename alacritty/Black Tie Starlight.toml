@@ -1,0 +1,33 @@
+# Colors (Black Tie Starlight)
+
+[colors.bright]
+black = '#b5bbbb'
+blue = '#bfd4f4'
+cyan = '#b1e4e0'
+green = '#c5dec4'
+magenta = '#e1c7ef'
+red = '#efbac4'
+white = '#d3d6cf'
+yellow = '#f1dbb1'
+
+[colors.cursor]
+cursor = '#edd098'
+text = '#15151d'
+
+[colors.normal]
+black = '#9da5a6'
+blue = '#abc7f0'
+cyan = '#99dcd6'
+green = '#b3d4b1'
+magenta = '#d8b5ea'
+red = '#eaa4b1'
+white = '#c5c9c0'
+yellow = '#edd098'
+
+[colors.primary]
+background = '#15151d'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3d3d41'
+text = '#dedcd3'

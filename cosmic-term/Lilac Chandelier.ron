@@ -1,0 +1,41 @@
+(
+    name: "Lilac Chandelier",
+    foreground: "#34383a",
+    background: "#e6d7f4",
+    cursor: "#5b3e17",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#722c41",
+        green: "#2f4a2f",
+        yellow: "#5b3e17",
+        blue: "#2c436b",
+        magenta: "#5f3364",
+        cyan: "#1b4a4f",
+        white: "#474340"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#572131",
+        green: "#243824",
+        yellow: "#452f11",
+        blue: "#213351",
+        magenta: "#48274c",
+        cyan: "#15383c",
+        white: "#363331"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#722c41",
+        green: "#2f4a2f",
+        yellow: "#5b3e17",
+        blue: "#2c436b",
+        magenta: "#5f3364",
+        cyan: "#1b4a4f",
+        white: "#474340"
+    ),
+)

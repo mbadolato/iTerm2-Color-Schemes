@@ -1,0 +1,33 @@
+# Colors (Lucky Thirteen Hundred)
+
+[colors.bright]
+black = '#c1c6c6'
+blue = '#c1d6f4'
+cyan = '#b8e6dd'
+green = '#cee1c0'
+magenta = '#e2caf3'
+red = '#f4c1cd'
+white = '#d3d6cf'
+yellow = '#f4dda6'
+
+[colors.cursor]
+cursor = '#f0d28a'
+text = '#29213f'
+
+[colors.normal]
+black = '#adb4b4'
+blue = '#adc9f0'
+cyan = '#a1ded2'
+green = '#bed8ac'
+magenta = '#d9b9ef'
+red = '#f0adbd'
+white = '#c5c9c0'
+yellow = '#f0d28a'
+
+[colors.primary]
+background = '#29213f'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#4d465d'
+text = '#dedcd3'

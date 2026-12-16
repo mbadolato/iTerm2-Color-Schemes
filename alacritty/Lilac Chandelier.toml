@@ -1,0 +1,33 @@
+# Colors (Lilac Chandelier)
+
+[colors.bright]
+black = '#313434'
+blue = '#213351'
+cyan = '#15383c'
+green = '#243824'
+magenta = '#48274c'
+red = '#572131'
+white = '#363331'
+yellow = '#452f11'
+
+[colors.cursor]
+cursor = '#5b3e17'
+text = '#e6d7f4'
+
+[colors.normal]
+black = '#414444'
+blue = '#2c436b'
+cyan = '#1b4a4f'
+green = '#2f4a2f'
+magenta = '#5f3364'
+red = '#722c41'
+white = '#474340'
+yellow = '#5b3e17'
+
+[colors.primary]
+background = '#e6d7f4'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2c436b'
+text = '#ffffff'

@@ -1,0 +1,41 @@
+(
+    name: "Golden Hush",
+    foreground: "#34383a",
+    background: "#f0e6c8",
+    cursor: "#644218",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#7b3042",
+        green: "#315037",
+        yellow: "#644218",
+        blue: "#2d4b71",
+        magenta: "#643a69",
+        cyan: "#1d5056",
+        white: "#4d4946"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#5d2432",
+        green: "#253d2a",
+        yellow: "#4c3212",
+        blue: "#223956",
+        magenta: "#4c2c50",
+        cyan: "#163d41",
+        white: "#3b3735"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#7b3042",
+        green: "#315037",
+        yellow: "#644218",
+        blue: "#2d4b71",
+        magenta: "#643a69",
+        cyan: "#1d5056",
+        white: "#4d4946"
+    ),
+)

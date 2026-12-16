@@ -1,0 +1,43 @@
+!
+! Sapphire Marquee
+!
+*.foreground:  #dedcd3
+*.background:  #183568
+*.cursorColor: #f0d080
+!
+! Black
+*.color0:      #9ba3a4
+*.color8:      #b3b9ba
+!
+! Red
+*.color1:      #ef9dae
+*.color9:      #f3b5c1
+!
+! Green
+*.color2:      #aad7ac
+*.color10:     #bee1c0
+!
+! Yellow
+*.color3:      #f0d080
+*.color11:     #f4db9e
+!
+! Blue
+*.color4:      #a4cdf4
+*.color12:     #bad9f7
+!
+! Magenta
+*.color5:      #d7b0f0
+*.color13:     #e1c3f4
+!
+! Cyan
+*.color6:      #8dd9d8
+*.color14:     #a8e2e1
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

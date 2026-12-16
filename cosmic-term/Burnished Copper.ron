@@ -1,0 +1,41 @@
+(
+    name: "Burnished Copper",
+    foreground: "#dedcd3",
+    background: "#49322b",
+    cursor: "#e7cc95",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b4babb",
+
+    normal: (
+        black: "#9ca4a5",
+        red: "#e6ab98",
+        green: "#c1d0a5",
+        yellow: "#e7cc95",
+        blue: "#b0c8df",
+        magenta: "#d5b8d8",
+        cyan: "#a4d5ca",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b4babb",
+        red: "#ecbfb1",
+        green: "#d0dbbb",
+        yellow: "#edd8ae",
+        blue: "#c3d5e7",
+        magenta: "#dfc9e1",
+        cyan: "#badfd7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#9ca4a5",
+        red: "#e6ab98",
+        green: "#c1d0a5",
+        yellow: "#e7cc95",
+        blue: "#b0c8df",
+        magenta: "#d5b8d8",
+        cyan: "#a4d5ca",
+        white: "#c5c9c0"
+    ),
+)

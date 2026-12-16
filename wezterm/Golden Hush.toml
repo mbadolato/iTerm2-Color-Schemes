@@ -1,0 +1,12 @@
+# Golden Hush
+[colors]
+foreground = "#34383a"
+background = "#f0e6c8"
+cursor_bg = "#644218"
+cursor_border = "#644218"
+cursor_fg = "#f0e6c8"
+selection_bg = "#2d4b71"
+selection_fg = "#ffffff"
+
+ansi = ["#414444","#7b3042","#315037","#644218","#2d4b71","#643a69","#1d5056","#4d4946"]
+brights = ["#313434","#5d2432","#253d2a","#4c3212","#223956","#4c2c50","#163d41","#3b3735"]

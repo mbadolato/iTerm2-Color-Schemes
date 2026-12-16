@@ -1,0 +1,33 @@
+# Colors (Sea Glass)
+
+[colors.bright]
+black = '#313434'
+blue = '#243b54'
+cyan = '#193f43'
+green = '#2b3f28'
+magenta = '#49314d'
+red = '#5d292f'
+white = '#3c3a37'
+yellow = '#4e3519'
+
+[colors.cursor]
+cursor = '#664621'
+text = '#e0efe5'
+
+[colors.normal]
+black = '#414444'
+blue = '#2f4e6f'
+cyan = '#215358'
+green = '#395335'
+magenta = '#604165'
+red = '#7b363e'
+white = '#4f4c48'
+yellow = '#664621'
+
+[colors.primary]
+background = '#e0efe5'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2f4e6f'
+text = '#ffffff'

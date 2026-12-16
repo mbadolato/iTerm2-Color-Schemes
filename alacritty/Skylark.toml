@@ -1,0 +1,33 @@
+# Colors (Skylark)
+
+[colors.bright]
+black = '#313434'
+blue = '#294261'
+cyan = '#1e4b51'
+green = '#324934'
+magenta = '#4e3552'
+red = '#57282e'
+white = '#403d3a'
+yellow = '#51381c'
+
+[colors.cursor]
+cursor = '#6a4a25'
+text = '#d2e4f0'
+
+[colors.normal]
+black = '#414444'
+blue = '#36577f'
+cyan = '#28636a'
+green = '#426044'
+magenta = '#67466c'
+red = '#73353d'
+white = '#54504c'
+yellow = '#6a4a25'
+
+[colors.primary]
+background = '#d2e4f0'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#36577f'
+text = '#ffffff'

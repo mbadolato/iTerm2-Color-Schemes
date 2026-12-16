@@ -1,0 +1,41 @@
+(
+    name: "Damson",
+    foreground: "#dedcd3",
+    background: "#35263f",
+    cursor: "#dec28b",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#939696",
+
+    normal: (
+        black: "#151b1b",
+        red: "#e0a0ac",
+        green: "#b7cba4",
+        yellow: "#dec28b",
+        blue: "#a6bddf",
+        magenta: "#c8ade0",
+        cyan: "#96ccc6",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#939696",
+        red: "#e7b7c0",
+        green: "#c8d7ba",
+        yellow: "#e6d1a7",
+        blue: "#bbcde7",
+        magenta: "#d5c1e7",
+        cyan: "#afd8d4",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#e0a0ac",
+        green: "#b7cba4",
+        yellow: "#dec28b",
+        blue: "#a6bddf",
+        magenta: "#c8ade0",
+        cyan: "#96ccc6",
+        white: "#c5c9c0"
+    ),
+)

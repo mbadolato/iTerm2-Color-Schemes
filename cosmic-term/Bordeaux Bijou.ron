@@ -1,0 +1,41 @@
+(
+    name: "Bordeaux Bijou",
+    foreground: "#dedcd3",
+    background: "#541e35",
+    cursor: "#eccc85",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#aeb5b5",
+
+    normal: (
+        black: "#949d9e",
+        red: "#f0a6b5",
+        green: "#bbd49d",
+        yellow: "#eccc85",
+        blue: "#aac6ee",
+        magenta: "#d7ade8",
+        cyan: "#96d8ca",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#aeb5b5",
+        red: "#f4bbc7",
+        green: "#cbdeb5",
+        yellow: "#f1d8a2",
+        blue: "#bed4f2",
+        magenta: "#e1c1ee",
+        cyan: "#afe1d7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#949d9e",
+        red: "#f0a6b5",
+        green: "#bbd49d",
+        yellow: "#eccc85",
+        blue: "#aac6ee",
+        magenta: "#d7ade8",
+        cyan: "#96d8ca",
+        white: "#c5c9c0"
+    ),
+)

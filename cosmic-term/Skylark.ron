@@ -1,0 +1,41 @@
+(
+    name: "Skylark",
+    foreground: "#34383a",
+    background: "#d2e4f0",
+    cursor: "#6a4a25",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#73353d",
+        green: "#426044",
+        yellow: "#6a4a25",
+        blue: "#36577f",
+        magenta: "#67466c",
+        cyan: "#28636a",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#57282e",
+        green: "#324934",
+        yellow: "#51381c",
+        blue: "#294261",
+        magenta: "#4e3552",
+        cyan: "#1e4b51",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#73353d",
+        green: "#426044",
+        yellow: "#6a4a25",
+        blue: "#36577f",
+        magenta: "#67466c",
+        cyan: "#28636a",
+        white: "#54504c"
+    ),
+)

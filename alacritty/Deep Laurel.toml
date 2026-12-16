@@ -1,0 +1,33 @@
+# Colors (Deep Laurel)
+
+[colors.bright]
+black = '#b3babb'
+blue = '#bdd2e5'
+cyan = '#b4ddd2'
+green = '#c9d9be'
+magenta = '#d7c7e1'
+red = '#e6bbb1'
+white = '#d3d6cf'
+yellow = '#e8d6ad'
+
+[colors.cursor]
+cursor = '#e1c993'
+text = '#243c35'
+
+[colors.normal]
+black = '#9ba4a5'
+blue = '#a8c4dd'
+cyan = '#9cd2c4'
+green = '#b8cda9'
+magenta = '#cbb5d7'
+red = '#dea598'
+white = '#c5c9c0'
+yellow = '#e1c993'
+
+[colors.primary]
+background = '#243c35'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#495c55'
+text = '#dedcd3'

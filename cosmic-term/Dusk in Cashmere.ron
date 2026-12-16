@@ -1,0 +1,41 @@
+(
+    name: "Dusk in Cashmere",
+    foreground: "#dedcd3",
+    background: "#3d2d38",
+    cursor: "#e7c98d",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#999c9c",
+
+    normal: (
+        black: "#151b1b",
+        red: "#e5a4b4",
+        green: "#bad0a5",
+        yellow: "#e7c98d",
+        blue: "#abc3e4",
+        magenta: "#cfb0e4",
+        cyan: "#9bd1c5",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#999c9c",
+        red: "#ebbac6",
+        green: "#cbdbbb",
+        yellow: "#edd6a8",
+        blue: "#bfd1ea",
+        magenta: "#dbc3ea",
+        cyan: "#b3dcd3",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#e5a4b4",
+        green: "#bad0a5",
+        yellow: "#e7c98d",
+        blue: "#abc3e4",
+        magenta: "#cfb0e4",
+        cyan: "#9bd1c5",
+        white: "#c5c9c0"
+    ),
+)

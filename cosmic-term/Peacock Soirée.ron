@@ -1,0 +1,41 @@
+(
+    name: "Peacock Soirée",
+    foreground: "#dedcd3",
+    background: "#10454e",
+    cursor: "#f0cb83",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#bfc4c5",
+
+    normal: (
+        black: "#abb2b3",
+        red: "#f0a0a6",
+        green: "#a8d3b3",
+        yellow: "#f0cb83",
+        blue: "#a7c8f0",
+        magenta: "#d9b0eb",
+        cyan: "#8bdccf",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#bfc4c5",
+        red: "#f4b7bb",
+        green: "#bddec5",
+        yellow: "#f4d7a1",
+        blue: "#bcd5f4",
+        magenta: "#e2c3f0",
+        cyan: "#a7e4db",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#abb2b3",
+        red: "#f0a0a6",
+        green: "#a8d3b3",
+        yellow: "#f0cb83",
+        blue: "#a7c8f0",
+        magenta: "#d9b0eb",
+        cyan: "#8bdccf",
+        white: "#c5c9c0"
+    ),
+)

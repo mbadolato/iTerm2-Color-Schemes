@@ -1,0 +1,12 @@
+# Sandstone
+[colors]
+foreground = "#34383a"
+background = "#e8dece"
+cursor_bg = "#7d562b"
+cursor_border = "#7d562b"
+cursor_fg = "#e8dece"
+selection_bg = "#3b5f84"
+selection_fg = "#ffffff"
+
+ansi = ["#414444","#93434a","#45603e","#7d562b","#3b5f84","#795277","#286369","#54504c"]
+brights = ["#313434","#703338","#34492f","#5f4121","#2d4864","#5c3e5a","#1e4b50","#403d3a"]

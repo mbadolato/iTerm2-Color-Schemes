@@ -418,6 +418,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/atom.png)
 
+### Aubergine Royale
+
+![Screenshot](/screenshots/aubergine-royale.png)
+
 ### Aura Dark
 
 ![Screenshot](/screenshots/aura-dark.png)
@@ -566,6 +570,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/black-metal.png)
 
+### Black Tie Starlight
+
+![Screenshot](/screenshots/black-tie-starlight.png)
+
 ### Blade Runner
 
 ![Screenshot](/screenshots/blade-runner.png)
@@ -610,6 +618,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/bobby-b.png)
 
+### Bordeaux Bijou
+
+![Screenshot](/screenshots/bordeaux-bijou.png)
+
 ### Borland
 
 ![Screenshot](/screenshots/borland.png)
@@ -649,6 +661,10 @@ The screenshots are categorized.
 ### Builtin Tango Dark
 
 ![Screenshot](/screenshots/builtin-tango-dark.png)
+
+### Burnished Copper
+
+![Screenshot](/screenshots/burnished-copper.png)
 
 ### C64
 
@@ -862,6 +878,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/copper-canyon.png)
 
+### Copper Cuvée
+
+![Screenshot](/screenshots/copper-cuvee.png)
+
 ### Cornucopia
 
 ![Screenshot](/screenshots/cornucopia.png)
@@ -929,6 +949,10 @@ The screenshots are categorized.
 ### Dalton Dark
 
 ![Screenshot](/screenshots/dalton-dark.png)
+
+### Damson
+
+![Screenshot](/screenshots/damson.png)
 
 ### Danger Island
 
@@ -1005,6 +1029,10 @@ The screenshots are categorized.
 ### Deep In Purple
 
 ![Screenshot](/screenshots/deep-in-purple.png)
+
+### Deep Laurel
+
+![Screenshot](/screenshots/deep-laurel.png)
 
 ### Deep Orchard
 
@@ -1134,6 +1162,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/duotone-dark.png)
 
+### Dusk in Cashmere
+
+![Screenshot](/screenshots/dusk-in-cashmere.png)
+
 ### Duskfox
 
 ![Screenshot](/screenshots/duskfox.png)
@@ -1206,6 +1238,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/embers-dark.png)
 
+### Emerald Encore
+
+![Screenshot](/screenshots/emerald-encore.png)
+
 ### Emerald Synth
 
 ![Screenshot](/screenshots/emerald-synth.png)
@@ -1225,6 +1261,10 @@ The screenshots are categorized.
 ### Espresso
 
 ![Screenshot](/screenshots/espresso.png)
+
+### Evening Iris
+
+![Screenshot](/screenshots/evening-iris.png)
 
 ### Eventide
 
@@ -1958,6 +1998,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/lovelace.png)
 
+### Lucky Thirteen Hundred
+
+![Screenshot](/screenshots/lucky-thirteen-hundred.png)
+
 ### Lumina Aurora Dark
 
 ![Screenshot](/screenshots/lumina-aurora-dark.png)
@@ -2025,6 +2069,10 @@ The screenshots are categorized.
 ### Madman's Diary
 
 ![Screenshot](/screenshots/madmans-diary.png)
+
+### Malachite Moon
+
+![Screenshot](/screenshots/malachite-moon.png)
 
 ### Maple Glaze
 
@@ -2502,6 +2550,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/nvim-dark.png)
 
+### Obsidian Afterhours
+
+![Screenshot](/screenshots/obsidian-afterhours.png)
+
 ### Obsidian
 
 ![Screenshot](/screenshots/obsidian.png)
@@ -2525,6 +2577,10 @@ The screenshots are categorized.
 ### Ocotillo
 
 ![Screenshot](/screenshots/ocotillo.png)
+
+### Olive Grove
+
+![Screenshot](/screenshots/olive-grove.png)
 
 ### Ollie
 
@@ -2657,6 +2713,10 @@ The screenshots are categorized.
 ### Paul Millr
 
 ![Screenshot](/screenshots/paul-millr.png)
+
+### Peacock Soirée
+
+![Screenshot](/screenshots/peacock-soiree.png)
 
 ### Pecan Pie
 
@@ -3090,6 +3150,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/santa-syntax.png)
 
+### Sapphire Marquee
+
+![Screenshot](/screenshots/sapphire-marquee.png)
+
 ### Sardinia Orbace (Dark)
 
 ![Screenshot](/screenshots/sardinia-orbace-dark.png)
@@ -3377,6 +3441,10 @@ The screenshots are categorized.
 ### Static Noir
 
 ![Screenshot](/screenshots/static-noir.png)
+
+### Stillwater
+
+![Screenshot](/screenshots/stillwater.png)
 
 ### Stone
 
@@ -3734,6 +3802,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/velvet-slate.png)
 
+### Velvet Undertow
+
+![Screenshot](/screenshots/velvet-undertow.png)
+
 ### Vercel
 
 ![Screenshot](/screenshots/vercel.png)
@@ -4064,6 +4136,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/builtin-tango-light.png)
 
+### Buttercup
+
+![Screenshot](/screenshots/buttercup.png)
+
 ### Butternut Squash
 
 ![Screenshot](/screenshots/butternut-squash.png)
@@ -4095,6 +4171,10 @@ The screenshots are categorized.
 ### Catppuccin Latte
 
 ![Screenshot](/screenshots/catppuccin-latte.png)
+
+### Celadon Halo
+
+![Screenshot](/screenshots/celadon-halo.png)
 
 ### Champagne Buffer
 
@@ -4147,6 +4227,10 @@ The screenshots are categorized.
 ### Condo — Couple on Blue Striped Chair
 
 ![Screenshot](/screenshots/condo----couple-on-blue-striped-chair.png)
+
+### Coral Cameo
+
+![Screenshot](/screenshots/coral-cameo.png)
 
 ### Corn
 
@@ -4288,6 +4372,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/gelt-trip.png)
 
+### Gilded Porcelain
+
+![Screenshot](/screenshots/gilded-porcelain.png)
+
 ### GitHub Light Colorblind
 
 ![Screenshot](/screenshots/github-light-colorblind.png)
@@ -4311,6 +4399,10 @@ The screenshots are categorized.
 ### Glacier Mint
 
 ![Screenshot](/screenshots/glacier-mint.png)
+
+### Golden Hush
+
+![Screenshot](/screenshots/golden-hush.png)
 
 ### Golden Mischief
 
@@ -4511,6 +4603,10 @@ The screenshots are categorized.
 ### Light Owl
 
 ![Screenshot](/screenshots/light-owl.png)
+
+### Lilac Chandelier
+
+![Screenshot](/screenshots/lilac-chandelier.png)
 
 ### Lilac Paper
 
@@ -4792,6 +4888,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/onenord-light.png)
 
+### Opaline Hour
+
+![Screenshot](/screenshots/opaline-hour.png)
+
 ### Open Sky
 
 ![Screenshot](/screenshots/open-sky.png)
@@ -4823,6 +4923,10 @@ The screenshots are categorized.
 ### Patina Stellar
 
 ![Screenshot](/screenshots/patina-stellar.png)
+
+### Peach Parasol
+
+![Screenshot](/screenshots/peach-parasol.png)
 
 ### Pelton — The Fountains
 
@@ -4863,6 +4967,10 @@ The screenshots are categorized.
 ### Pilgrim Linen
 
 ![Screenshot](/screenshots/pilgrim-linen.png)
+
+### Pistachio Prive
+
+![Screenshot](/screenshots/pistachio-prive.png)
 
 ### Podhale Sukno (Light)
 
@@ -4948,6 +5056,14 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/rose-pine-dawn.png)
 
+### Rose Quartz Fizz
+
+![Screenshot](/screenshots/rose-quartz-fizz.png)
+
+### Rosewater
+
+![Screenshot](/screenshots/rosewater.png)
+
 ### Royal Rhapsody
 
 ![Screenshot](/screenshots/royal-rhapsody.png)
@@ -4972,6 +5088,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/sandstone-warm.png)
 
+### Sandstone
+
+![Screenshot](/screenshots/sandstone.png)
+
 ### Sardinia Camisa (Light)
 
 ![Screenshot](/screenshots/sardinia-camisa-light.png)
@@ -4979,6 +5099,10 @@ The screenshots are categorized.
 ### Sauber
 
 ![Screenshot](/screenshots/sauber.png)
+
+### Sea Glass
+
+![Screenshot](/screenshots/sea-glass.png)
 
 ### SeedFlip Amethyst
 
@@ -5047,6 +5171,10 @@ The screenshots are categorized.
 ### Silver Shamash
 
 ![Screenshot](/screenshots/silver-shamash.png)
+
+### Skylark
+
+![Screenshot](/screenshots/skylark.png)
 
 ### Snorky
 
@@ -5215,6 +5343,10 @@ The screenshots are categorized.
 ### Wishbone
 
 ![Screenshot](/screenshots/wishbone.png)
+
+### Wisteria Waltz
+
+![Screenshot](/screenshots/wisteria-waltz.png)
 
 ### Wixárika Wirikuta (Light)
 

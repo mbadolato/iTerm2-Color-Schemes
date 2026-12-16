@@ -1,0 +1,17 @@
+[meta]
+name = "Peach Parasol"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#f2d7be"
+palette = [
+    "#414444", "#7f3446", "#42613f", "#745023",
+    "#2f4c70", "#633e68", "#235e64", "#54504c",
+    "#313434", "#612835", "#324a30", "#583d1b",
+    "#243a55", "#4b2f4f", "#1b474c", "#403d3a",
+]
+cursor = "#745023"
+cursor-text = "#f2d7be"
+selection-background = "#2f4c70"
+selection-foreground = "#ffffff"

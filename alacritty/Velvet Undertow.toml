@@ -1,0 +1,33 @@
+# Colors (Velvet Undertow)
+
+[colors.bright]
+black = '#adb4b5'
+blue = '#bbd3ef'
+cyan = '#aee0d8'
+green = '#c2dbbe'
+magenta = '#dbc4eb'
+red = '#f1b8be'
+white = '#d3d6cf'
+yellow = '#ecd5a7'
+
+[colors.cursor]
+cursor = '#e6c88b'
+text = '#18343d'
+
+[colors.normal]
+black = '#939c9d'
+blue = '#a5c5ea'
+cyan = '#95d6cc'
+green = '#afd0aa'
+magenta = '#d0b1e5'
+red = '#eda1aa'
+white = '#c5c9c0'
+yellow = '#e6c88b'
+
+[colors.primary]
+background = '#18343d'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#40565b'
+text = '#dedcd3'

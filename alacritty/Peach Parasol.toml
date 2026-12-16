@@ -1,0 +1,33 @@
+# Colors (Peach Parasol)
+
+[colors.bright]
+black = '#313434'
+blue = '#243a55'
+cyan = '#1b474c'
+green = '#324a30'
+magenta = '#4b2f4f'
+red = '#612835'
+white = '#403d3a'
+yellow = '#583d1b'
+
+[colors.cursor]
+cursor = '#745023'
+text = '#f2d7be'
+
+[colors.normal]
+black = '#414444'
+blue = '#2f4c70'
+cyan = '#235e64'
+green = '#42613f'
+magenta = '#633e68'
+red = '#7f3446'
+white = '#54504c'
+yellow = '#745023'
+
+[colors.primary]
+background = '#f2d7be'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2f4c70'
+text = '#ffffff'

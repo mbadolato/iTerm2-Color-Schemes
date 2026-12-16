@@ -1,0 +1,33 @@
+# Colors (Burnished Copper)
+
+[colors.bright]
+black = '#b4babb'
+blue = '#c3d5e7'
+cyan = '#badfd7'
+green = '#d0dbbb'
+magenta = '#dfc9e1'
+red = '#ecbfb1'
+white = '#d3d6cf'
+yellow = '#edd8ae'
+
+[colors.cursor]
+cursor = '#e7cc95'
+text = '#49322b'
+
+[colors.normal]
+black = '#9ca4a5'
+blue = '#b0c8df'
+cyan = '#a4d5ca'
+green = '#c1d0a5'
+magenta = '#d5b8d8'
+red = '#e6ab98'
+white = '#c5c9c0'
+yellow = '#e7cc95'
+
+[colors.primary]
+background = '#49322b'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#67544d'
+text = '#dedcd3'

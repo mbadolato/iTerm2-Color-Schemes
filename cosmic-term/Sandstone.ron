@@ -1,0 +1,41 @@
+(
+    name: "Sandstone",
+    foreground: "#34383a",
+    background: "#e8dece",
+    cursor: "#7d562b",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#93434a",
+        green: "#45603e",
+        yellow: "#7d562b",
+        blue: "#3b5f84",
+        magenta: "#795277",
+        cyan: "#286369",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#703338",
+        green: "#34492f",
+        yellow: "#5f4121",
+        blue: "#2d4864",
+        magenta: "#5c3e5a",
+        cyan: "#1e4b50",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#93434a",
+        green: "#45603e",
+        yellow: "#7d562b",
+        blue: "#3b5f84",
+        magenta: "#795277",
+        cyan: "#286369",
+        white: "#54504c"
+    ),
+)

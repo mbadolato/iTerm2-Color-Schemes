@@ -1,0 +1,17 @@
+[meta]
+name = "Golden Hush"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#f0e6c8"
+palette = [
+    "#414444", "#7b3042", "#315037", "#644218",
+    "#2d4b71", "#643a69", "#1d5056", "#4d4946",
+    "#313434", "#5d2432", "#253d2a", "#4c3212",
+    "#223956", "#4c2c50", "#163d41", "#3b3735",
+]
+cursor = "#644218"
+cursor-text = "#f0e6c8"
+selection-background = "#2d4b71"
+selection-foreground = "#ffffff"

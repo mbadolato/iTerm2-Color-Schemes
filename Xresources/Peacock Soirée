@@ -1,0 +1,43 @@
+!
+! Peacock Soirée
+!
+*.foreground:  #dedcd3
+*.background:  #10454e
+*.cursorColor: #f0cb83
+!
+! Black
+*.color0:      #abb2b3
+*.color8:      #bfc4c5
+!
+! Red
+*.color1:      #f0a0a6
+*.color9:      #f4b7bb
+!
+! Green
+*.color2:      #a8d3b3
+*.color10:     #bddec5
+!
+! Yellow
+*.color3:      #f0cb83
+*.color11:     #f4d7a1
+!
+! Blue
+*.color4:      #a7c8f0
+*.color12:     #bcd5f4
+!
+! Magenta
+*.color5:      #d9b0eb
+*.color13:     #e2c3f0
+!
+! Cyan
+*.color6:      #8bdccf
+*.color14:     #a7e4db
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

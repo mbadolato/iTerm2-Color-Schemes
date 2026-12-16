@@ -1,0 +1,41 @@
+(
+    name: "Coral Cameo",
+    foreground: "#34383a",
+    background: "#edc8bb",
+    cursor: "#764f20",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#8d334c",
+        green: "#3c5d3e",
+        yellow: "#764f20",
+        blue: "#345783",
+        magenta: "#754476",
+        cyan: "#225f65",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#6b273a",
+        green: "#2e472f",
+        yellow: "#5a3c18",
+        blue: "#284264",
+        magenta: "#59345a",
+        cyan: "#1a484d",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#8d334c",
+        green: "#3c5d3e",
+        yellow: "#764f20",
+        blue: "#345783",
+        magenta: "#754476",
+        cyan: "#225f65",
+        white: "#54504c"
+    ),
+)

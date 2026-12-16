@@ -1,0 +1,41 @@
+(
+    name: "Velvet Undertow",
+    foreground: "#dedcd3",
+    background: "#18343d",
+    cursor: "#e6c88b",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#adb4b5",
+
+    normal: (
+        black: "#939c9d",
+        red: "#eda1aa",
+        green: "#afd0aa",
+        yellow: "#e6c88b",
+        blue: "#a5c5ea",
+        magenta: "#d0b1e5",
+        cyan: "#95d6cc",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#adb4b5",
+        red: "#f1b8be",
+        green: "#c2dbbe",
+        yellow: "#ecd5a7",
+        blue: "#bbd3ef",
+        magenta: "#dbc4eb",
+        cyan: "#aee0d8",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#939c9d",
+        red: "#eda1aa",
+        green: "#afd0aa",
+        yellow: "#e6c88b",
+        blue: "#a5c5ea",
+        magenta: "#d0b1e5",
+        cyan: "#95d6cc",
+        white: "#c5c9c0"
+    ),
+)

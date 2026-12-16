@@ -1,0 +1,17 @@
+[meta]
+name = "Pistachio Prive"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#dde6bf"
+palette = [
+    "#414444", "#7a3044", "#3d5d37", "#70491b",
+    "#2e4d71", "#613f6a", "#236063", "#54504c",
+    "#313434", "#5d2434", "#2e472a", "#553715",
+    "#233b56", "#4a3051", "#1b494b", "#403d3a",
+]
+cursor = "#70491b"
+cursor-text = "#dde6bf"
+selection-background = "#2e4d71"
+selection-foreground = "#ffffff"

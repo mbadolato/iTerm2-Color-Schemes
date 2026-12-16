@@ -1,0 +1,41 @@
+(
+    name: "Emerald Encore",
+    foreground: "#dedcd3",
+    background: "#123b2b",
+    cursor: "#eccb81",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b0b7b8",
+
+    normal: (
+        black: "#97a0a1",
+        red: "#efa3a4",
+        green: "#a4dab0",
+        yellow: "#eccb81",
+        blue: "#a5c4e7",
+        magenta: "#d8afe2",
+        cyan: "#8cd6c9",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b0b7b8",
+        red: "#f3b9ba",
+        green: "#bae3c3",
+        yellow: "#f1d79f",
+        blue: "#bbd2ed",
+        magenta: "#e1c2e9",
+        cyan: "#a8e0d6",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#97a0a1",
+        red: "#efa3a4",
+        green: "#a4dab0",
+        yellow: "#eccb81",
+        blue: "#a5c4e7",
+        magenta: "#d8afe2",
+        cyan: "#8cd6c9",
+        white: "#c5c9c0"
+    ),
+)

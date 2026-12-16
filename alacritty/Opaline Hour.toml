@@ -1,0 +1,33 @@
+# Colors (Opaline Hour)
+
+[colors.bright]
+black = '#313434'
+blue = '#223a56'
+cyan = '#153e41'
+green = '#253e2a'
+magenta = '#4c2c51'
+red = '#5d2531'
+white = '#3b3835'
+yellow = '#4c3312'
+
+[colors.cursor]
+cursor = '#644318'
+text = '#dceaf0'
+
+[colors.normal]
+black = '#414444'
+blue = '#2d4c71'
+cyan = '#1c5156'
+green = '#315137'
+magenta = '#643a6b'
+red = '#7b3140'
+white = '#4d4a46'
+yellow = '#644318'
+
+[colors.primary]
+background = '#dceaf0'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2d4c71'
+text = '#ffffff'

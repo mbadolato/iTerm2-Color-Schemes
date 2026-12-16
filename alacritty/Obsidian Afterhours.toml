@@ -1,0 +1,33 @@
+# Colors (Obsidian Afterhours)
+
+[colors.bright]
+black = '#b8bebe'
+blue = '#b9ceea'
+cyan = '#b1dbd3'
+green = '#c4d8bc'
+magenta = '#d3c2e7'
+red = '#e5b8bb'
+white = '#d3d6cf'
+yellow = '#e6d3aa'
+
+[colors.cursor]
+cursor = '#dec58f'
+text = '#151c21'
+
+[colors.normal]
+black = '#a1a9aa'
+blue = '#a3bfe3'
+cyan = '#98d0c5'
+green = '#b2cca7'
+magenta = '#c5afe0'
+red = '#dda1a5'
+white = '#c5c9c0'
+yellow = '#dec58f'
+
+[colors.primary]
+background = '#151c21'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3d4245'
+text = '#dedcd3'

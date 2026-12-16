@@ -1,0 +1,33 @@
+# Colors (Peacock Soirée)
+
+[colors.bright]
+black = '#bfc4c5'
+blue = '#bcd5f4'
+cyan = '#a7e4db'
+green = '#bddec5'
+magenta = '#e2c3f0'
+red = '#f4b7bb'
+white = '#d3d6cf'
+yellow = '#f4d7a1'
+
+[colors.cursor]
+cursor = '#f0cb83'
+text = '#10454e'
+
+[colors.normal]
+black = '#abb2b3'
+blue = '#a7c8f0'
+cyan = '#8bdccf'
+green = '#a8d3b3'
+magenta = '#d9b0eb'
+red = '#f0a0a6'
+white = '#c5c9c0'
+yellow = '#f0cb83'
+
+[colors.primary]
+background = '#10454e'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#396369'
+text = '#dedcd3'

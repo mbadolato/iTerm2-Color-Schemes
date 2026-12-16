@@ -1,0 +1,33 @@
+# Colors (Sapphire Marquee)
+
+[colors.bright]
+black = '#b3b9ba'
+blue = '#bad9f7'
+cyan = '#a8e2e1'
+green = '#bee1c0'
+magenta = '#e1c3f4'
+red = '#f3b5c1'
+white = '#d3d6cf'
+yellow = '#f4db9e'
+
+[colors.cursor]
+cursor = '#f0d080'
+text = '#183568'
+
+[colors.normal]
+black = '#9ba3a4'
+blue = '#a4cdf4'
+cyan = '#8dd9d8'
+green = '#aad7ac'
+magenta = '#d7b0f0'
+red = '#ef9dae'
+white = '#c5c9c0'
+yellow = '#f0d080'
+
+[colors.primary]
+background = '#183568'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#40567d'
+text = '#dedcd3'

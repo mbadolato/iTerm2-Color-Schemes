@@ -1,0 +1,41 @@
+(
+    name: "Opaline Hour",
+    foreground: "#34383a",
+    background: "#dceaf0",
+    cursor: "#644318",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#7b3140",
+        green: "#315137",
+        yellow: "#644318",
+        blue: "#2d4c71",
+        magenta: "#643a6b",
+        cyan: "#1c5156",
+        white: "#4d4a46"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#5d2531",
+        green: "#253e2a",
+        yellow: "#4c3312",
+        blue: "#223a56",
+        magenta: "#4c2c51",
+        cyan: "#153e41",
+        white: "#3b3835"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#7b3140",
+        green: "#315137",
+        yellow: "#644318",
+        blue: "#2d4c71",
+        magenta: "#643a6b",
+        cyan: "#1c5156",
+        white: "#4d4a46"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (Damson)
+
+[colors.bright]
+black = '#939696'
+blue = '#bbcde7'
+cyan = '#afd8d4'
+green = '#c8d7ba'
+magenta = '#d5c1e7'
+red = '#e7b7c0'
+white = '#d3d6cf'
+yellow = '#e6d1a7'
+
+[colors.cursor]
+cursor = '#dec28b'
+text = '#35263f'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#a6bddf'
+cyan = '#96ccc6'
+green = '#b7cba4'
+magenta = '#c8ade0'
+red = '#e0a0ac'
+white = '#c5c9c0'
+yellow = '#dec28b'
+
+[colors.primary]
+background = '#35263f'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#574a5d'
+text = '#dedcd3'

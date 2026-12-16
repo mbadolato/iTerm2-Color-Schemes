@@ -1,0 +1,43 @@
+!
+! Emerald Encore
+!
+*.foreground:  #dedcd3
+*.background:  #123b2b
+*.cursorColor: #eccb81
+!
+! Black
+*.color0:      #97a0a1
+*.color8:      #b0b7b8
+!
+! Red
+*.color1:      #efa3a4
+*.color9:      #f3b9ba
+!
+! Green
+*.color2:      #a4dab0
+*.color10:     #bae3c3
+!
+! Yellow
+*.color3:      #eccb81
+*.color11:     #f1d79f
+!
+! Blue
+*.color4:      #a5c4e7
+*.color12:     #bbd2ed
+!
+! Magenta
+*.color5:      #d8afe2
+*.color13:     #e1c2e9
+!
+! Cyan
+*.color6:      #8cd6c9
+*.color14:     #a8e0d6
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

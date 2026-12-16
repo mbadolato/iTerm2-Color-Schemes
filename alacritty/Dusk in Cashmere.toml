@@ -1,0 +1,33 @@
+# Colors (Dusk in Cashmere)
+
+[colors.bright]
+black = '#999c9c'
+blue = '#bfd1ea'
+cyan = '#b3dcd3'
+green = '#cbdbbb'
+magenta = '#dbc3ea'
+red = '#ebbac6'
+white = '#d3d6cf'
+yellow = '#edd6a8'
+
+[colors.cursor]
+cursor = '#e7c98d'
+text = '#3d2d38'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#abc3e4'
+cyan = '#9bd1c5'
+green = '#bad0a5'
+magenta = '#cfb0e4'
+red = '#e5a4b4'
+white = '#c5c9c0'
+yellow = '#e7c98d'
+
+[colors.primary]
+background = '#3d2d38'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#5d5057'
+text = '#dedcd3'

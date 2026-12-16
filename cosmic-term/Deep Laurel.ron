@@ -1,0 +1,41 @@
+(
+    name: "Deep Laurel",
+    foreground: "#dedcd3",
+    background: "#243c35",
+    cursor: "#e1c993",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b3babb",
+
+    normal: (
+        black: "#9ba4a5",
+        red: "#dea598",
+        green: "#b8cda9",
+        yellow: "#e1c993",
+        blue: "#a8c4dd",
+        magenta: "#cbb5d7",
+        cyan: "#9cd2c4",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b3babb",
+        red: "#e6bbb1",
+        green: "#c9d9be",
+        yellow: "#e8d6ad",
+        blue: "#bdd2e5",
+        magenta: "#d7c7e1",
+        cyan: "#b4ddd2",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#9ba4a5",
+        red: "#dea598",
+        green: "#b8cda9",
+        yellow: "#e1c993",
+        blue: "#a8c4dd",
+        magenta: "#cbb5d7",
+        cyan: "#9cd2c4",
+        white: "#c5c9c0"
+    ),
+)

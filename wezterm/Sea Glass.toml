@@ -1,0 +1,12 @@
+# Sea Glass
+[colors]
+foreground = "#34383a"
+background = "#e0efe5"
+cursor_bg = "#664621"
+cursor_border = "#664621"
+cursor_fg = "#e0efe5"
+selection_bg = "#2f4e6f"
+selection_fg = "#ffffff"
+
+ansi = ["#414444","#7b363e","#395335","#664621","#2f4e6f","#604165","#215358","#4f4c48"]
+brights = ["#313434","#5d292f","#2b3f28","#4e3519","#243b54","#49314d","#193f43","#3c3a37"]

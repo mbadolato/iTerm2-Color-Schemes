@@ -1,0 +1,33 @@
+# Colors (Gilded Porcelain)
+
+[colors.bright]
+black = '#313434'
+blue = '#213c5a'
+cyan = '#154145'
+green = '#24412f'
+magenta = '#522e54'
+red = '#672334'
+white = '#3e3b38'
+yellow = '#4f3612'
+
+[colors.cursor]
+cursor = '#684718'
+text = '#f5edd8'
+
+[colors.normal]
+black = '#414444'
+blue = '#2c4f76'
+cyan = '#1c555b'
+green = '#2f553e'
+magenta = '#6c3c6e'
+red = '#872e44'
+white = '#514d4a'
+yellow = '#684718'
+
+[colors.primary]
+background = '#f5edd8'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2c4f76'
+text = '#ffffff'

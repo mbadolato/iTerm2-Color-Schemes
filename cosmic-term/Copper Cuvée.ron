@@ -1,0 +1,41 @@
+(
+    name: "Copper Cuvée",
+    foreground: "#dedcd3",
+    background: "#51302e",
+    cursor: "#e8c477",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#a2a5a5",
+
+    normal: (
+        black: "#151b1b",
+        red: "#f0a78e",
+        green: "#b7d19c",
+        yellow: "#e8c477",
+        blue: "#a5c4eb",
+        magenta: "#d5aae2",
+        cyan: "#92d3c5",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#a2a5a5",
+        red: "#f4bca9",
+        green: "#c8dcb4",
+        yellow: "#eed298",
+        blue: "#bbd2f0",
+        magenta: "#dfbee9",
+        cyan: "#acded3",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#f0a78e",
+        green: "#b7d19c",
+        yellow: "#e8c477",
+        blue: "#a5c4eb",
+        magenta: "#d5aae2",
+        cyan: "#92d3c5",
+        white: "#c5c9c0"
+    ),
+)

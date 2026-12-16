@@ -1,0 +1,33 @@
+# Colors (Rose Quartz Fizz)
+
+[colors.bright]
+black = '#313434'
+blue = '#29476d'
+cyan = '#1a4d52'
+green = '#2f4a3a'
+magenta = '#613864'
+red = '#73273b'
+white = '#403d3a'
+yellow = '#5e411a'
+
+[colors.cursor]
+cursor = '#7c5622'
+text = '#f0d2dc'
+
+[colors.normal]
+black = '#414444'
+blue = '#365d8f'
+cyan = '#22656c'
+green = '#3e624c'
+magenta = '#7f4a84'
+red = '#97334e'
+white = '#54504c'
+yellow = '#7c5622'
+
+[colors.primary]
+background = '#f0d2dc'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#365d8f'
+text = '#ffffff'

@@ -1,0 +1,41 @@
+(
+    name: "Obsidian Afterhours",
+    foreground: "#dedcd3",
+    background: "#151c21",
+    cursor: "#dec58f",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b8bebe",
+
+    normal: (
+        black: "#a1a9aa",
+        red: "#dda1a5",
+        green: "#b2cca7",
+        yellow: "#dec58f",
+        blue: "#a3bfe3",
+        magenta: "#c5afe0",
+        cyan: "#98d0c5",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b8bebe",
+        red: "#e5b8bb",
+        green: "#c4d8bc",
+        yellow: "#e6d3aa",
+        blue: "#b9ceea",
+        magenta: "#d3c2e7",
+        cyan: "#b1dbd3",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#a1a9aa",
+        red: "#dda1a5",
+        green: "#b2cca7",
+        yellow: "#dec58f",
+        blue: "#a3bfe3",
+        magenta: "#c5afe0",
+        cyan: "#98d0c5",
+        white: "#c5c9c0"
+    ),
+)

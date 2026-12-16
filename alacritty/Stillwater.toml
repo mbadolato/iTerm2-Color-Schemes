@@ -1,0 +1,33 @@
+# Colors (Stillwater)
+
+[colors.bright]
+black = '#bbc1c1'
+blue = '#bed6ec'
+cyan = '#b3ded8'
+green = '#cbdbbb'
+magenta = '#ddc6e6'
+red = '#eab8ae'
+white = '#d3d6cf'
+yellow = '#ebd7ae'
+
+[colors.cursor]
+cursor = '#e5cb94'
+text = '#1a4148'
+
+[colors.normal]
+black = '#a6adae'
+blue = '#a9c9e6'
+cyan = '#9bd4cc'
+green = '#bad0a6'
+magenta = '#d2b4de'
+red = '#e3a195'
+white = '#c5c9c0'
+yellow = '#e5cb94'
+
+[colors.primary]
+background = '#1a4148'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#416064'
+text = '#dedcd3'

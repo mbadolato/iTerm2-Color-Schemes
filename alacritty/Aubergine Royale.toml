@@ -1,0 +1,33 @@
+# Colors (Aubergine Royale)
+
+[colors.bright]
+black = '#898c8c'
+blue = '#baccf3'
+cyan = '#9eded3'
+green = '#bcddbe'
+magenta = '#e1b8eb'
+red = '#f1acc0'
+white = '#d3d6cf'
+yellow = '#ead09c'
+
+[colors.cursor]
+cursor = '#e4c17d'
+text = '#301a38'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#a4bcef'
+cyan = '#7fd3c5'
+green = '#a7d2aa'
+magenta = '#d7a1e5'
+red = '#ec92ac'
+white = '#c5c9c0'
+yellow = '#e4c17d'
+
+[colors.primary]
+background = '#301a38'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#534157'
+text = '#dedcd3'

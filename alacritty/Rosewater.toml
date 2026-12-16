@@ -1,0 +1,33 @@
+# Colors (Rosewater)
+
+[colors.bright]
+black = '#313434'
+blue = '#2e4766'
+cyan = '#1f4e51'
+green = '#334a30'
+magenta = '#5b3d5d'
+red = '#71313d'
+white = '#403d3a'
+yellow = '#614421'
+
+[colors.cursor]
+cursor = '#80592c'
+text = '#f0dde4'
+
+[colors.normal]
+black = '#414444'
+blue = '#3d5e86'
+cyan = '#29666a'
+green = '#43613f'
+magenta = '#78507a'
+red = '#954050'
+white = '#54504c'
+yellow = '#80592c'
+
+[colors.primary]
+background = '#f0dde4'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#3d5e86'
+text = '#ffffff'

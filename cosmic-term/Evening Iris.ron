@@ -1,0 +1,41 @@
+(
+    name: "Evening Iris",
+    foreground: "#dedcd3",
+    background: "#252c4b",
+    cursor: "#e6cf9c",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c8cdcd",
+
+    normal: (
+        black: "#b7bdbd",
+        red: "#e4aeb5",
+        green: "#bcd1ad",
+        yellow: "#e6cf9c",
+        blue: "#b0caea",
+        magenta: "#d2b8e8",
+        cyan: "#a6d8d0",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c8cdcd",
+        red: "#eac1c7",
+        green: "#ccdcc1",
+        yellow: "#ecdbb4",
+        blue: "#c3d7ef",
+        magenta: "#ddc9ee",
+        cyan: "#bbe1db",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#b7bdbd",
+        red: "#e4aeb5",
+        green: "#bcd1ad",
+        yellow: "#e6cf9c",
+        blue: "#b0caea",
+        magenta: "#d2b8e8",
+        cyan: "#a6d8d0",
+        white: "#c5c9c0"
+    ),
+)

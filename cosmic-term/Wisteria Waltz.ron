@@ -1,0 +1,41 @@
+(
+    name: "Wisteria Waltz",
+    foreground: "#34383a",
+    background: "#ddd0eb",
+    cursor: "#785324",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#963c55",
+        green: "#42613f",
+        yellow: "#785324",
+        blue: "#3a5b86",
+        magenta: "#774a7f",
+        cyan: "#25636a",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#722e41",
+        green: "#324a30",
+        yellow: "#5b3f1b",
+        blue: "#2c4566",
+        magenta: "#5a3861",
+        cyan: "#1c4b51",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#963c55",
+        green: "#42613f",
+        yellow: "#785324",
+        blue: "#3a5b86",
+        magenta: "#774a7f",
+        cyan: "#25636a",
+        white: "#54504c"
+    ),
+)

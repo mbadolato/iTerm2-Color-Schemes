@@ -1,0 +1,41 @@
+(
+    name: "Malachite Moon",
+    foreground: "#dedcd3",
+    background: "#17382e",
+    cursor: "#e8cd91",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#cdd1d1",
+
+    normal: (
+        black: "#bdc3c3",
+        red: "#ebb4b7",
+        green: "#b3d6af",
+        yellow: "#e8cd91",
+        blue: "#aec8eb",
+        magenta: "#d4b8e5",
+        cyan: "#9cd6ca",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#cdd1d1",
+        red: "#f0c6c8",
+        green: "#c5e0c2",
+        yellow: "#eed9ab",
+        blue: "#c1d5f0",
+        magenta: "#dec9eb",
+        cyan: "#b4e0d7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#bdc3c3",
+        red: "#ebb4b7",
+        green: "#b3d6af",
+        yellow: "#e8cd91",
+        blue: "#aec8eb",
+        magenta: "#d4b8e5",
+        cyan: "#9cd6ca",
+        white: "#c5c9c0"
+    ),
+)

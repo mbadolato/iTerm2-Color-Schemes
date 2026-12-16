@@ -1,0 +1,41 @@
+(
+    name: "Sapphire Marquee",
+    foreground: "#dedcd3",
+    background: "#183568",
+    cursor: "#f0d080",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#b3b9ba",
+
+    normal: (
+        black: "#9ba3a4",
+        red: "#ef9dae",
+        green: "#aad7ac",
+        yellow: "#f0d080",
+        blue: "#a4cdf4",
+        magenta: "#d7b0f0",
+        cyan: "#8dd9d8",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#b3b9ba",
+        red: "#f3b5c1",
+        green: "#bee1c0",
+        yellow: "#f4db9e",
+        blue: "#bad9f7",
+        magenta: "#e1c3f4",
+        cyan: "#a8e2e1",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#9ba3a4",
+        red: "#ef9dae",
+        green: "#aad7ac",
+        yellow: "#f0d080",
+        blue: "#a4cdf4",
+        magenta: "#d7b0f0",
+        cyan: "#8dd9d8",
+        white: "#c5c9c0"
+    ),
+)

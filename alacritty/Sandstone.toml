@@ -1,0 +1,33 @@
+# Colors (Sandstone)
+
+[colors.bright]
+black = '#313434'
+blue = '#2d4864'
+cyan = '#1e4b50'
+green = '#34492f'
+magenta = '#5c3e5a'
+red = '#703338'
+white = '#403d3a'
+yellow = '#5f4121'
+
+[colors.cursor]
+cursor = '#7d562b'
+text = '#e8dece'
+
+[colors.normal]
+black = '#414444'
+blue = '#3b5f84'
+cyan = '#286369'
+green = '#45603e'
+magenta = '#795277'
+red = '#93434a'
+white = '#54504c'
+yellow = '#7d562b'
+
+[colors.primary]
+background = '#e8dece'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#3b5f84'
+text = '#ffffff'

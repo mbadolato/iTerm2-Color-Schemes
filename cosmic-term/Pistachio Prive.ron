@@ -1,0 +1,41 @@
+(
+    name: "Pistachio Prive",
+    foreground: "#34383a",
+    background: "#dde6bf",
+    cursor: "#70491b",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#7a3044",
+        green: "#3d5d37",
+        yellow: "#70491b",
+        blue: "#2e4d71",
+        magenta: "#613f6a",
+        cyan: "#236063",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#5d2434",
+        green: "#2e472a",
+        yellow: "#553715",
+        blue: "#233b56",
+        magenta: "#4a3051",
+        cyan: "#1b494b",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#7a3044",
+        green: "#3d5d37",
+        yellow: "#70491b",
+        blue: "#2e4d71",
+        magenta: "#613f6a",
+        cyan: "#236063",
+        white: "#54504c"
+    ),
+)
