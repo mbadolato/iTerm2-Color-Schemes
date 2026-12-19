@@ -1535,3 +1535,27 @@ The Velvet Undertow theme was created by Mark Badolato.
 The Wisteria Waltz theme was created by Mark Badolato.
 
 The Basileous Dark and Basileous Light themes were created by [Vasil Vasilev](https://github.com/afterdamage) ([basileous.com](https://basileous.com)).
+
+The Acoustic Alchemy theme was created by Mark Badolato.
+
+The Crufty theme was created by Mark Badolato.
+
+The Electric Mayhem theme was created by Mark Badolato.
+
+The Freak Show theme was created by Mark Badolato.
+
+The Glacier Sorbet theme was created by Mark Badolato.
+
+The Mauve Mirage theme was created by Mark Badolato.
+
+The Mulberry Static theme was created by Mark Badolato.
+
+The Pomelo Terrace theme was created by Mark Badolato.
+
+The Rain on Zinc theme was created by Mark Badolato.
+
+The Smartphone theme was created by Mark Badolato.
+
+The Terracotta Radio theme was created by Mark Badolato.
+
+The Zoomie theme was created by Mark Badolato.
