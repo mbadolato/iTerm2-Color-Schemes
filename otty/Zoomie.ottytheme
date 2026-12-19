@@ -1,0 +1,17 @@
+[meta]
+name = "Zoomie"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#124d67"
+palette = [
+    "#b3baba", "#ffa8a4", "#bbe29a", "#f4d58a",
+    "#aed6fa", "#e1b6f5", "#99e1d1", "#c5c9c0",
+    "#c5cbcb", "#ffbdba", "#cbe9b2", "#f7dfa6",
+    "#c1e0fb", "#e8c8f7", "#b1e8dc", "#d3d6cf",
+]
+cursor = "#f4d58a"
+cursor-text = "#124d67"
+selection-background = "#3b6a7d"
+selection-foreground = "#dedcd3"

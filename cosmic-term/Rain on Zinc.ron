@@ -1,0 +1,41 @@
+(
+    name: "Rain on Zinc",
+    foreground: "#dedcd3",
+    background: "#344651",
+    cursor: "#edd5a4",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c5cacb",
+
+    normal: (
+        black: "#b3b9ba",
+        red: "#e8b0ab",
+        green: "#c2d9b4",
+        yellow: "#edd5a4",
+        blue: "#b9d3ef",
+        magenta: "#dec6eb",
+        cyan: "#b0ded6",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c5cacb",
+        red: "#eec3bf",
+        green: "#d1e2c6",
+        yellow: "#f1dfba",
+        blue: "#cadef3",
+        magenta: "#e6d4f0",
+        cyan: "#c3e6e0",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#b3b9ba",
+        red: "#e8b0ab",
+        green: "#c2d9b4",
+        yellow: "#edd5a4",
+        blue: "#b9d3ef",
+        magenta: "#dec6eb",
+        cyan: "#b0ded6",
+        white: "#c5c9c0"
+    ),
+)

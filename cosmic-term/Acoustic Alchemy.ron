@@ -1,0 +1,41 @@
+(
+    name: "Acoustic Alchemy",
+    foreground: "#34383a",
+    background: "#e9ce9f",
+    cursor: "#6e491b",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#75392d",
+        green: "#445f3d",
+        yellow: "#6e491b",
+        blue: "#2a445e",
+        magenta: "#583b55",
+        cyan: "#225454",
+        white: "#514d4a"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#592b22",
+        green: "#34482e",
+        yellow: "#543715",
+        blue: "#203447",
+        magenta: "#432d41",
+        cyan: "#1a4040",
+        white: "#3e3b38"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#75392d",
+        green: "#445f3d",
+        yellow: "#6e491b",
+        blue: "#2a445e",
+        magenta: "#583b55",
+        cyan: "#225454",
+        white: "#514d4a"
+    ),
+)

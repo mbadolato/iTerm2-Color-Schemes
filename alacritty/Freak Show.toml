@@ -1,0 +1,33 @@
+# Colors (Freak Show)
+
+[colors.bright]
+black = '#939696'
+blue = '#b5cef4'
+cyan = '#9ee2d7'
+green = '#cbe5a5'
+magenta = '#e4b8f4'
+red = '#f7a7b4'
+white = '#d3d6cf'
+yellow = '#f4d496'
+
+[colors.cursor]
+cursor = '#f0c675'
+text = '#491b3d'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#9ebff0'
+cyan = '#80d9ca'
+green = '#badd88'
+magenta = '#dca1f1'
+red = '#f58b9c'
+white = '#c5c9c0'
+yellow = '#f0c675'
+
+[colors.primary]
+background = '#491b3d'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#67425b'
+text = '#dedcd3'

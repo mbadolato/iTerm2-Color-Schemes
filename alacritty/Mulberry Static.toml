@@ -1,0 +1,33 @@
+# Colors (Mulberry Static)
+
+[colors.bright]
+black = '#bfc4c5'
+blue = '#c0d4ee'
+cyan = '#b3dfd6'
+green = '#c7debd'
+magenta = '#dec3ea'
+red = '#f2bac4'
+white = '#d3d6cf'
+yellow = '#eed8ab'
+
+[colors.cursor]
+cursor = '#e8cc91'
+text = '#321e2d'
+
+[colors.normal]
+black = '#abb2b3'
+blue = '#acc7e8'
+cyan = '#9bd5c9'
+green = '#b5d4a8'
+magenta = '#d4b0e4'
+red = '#eea4b2'
+white = '#c5c9c0'
+yellow = '#e8cc91'
+
+[colors.primary]
+background = '#321e2d'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#54444e'
+text = '#dedcd3'

@@ -1,0 +1,43 @@
+!
+! Mulberry Static
+!
+*.foreground:  #dedcd3
+*.background:  #321e2d
+*.cursorColor: #e8cc91
+!
+! Black
+*.color0:      #abb2b3
+*.color8:      #bfc4c5
+!
+! Red
+*.color1:      #eea4b2
+*.color9:      #f2bac4
+!
+! Green
+*.color2:      #b5d4a8
+*.color10:     #c7debd
+!
+! Yellow
+*.color3:      #e8cc91
+*.color11:     #eed8ab
+!
+! Blue
+*.color4:      #acc7e8
+*.color12:     #c0d4ee
+!
+! Magenta
+*.color5:      #d4b0e4
+*.color13:     #dec3ea
+!
+! Cyan
+*.color6:      #9bd5c9
+*.color14:     #b3dfd6
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

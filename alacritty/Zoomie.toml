@@ -1,0 +1,33 @@
+# Colors (Zoomie)
+
+[colors.bright]
+black = '#c5cbcb'
+blue = '#c1e0fb'
+cyan = '#b1e8dc'
+green = '#cbe9b2'
+magenta = '#e8c8f7'
+red = '#ffbdba'
+white = '#d3d6cf'
+yellow = '#f7dfa6'
+
+[colors.cursor]
+cursor = '#f4d58a'
+text = '#124d67'
+
+[colors.normal]
+black = '#b3baba'
+blue = '#aed6fa'
+cyan = '#99e1d1'
+green = '#bbe29a'
+magenta = '#e1b6f5'
+red = '#ffa8a4'
+white = '#c5c9c0'
+yellow = '#f4d58a'
+
+[colors.primary]
+background = '#124d67'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#3b6a7d'
+text = '#dedcd3'

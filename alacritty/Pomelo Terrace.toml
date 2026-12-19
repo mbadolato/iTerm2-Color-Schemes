@@ -1,0 +1,33 @@
+# Colors (Pomelo Terrace)
+
+[colors.bright]
+black = '#313434'
+blue = '#2b4765'
+cyan = '#1c4c51'
+green = '#374a2c'
+magenta = '#5e3b61'
+red = '#752e3e'
+white = '#403d3a'
+yellow = '#613f18'
+
+[colors.cursor]
+cursor = '#80531f'
+text = '#f1e9b5'
+
+[colors.normal]
+black = '#414444'
+blue = '#385d85'
+cyan = '#25646b'
+green = '#48613a'
+magenta = '#7c4e80'
+red = '#9a3d51'
+white = '#54504c'
+yellow = '#80531f'
+
+[colors.primary]
+background = '#f1e9b5'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#385d85'
+text = '#ffffff'

@@ -1,0 +1,41 @@
+(
+    name: "Mulberry Static",
+    foreground: "#dedcd3",
+    background: "#321e2d",
+    cursor: "#e8cc91",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#bfc4c5",
+
+    normal: (
+        black: "#abb2b3",
+        red: "#eea4b2",
+        green: "#b5d4a8",
+        yellow: "#e8cc91",
+        blue: "#acc7e8",
+        magenta: "#d4b0e4",
+        cyan: "#9bd5c9",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#bfc4c5",
+        red: "#f2bac4",
+        green: "#c7debd",
+        yellow: "#eed8ab",
+        blue: "#c0d4ee",
+        magenta: "#dec3ea",
+        cyan: "#b3dfd6",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#abb2b3",
+        red: "#eea4b2",
+        green: "#b5d4a8",
+        yellow: "#e8cc91",
+        blue: "#acc7e8",
+        magenta: "#d4b0e4",
+        cyan: "#9bd5c9",
+        white: "#c5c9c0"
+    ),
+)

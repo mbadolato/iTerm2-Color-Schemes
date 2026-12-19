@@ -1,0 +1,33 @@
+# Colors (Mauve Mirage)
+
+[colors.bright]
+black = '#313434'
+blue = '#28415f'
+cyan = '#19464b'
+green = '#2c442d'
+magenta = '#56335b'
+red = '#69283b'
+white = '#403d3a'
+yellow = '#5a3e1b'
+
+[colors.cursor]
+cursor = '#765123'
+text = '#e0cddf'
+
+[colors.normal]
+black = '#414444'
+blue = '#34557d'
+cyan = '#215c63'
+green = '#3a5a3b'
+magenta = '#714378'
+red = '#8a354e'
+white = '#54504c'
+yellow = '#765123'
+
+[colors.primary]
+background = '#e0cddf'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#34557d'
+text = '#ffffff'

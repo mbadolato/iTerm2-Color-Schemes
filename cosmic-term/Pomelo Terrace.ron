@@ -1,0 +1,41 @@
+(
+    name: "Pomelo Terrace",
+    foreground: "#34383a",
+    background: "#f1e9b5",
+    cursor: "#80531f",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#9a3d51",
+        green: "#48613a",
+        yellow: "#80531f",
+        blue: "#385d85",
+        magenta: "#7c4e80",
+        cyan: "#25646b",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#752e3e",
+        green: "#374a2c",
+        yellow: "#613f18",
+        blue: "#2b4765",
+        magenta: "#5e3b61",
+        cyan: "#1c4c51",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#9a3d51",
+        green: "#48613a",
+        yellow: "#80531f",
+        blue: "#385d85",
+        magenta: "#7c4e80",
+        cyan: "#25646b",
+        white: "#54504c"
+    ),
+)

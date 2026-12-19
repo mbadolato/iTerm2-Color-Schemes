@@ -1,0 +1,17 @@
+[meta]
+name = "Glacier Sorbet"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#d0e7e8"
+palette = [
+    "#414444", "#733443", "#3a6146", "#6a4820",
+    "#34557e", "#69406b", "#245f65", "#54504c",
+    "#313434", "#572833", "#2c4a35", "#513718",
+    "#284160", "#503151", "#1b484d", "#403d3a",
+]
+cursor = "#6a4820"
+cursor-text = "#d0e7e8"
+selection-background = "#34557e"
+selection-foreground = "#ffffff"

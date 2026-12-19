@@ -1,0 +1,41 @@
+(
+    name: "Terracotta Radio",
+    foreground: "#34383a",
+    background: "#dca995",
+    cursor: "#603d14",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#75283c",
+        green: "#304b32",
+        yellow: "#603d14",
+        blue: "#274669",
+        magenta: "#603463",
+        cyan: "#194b52",
+        white: "#484441"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#591e2e",
+        green: "#243926",
+        yellow: "#492e0f",
+        blue: "#1e3550",
+        magenta: "#49284b",
+        cyan: "#13393e",
+        white: "#373431"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#75283c",
+        green: "#304b32",
+        yellow: "#603d14",
+        blue: "#274669",
+        magenta: "#603463",
+        cyan: "#194b52",
+        white: "#484441"
+    ),
+)

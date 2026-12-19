@@ -910,6 +910,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/crt-amber.png)
 
+### Crufty
+
+![Screenshot](/screenshots/crufty.png)
+
 ### Crypt Keeper
 
 ![Screenshot](/screenshots/crypt-keeper.png)
@@ -1202,6 +1206,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/eight-hundred.png)
 
+### Electric Mayhem
+
+![Screenshot](/screenshots/electric-mayhem.png)
+
 ### Electric Voodoo
 
 ![Screenshot](/screenshots/electric-voodoo.png)
@@ -1381,6 +1389,10 @@ The screenshots are categorized.
 ### Framer
 
 ![Screenshot](/screenshots/framer.png)
+
+### Freak Show
+
+![Screenshot](/screenshots/freak-show.png)
 
 ### Front End Delight
 
@@ -2374,6 +2386,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/mulberry-room.png)
 
+### Mulberry Static
+
+![Screenshot](/screenshots/mulberry-static.png)
+
 ### N0Tch2K
 
 ![Screenshot](/screenshots/n0tch2k.png)
@@ -2937,6 +2953,10 @@ The screenshots are categorized.
 ### RadicalReborn
 
 ![Screenshot](/screenshots/radicalreborn.png)
+
+### Rain on Zinc
+
+![Screenshot](/screenshots/rain-on-zinc.png)
 
 ### Rainbows and Unicorns Arcade
 
@@ -3986,6 +4006,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/zenwritten-dark.png)
 
+### Zoomie
+
+![Screenshot](/screenshots/zoomie.png)
+
 ### Złotnica Aksamit (Dark)
 
 ![Screenshot](/screenshots/zlotnica-aksamit-dark.png)
@@ -4023,6 +4047,10 @@ The screenshots are categorized.
 ### 3024 Day
 
 ![Screenshot](/screenshots/3024-day.png)
+
+### Acoustic Alchemy
+
+![Screenshot](/screenshots/acoustic-alchemy.png)
 
 ### Adwaita
 
@@ -4408,6 +4436,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/glacier-mint.png)
 
+### Glacier Sorbet
+
+![Screenshot](/screenshots/glacier-sorbet.png)
+
 ### Golden Hush
 
 ![Screenshot](/screenshots/golden-hush.png)
@@ -4716,6 +4748,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/material.png)
 
+### Mauve Mirage
+
+![Screenshot](/screenshots/mauve-mirage.png)
+
 ### Maya Huipil (Light)
 
 ![Screenshot](/screenshots/maya-huipil-light.png)
@@ -4988,6 +5024,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/poimandres-white.png)
 
+### Pomelo Terrace
+
+![Screenshot](/screenshots/pomelo-terrace.png)
+
 ### Porcelain Field
 
 ![Screenshot](/screenshots/porcelain-field.png)
@@ -5184,6 +5224,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/skylark.png)
 
+### Smartphone
+
+![Screenshot](/screenshots/smartphone.png)
+
 ### Snorky
 
 ![Screenshot](/screenshots/snorky.png)
@@ -5267,6 +5311,10 @@ The screenshots are categorized.
 ### Termius Light
 
 ![Screenshot](/screenshots/termius-light.png)
+
+### Terracotta Radio
+
+![Screenshot](/screenshots/terracotta-radio.png)
 
 ### The Construct
 

@@ -1,0 +1,41 @@
+(
+    name: "Electric Mayhem",
+    foreground: "#dedcd3",
+    background: "#24174b",
+    cursor: "#f9d777",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#bcc1c2",
+
+    normal: (
+        black: "#a7aeaf",
+        red: "#ff9eaf",
+        green: "#b5e894",
+        yellow: "#f9d777",
+        blue: "#a3c7ff",
+        magenta: "#e5a7fa",
+        cyan: "#80e2d8",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#bcc1c2",
+        red: "#ffb5c2",
+        green: "#c7eeae",
+        yellow: "#fae198",
+        blue: "#b9d4ff",
+        magenta: "#ebbcfb",
+        cyan: "#9ee9e1",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#a7aeaf",
+        red: "#ff9eaf",
+        green: "#b5e894",
+        yellow: "#f9d777",
+        blue: "#a3c7ff",
+        magenta: "#e5a7fa",
+        cyan: "#80e2d8",
+        white: "#c5c9c0"
+    ),
+)

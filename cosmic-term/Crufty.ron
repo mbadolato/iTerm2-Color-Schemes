@@ -1,0 +1,41 @@
+(
+    name: "Crufty",
+    foreground: "#dedcd3",
+    background: "#35372b",
+    cursor: "#d3ba83",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#9ea1a1",
+
+    normal: (
+        black: "#151b1b",
+        red: "#ce9b85",
+        green: "#b5bd8c",
+        yellow: "#d3ba83",
+        blue: "#9db2c1",
+        magenta: "#bda4be",
+        cyan: "#8fb8ae",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#9ea1a1",
+        red: "#dab3a2",
+        green: "#c7cda8",
+        yellow: "#decba1",
+        blue: "#b5c4d0",
+        magenta: "#cdbace",
+        cyan: "#aac9c1",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#ce9b85",
+        green: "#b5bd8c",
+        yellow: "#d3ba83",
+        blue: "#9db2c1",
+        magenta: "#bda4be",
+        cyan: "#8fb8ae",
+        white: "#c5c9c0"
+    ),
+)

@@ -1,0 +1,12 @@
+# Crufty
+[colors]
+foreground = "#dedcd3"
+background = "#35372b"
+cursor_bg = "#d3ba83"
+cursor_border = "#d3ba83"
+cursor_fg = "#35372b"
+selection_bg = "#57584d"
+selection_fg = "#dedcd3"
+
+ansi = ["#151b1b","#ce9b85","#b5bd8c","#d3ba83","#9db2c1","#bda4be","#8fb8ae","#c5c9c0"]
+brights = ["#9ea1a1","#dab3a2","#c7cda8","#decba1","#b5c4d0","#cdbace","#aac9c1","#d3d6cf"]

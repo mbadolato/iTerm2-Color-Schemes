@@ -1,0 +1,41 @@
+(
+    name: "Mauve Mirage",
+    foreground: "#34383a",
+    background: "#e0cddf",
+    cursor: "#765123",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#8a354e",
+        green: "#3a5a3b",
+        yellow: "#765123",
+        blue: "#34557d",
+        magenta: "#714378",
+        cyan: "#215c63",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#69283b",
+        green: "#2c442d",
+        yellow: "#5a3e1b",
+        blue: "#28415f",
+        magenta: "#56335b",
+        cyan: "#19464b",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#8a354e",
+        green: "#3a5a3b",
+        yellow: "#765123",
+        blue: "#34557d",
+        magenta: "#714378",
+        cyan: "#215c63",
+        white: "#54504c"
+    ),
+)

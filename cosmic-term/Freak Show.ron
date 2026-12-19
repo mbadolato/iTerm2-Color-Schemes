@@ -1,0 +1,41 @@
+(
+    name: "Freak Show",
+    foreground: "#dedcd3",
+    background: "#491b3d",
+    cursor: "#f0c675",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#939696",
+
+    normal: (
+        black: "#151b1b",
+        red: "#f58b9c",
+        green: "#badd88",
+        yellow: "#f0c675",
+        blue: "#9ebff0",
+        magenta: "#dca1f1",
+        cyan: "#80d9ca",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#939696",
+        red: "#f7a7b4",
+        green: "#cbe5a5",
+        yellow: "#f4d496",
+        blue: "#b5cef4",
+        magenta: "#e4b8f4",
+        cyan: "#9ee2d7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#f58b9c",
+        green: "#badd88",
+        yellow: "#f0c675",
+        blue: "#9ebff0",
+        magenta: "#dca1f1",
+        cyan: "#80d9ca",
+        white: "#c5c9c0"
+    ),
+)

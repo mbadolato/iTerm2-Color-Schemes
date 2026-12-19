@@ -1,0 +1,41 @@
+(
+    name: "Zoomie",
+    foreground: "#dedcd3",
+    background: "#124d67",
+    cursor: "#f4d58a",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c5cbcb",
+
+    normal: (
+        black: "#b3baba",
+        red: "#ffa8a4",
+        green: "#bbe29a",
+        yellow: "#f4d58a",
+        blue: "#aed6fa",
+        magenta: "#e1b6f5",
+        cyan: "#99e1d1",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c5cbcb",
+        red: "#ffbdba",
+        green: "#cbe9b2",
+        yellow: "#f7dfa6",
+        blue: "#c1e0fb",
+        magenta: "#e8c8f7",
+        cyan: "#b1e8dc",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#b3baba",
+        red: "#ffa8a4",
+        green: "#bbe29a",
+        yellow: "#f4d58a",
+        blue: "#aed6fa",
+        magenta: "#e1b6f5",
+        cyan: "#99e1d1",
+        white: "#c5c9c0"
+    ),
+)

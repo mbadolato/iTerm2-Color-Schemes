@@ -1,0 +1,17 @@
+[meta]
+name = "Pomelo Terrace"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#f1e9b5"
+palette = [
+    "#414444", "#9a3d51", "#48613a", "#80531f",
+    "#385d85", "#7c4e80", "#25646b", "#54504c",
+    "#313434", "#752e3e", "#374a2c", "#613f18",
+    "#2b4765", "#5e3b61", "#1c4c51", "#403d3a",
+]
+cursor = "#80531f"
+cursor-text = "#f1e9b5"
+selection-background = "#385d85"
+selection-foreground = "#ffffff"

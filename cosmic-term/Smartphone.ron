@@ -1,0 +1,41 @@
+(
+    name: "Smartphone",
+    foreground: "#34383a",
+    background: "#e8ecf1",
+    cursor: "#654718",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#862c3f",
+        green: "#2e5539",
+        yellow: "#654718",
+        blue: "#294e79",
+        magenta: "#693a71",
+        cyan: "#19545c",
+        white: "#504c48"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#662130",
+        green: "#23412b",
+        yellow: "#4d3612",
+        blue: "#1f3b5c",
+        magenta: "#502c56",
+        cyan: "#134046",
+        white: "#3d3a37"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#862c3f",
+        green: "#2e5539",
+        yellow: "#654718",
+        blue: "#294e79",
+        magenta: "#693a71",
+        cyan: "#19545c",
+        white: "#504c48"
+    ),
+)

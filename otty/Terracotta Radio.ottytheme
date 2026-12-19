@@ -1,0 +1,17 @@
+[meta]
+name = "Terracotta Radio"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#dca995"
+palette = [
+    "#414444", "#75283c", "#304b32", "#603d14",
+    "#274669", "#603463", "#194b52", "#484441",
+    "#313434", "#591e2e", "#243926", "#492e0f",
+    "#1e3550", "#49284b", "#13393e", "#373431",
+]
+cursor = "#603d14"
+cursor-text = "#dca995"
+selection-background = "#274669"
+selection-foreground = "#ffffff"

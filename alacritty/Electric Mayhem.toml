@@ -1,0 +1,33 @@
+# Colors (Electric Mayhem)
+
+[colors.bright]
+black = '#bcc1c2'
+blue = '#b9d4ff'
+cyan = '#9ee9e1'
+green = '#c7eeae'
+magenta = '#ebbcfb'
+red = '#ffb5c2'
+white = '#d3d6cf'
+yellow = '#fae198'
+
+[colors.cursor]
+cursor = '#f9d777'
+text = '#24174b'
+
+[colors.normal]
+black = '#a7aeaf'
+blue = '#a3c7ff'
+cyan = '#80e2d8'
+green = '#b5e894'
+magenta = '#e5a7fa'
+red = '#ff9eaf'
+white = '#c5c9c0'
+yellow = '#f9d777'
+
+[colors.primary]
+background = '#24174b'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#493e66'
+text = '#dedcd3'

@@ -1,0 +1,33 @@
+# Colors (Smartphone)
+
+[colors.bright]
+black = '#313434'
+blue = '#1f3b5c'
+cyan = '#134046'
+green = '#23412b'
+magenta = '#502c56'
+red = '#662130'
+white = '#3d3a37'
+yellow = '#4d3612'
+
+[colors.cursor]
+cursor = '#654718'
+text = '#e8ecf1'
+
+[colors.normal]
+black = '#414444'
+blue = '#294e79'
+cyan = '#19545c'
+green = '#2e5539'
+magenta = '#693a71'
+red = '#862c3f'
+white = '#504c48'
+yellow = '#654718'
+
+[colors.primary]
+background = '#e8ecf1'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#294e79'
+text = '#ffffff'

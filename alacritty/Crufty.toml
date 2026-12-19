@@ -1,0 +1,33 @@
+# Colors (Crufty)
+
+[colors.bright]
+black = '#9ea1a1'
+blue = '#b5c4d0'
+cyan = '#aac9c1'
+green = '#c7cda8'
+magenta = '#cdbace'
+red = '#dab3a2'
+white = '#d3d6cf'
+yellow = '#decba1'
+
+[colors.cursor]
+cursor = '#d3ba83'
+text = '#35372b'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#9db2c1'
+cyan = '#8fb8ae'
+green = '#b5bd8c'
+magenta = '#bda4be'
+red = '#ce9b85'
+white = '#c5c9c0'
+yellow = '#d3ba83'
+
+[colors.primary]
+background = '#35372b'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#57584d'
+text = '#dedcd3'

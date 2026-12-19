@@ -1,0 +1,33 @@
+# Colors (Rain on Zinc)
+
+[colors.bright]
+black = '#c5cacb'
+blue = '#cadef3'
+cyan = '#c3e6e0'
+green = '#d1e2c6'
+magenta = '#e6d4f0'
+red = '#eec3bf'
+white = '#d3d6cf'
+yellow = '#f1dfba'
+
+[colors.cursor]
+cursor = '#edd5a4'
+text = '#344651'
+
+[colors.normal]
+black = '#b3b9ba'
+blue = '#b9d3ef'
+cyan = '#b0ded6'
+green = '#c2d9b4'
+magenta = '#dec6eb'
+red = '#e8b0ab'
+white = '#c5c9c0'
+yellow = '#edd5a4'
+
+[colors.primary]
+background = '#344651'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#56646b'
+text = '#dedcd3'

@@ -1,0 +1,33 @@
+# Colors (Terracotta Radio)
+
+[colors.bright]
+black = '#313434'
+blue = '#1e3550'
+cyan = '#13393e'
+green = '#243926'
+magenta = '#49284b'
+red = '#591e2e'
+white = '#373431'
+yellow = '#492e0f'
+
+[colors.cursor]
+cursor = '#603d14'
+text = '#dca995'
+
+[colors.normal]
+black = '#414444'
+blue = '#274669'
+cyan = '#194b52'
+green = '#304b32'
+magenta = '#603463'
+red = '#75283c'
+white = '#484441'
+yellow = '#603d14'
+
+[colors.primary]
+background = '#dca995'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#274669'
+text = '#ffffff'

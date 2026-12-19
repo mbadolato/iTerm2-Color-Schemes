@@ -1,0 +1,17 @@
+[meta]
+name = "Electric Mayhem"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#24174b"
+palette = [
+    "#a7aeaf", "#ff9eaf", "#b5e894", "#f9d777",
+    "#a3c7ff", "#e5a7fa", "#80e2d8", "#c5c9c0",
+    "#bcc1c2", "#ffb5c2", "#c7eeae", "#fae198",
+    "#b9d4ff", "#ebbcfb", "#9ee9e1", "#d3d6cf",
+]
+cursor = "#f9d777"
+cursor-text = "#24174b"
+selection-background = "#493e66"
+selection-foreground = "#dedcd3"

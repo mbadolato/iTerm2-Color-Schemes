@@ -1,0 +1,17 @@
+[meta]
+name = "Crufty"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#35372b"
+palette = [
+    "#151b1b", "#ce9b85", "#b5bd8c", "#d3ba83",
+    "#9db2c1", "#bda4be", "#8fb8ae", "#c5c9c0",
+    "#9ea1a1", "#dab3a2", "#c7cda8", "#decba1",
+    "#b5c4d0", "#cdbace", "#aac9c1", "#d3d6cf",
+]
+cursor = "#d3ba83"
+cursor-text = "#35372b"
+selection-background = "#57584d"
+selection-foreground = "#dedcd3"
