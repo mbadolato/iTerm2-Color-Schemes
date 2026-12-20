@@ -1,0 +1,41 @@
+(
+    name: "Knafeh",
+    foreground: "#efe7d5",
+    background: "#262523",
+    cursor: "#ffd27c",
+    bright_foreground: "#efe7d5",
+    dim_foreground: "#c7c0b1",
+
+    normal: (
+        black: "#958d80",
+        red: "#ffa992",
+        green: "#bbdc99",
+        yellow: "#ffd27c",
+        blue: "#adbeff",
+        magenta: "#ccb6d6",
+        cyan: "#8bdff0",
+        white: "#efe7d5"
+    ),
+
+    bright: (
+        black: "#c7c0b1",
+        red: "#ffbfa8",
+        green: "#d1f2af",
+        yellow: "#ffe892",
+        blue: "#c3d4ff",
+        magenta: "#e2ccec",
+        cyan: "#a1f5ff",
+        white: "#fffdeb"
+    ),
+
+    dim: (
+        black: "#958d80",
+        red: "#ffa992",
+        green: "#bbdc99",
+        yellow: "#ffd27c",
+        blue: "#adbeff",
+        magenta: "#ccb6d6",
+        cyan: "#8bdff0",
+        white: "#efe7d5"
+    ),
+)

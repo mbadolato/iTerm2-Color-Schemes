@@ -1684,6 +1684,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/klein-void.png)
 
+### Knafeh
+
+![Screenshot](/screenshots/knafeh.png)
+
 ### Kolorit
 
 ![Screenshot](/screenshots/kolorit.png)
@@ -2311,6 +2315,10 @@ The screenshots are categorized.
 ### Northstar
 
 ![Screenshot](/screenshots/northstar.png)
+
+### NOTT Nótt
+
+![Screenshot](/screenshots/nott-nott.png)
 
 ### November Night
 
@@ -4633,6 +4641,10 @@ The screenshots are categorized.
 ### North Woods
 
 ![Screenshot](/screenshots/north-woods.png)
+
+### NOTT Dagr
+
+![Screenshot](/screenshots/nott-dagr.png)
 
 ### Novel
 

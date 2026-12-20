@@ -1,0 +1,33 @@
+# Colors (NOTT Dagr)
+
+[colors.bright]
+black = '#5b697b'
+blue = '#2450bd'
+cyan = '#0a6a80'
+green = '#09684b'
+magenta = '#a20a41'
+red = '#b73509'
+white = '#000000'
+yellow = '#795c08'
+
+[colors.cursor]
+cursor = '#f43f5e'
+text = '#ffffff'
+
+[colors.normal]
+black = '#dfdfe3'
+blue = '#3764cd'
+cyan = '#137c96'
+green = '#0d7c59'
+magenta = '#bc1f4f'
+red = '#d33e0d'
+white = '#17171b'
+yellow = '#8e6c0b'
+
+[colors.primary]
+background = '#ffffff'
+foreground = '#17171b'
+
+[colors.selection]
+background = '#e0dbfc'
+text = '#17171b'

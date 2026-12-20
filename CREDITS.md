@@ -298,6 +298,8 @@ The Karazuri Umi, Karazuri Yoru, and Karazuri Kami themes were created by [Rishi
 
 The Kanso Ink, Kanso Mist, Kanso Zen, and Kanso Pearl themes were created by [webhooked](https://github.com/webhooked) and added by [Antonio Camargo](https://github.com/apcamargo).
 
+The [Knafeh](https://github.com/far-ouq/knafeh) theme was created by the Knafeh contributors.
+
 The Kolorit theme was created by [thomaspaulmann](https://github.com/thomaspaulmann)
 
 The [Kurokula](https://github.com/Indyandie/kurokula-obsidian-theme) theme was created by [some fella](https://github.com/indyandie)
@@ -389,6 +391,8 @@ Nord theme was created by [Arctic Ice Studio](https://www.nordtheme.com/) and ad
 Nord-light was created by [Arctic Ice Studio](https://www.nordtheme.com/) and added by [brorbw](https://github.com/brorbw/nord-light-iterm2)
 
 The Nord-wave theme was added by [Antonio Camargo](https://github.com/apcamargo). This theme was converted from the theme created by [dimitrisnl](https://github.com/dimitrisnl/nord-wave) using the [ditto](https://github.com/campvanilla/ditto) tool.
+
+The NOTT Nótt and NOTT Dagr themes were created by [NOTT](https://github.com/nott-theme/iterm2)
 
 The NvimDark and NvimLight themes were added by [slavamak](https://github.com/slavamak)
 
