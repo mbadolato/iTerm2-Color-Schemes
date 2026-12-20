@@ -298,6 +298,8 @@ The Karazuri Umi, Karazuri Yoru, and Karazuri Kami themes were created by [Rishi
 
 The Kanso Ink, Kanso Mist, Kanso Zen, and Kanso Pearl themes were created by [webhooked](https://github.com/webhooked) and added by [Antonio Camargo](https://github.com/apcamargo).
 
+The [Knafeh](https://github.com/far-ouq/knafeh) theme was created by the Knafeh contributors.
+
 The Kolorit theme was created by [thomaspaulmann](https://github.com/thomaspaulmann)
 
 The [Kurokula](https://github.com/Indyandie/kurokula-obsidian-theme) theme was created by [some fella](https://github.com/indyandie)
