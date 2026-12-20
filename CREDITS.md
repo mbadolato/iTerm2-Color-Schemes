@@ -1534,6 +1534,8 @@ The Velvet Undertow theme was created by Mark Badolato.
 
 The Wisteria Waltz theme was created by Mark Badolato.
 
+The Knurl themes were created by [Knurl](https://github.com/knurl-theme).
+
 The Basileous Dark and Basileous Light themes were created by [Vasil Vasilev](https://github.com/afterdamage) ([basileous.com](https://basileous.com)).
 
 The Acoustic Alchemy theme was created by Mark Badolato.
