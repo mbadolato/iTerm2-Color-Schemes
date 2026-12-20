@@ -1,0 +1,33 @@
+# Colors (Knurl Malachite Dark)
+
+[colors.bright]
+black = '#8e8e94'
+blue = '#6eacff'
+cyan = '#37b9c6'
+green = '#64bd65'
+magenta = '#f583c7'
+red = '#ff5c59'
+white = '#ffffff'
+yellow = '#cca539'
+
+[colors.cursor]
+cursor = '#64bd65'
+text = '#161617'
+
+[colors.normal]
+black = '#525256'
+blue = '#6eacff'
+cyan = '#37b9c6'
+green = '#64bd65'
+magenta = '#f583c7'
+red = '#ff5c59'
+white = '#d3d3d9'
+yellow = '#cca539'
+
+[colors.primary]
+background = '#161617'
+foreground = '#d3d3d9'
+
+[colors.selection]
+background = '#123f14'
+text = '#d3d3d9'

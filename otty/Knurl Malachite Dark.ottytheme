@@ -1,0 +1,18 @@
+[meta]
+name = "Knurl Malachite Dark"
+mode = "dark"
+author = "Knurl (https://github.com/knurl-theme)"
+
+[terminal]
+foreground = "#d3d3d9"
+background = "#161617"
+palette = [
+    "#525256", "#ff5c59", "#64bd65", "#cca539",
+    "#6eacff", "#f583c7", "#37b9c6", "#d3d3d9",
+    "#8e8e94", "#ff5c59", "#64bd65", "#cca539",
+    "#6eacff", "#f583c7", "#37b9c6", "#ffffff",
+]
+cursor = "#64bd65"
+cursor-text = "#161617"
+selection-background = "#123f14"
+selection-foreground = "#d3d3d9"

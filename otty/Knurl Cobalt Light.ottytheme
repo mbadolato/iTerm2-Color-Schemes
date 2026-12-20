@@ -1,0 +1,18 @@
+[meta]
+name = "Knurl Cobalt Light"
+mode = "light"
+author = "Knurl (https://github.com/knurl-theme)"
+
+[terminal]
+foreground = "#323235"
+background = "#ffffff"
+palette = [
+    "#1d1d1f", "#cd1526", "#15761f", "#8c6c00",
+    "#0063c9", "#b5488c", "#007d87", "#636368",
+    "#6e6e73", "#cd1526", "#15761f", "#8c6c00",
+    "#0063c9", "#b5488c", "#007d87", "#747479",
+]
+cursor = "#0063c9"
+cursor-text = "#ffffff"
+selection-background = "#d7e8ff"
+selection-foreground = "#323235"

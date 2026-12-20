@@ -1,0 +1,41 @@
+(
+    name: "Knurl Malachite Dark",
+    foreground: "#d3d3d9",
+    background: "#161617",
+    cursor: "#64bd65",
+    bright_foreground: "#d3d3d9",
+    dim_foreground: "#8e8e94",
+
+    normal: (
+        black: "#525256",
+        red: "#ff5c59",
+        green: "#64bd65",
+        yellow: "#cca539",
+        blue: "#6eacff",
+        magenta: "#f583c7",
+        cyan: "#37b9c6",
+        white: "#d3d3d9"
+    ),
+
+    bright: (
+        black: "#8e8e94",
+        red: "#ff5c59",
+        green: "#64bd65",
+        yellow: "#cca539",
+        blue: "#6eacff",
+        magenta: "#f583c7",
+        cyan: "#37b9c6",
+        white: "#ffffff"
+    ),
+
+    dim: (
+        black: "#525256",
+        red: "#ff5c59",
+        green: "#64bd65",
+        yellow: "#cca539",
+        blue: "#6eacff",
+        magenta: "#f583c7",
+        cyan: "#37b9c6",
+        white: "#d3d3d9"
+    ),
+)

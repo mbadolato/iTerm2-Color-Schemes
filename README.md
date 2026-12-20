@@ -1926,6 +1926,22 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/knafeh.png)
 
+### Knurl Cobalt Dark
+
+![Screenshot](/screenshots/knurl-cobalt-dark.png)
+
+### Knurl Copper Dark
+
+![Screenshot](/screenshots/knurl-copper-dark.png)
+
+### Knurl Garnet Dark
+
+![Screenshot](/screenshots/knurl-garnet-dark.png)
+
+### Knurl Malachite Dark
+
+![Screenshot](/screenshots/knurl-malachite-dark.png)
+
 ### Kolorit
 
 ![Screenshot](/screenshots/kolorit.png)
@@ -4623,6 +4639,22 @@ The screenshots are categorized.
 ### Kerala Kasavu (Light)
 
 ![Screenshot](/screenshots/kerala-kasavu-light.png)
+
+### Knurl Cobalt Light
+
+![Screenshot](/screenshots/knurl-cobalt-light.png)
+
+### Knurl Copper Light
+
+![Screenshot](/screenshots/knurl-copper-light.png)
+
+### Knurl Garnet Light
+
+![Screenshot](/screenshots/knurl-garnet-light.png)
+
+### Knurl Malachite Light
+
+![Screenshot](/screenshots/knurl-malachite-light.png)
 
 ### Kuumba Canvas
 
