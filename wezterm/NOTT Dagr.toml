@@ -1,0 +1,12 @@
+# NOTT Dagr
+[colors]
+foreground = "#17171b"
+background = "#ffffff"
+cursor_bg = "#f43f5e"
+cursor_border = "#f43f5e"
+cursor_fg = "#ffffff"
+selection_bg = "#e0dbfc"
+selection_fg = "#17171b"
+
+ansi = ["#dfdfe3","#d33e0d","#0d7c59","#8e6c0b","#3764cd","#bc1f4f","#137c96","#17171b"]
+brights = ["#5b697b","#b73509","#09684b","#795c08","#2450bd","#a20a41","#0a6a80","#000000"]

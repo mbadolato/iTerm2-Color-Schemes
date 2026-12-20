@@ -1,0 +1,33 @@
+# Colors (Knafeh)
+
+[colors.bright]
+black = '#c7c0b1'
+blue = '#c3d4ff'
+cyan = '#a1f5ff'
+green = '#d1f2af'
+magenta = '#e2ccec'
+red = '#ffbfa8'
+white = '#fffdeb'
+yellow = '#ffe892'
+
+[colors.cursor]
+cursor = '#ffd27c'
+text = '#262523'
+
+[colors.normal]
+black = '#958d80'
+blue = '#adbeff'
+cyan = '#8bdff0'
+green = '#bbdc99'
+magenta = '#ccb6d6'
+red = '#ffa992'
+white = '#efe7d5'
+yellow = '#ffd27c'
+
+[colors.primary]
+background = '#262523'
+foreground = '#efe7d5'
+
+[colors.selection]
+background = '#5c4a31'
+text = '#efe7d5'

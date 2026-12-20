@@ -1,0 +1,33 @@
+# Colors (NOTT Nótt)
+
+[colors.bright]
+black = '#828fa1'
+blue = '#b6d3fe'
+cyan = '#7dfefe'
+green = '#7df9bc'
+magenta = '#fda5ba'
+red = '#fd9c7e'
+white = '#ffffff'
+yellow = '#feeba7'
+
+[colors.cursor]
+cursor = '#f43f5e'
+text = '#151517'
+
+[colors.normal]
+black = '#2b2b2f'
+blue = '#99c1fd'
+cyan = '#61eded'
+green = '#71e5ac'
+magenta = '#fd86a6'
+red = '#fd7d55'
+white = '#ececf0'
+yellow = '#f6d768'
+
+[colors.primary]
+background = '#151517'
+foreground = '#ececf0'
+
+[colors.selection]
+background = '#37324e'
+text = '#ececf0'

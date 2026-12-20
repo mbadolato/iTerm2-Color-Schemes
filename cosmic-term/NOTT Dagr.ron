@@ -1,0 +1,41 @@
+(
+    name: "NOTT Dagr",
+    foreground: "#17171b",
+    background: "#ffffff",
+    cursor: "#f43f5e",
+    bright_foreground: "#17171b",
+    dim_foreground: "#5b697b",
+
+    normal: (
+        black: "#dfdfe3",
+        red: "#d33e0d",
+        green: "#0d7c59",
+        yellow: "#8e6c0b",
+        blue: "#3764cd",
+        magenta: "#bc1f4f",
+        cyan: "#137c96",
+        white: "#17171b"
+    ),
+
+    bright: (
+        black: "#5b697b",
+        red: "#b73509",
+        green: "#09684b",
+        yellow: "#795c08",
+        blue: "#2450bd",
+        magenta: "#a20a41",
+        cyan: "#0a6a80",
+        white: "#000000"
+    ),
+
+    dim: (
+        black: "#dfdfe3",
+        red: "#d33e0d",
+        green: "#0d7c59",
+        yellow: "#8e6c0b",
+        blue: "#3764cd",
+        magenta: "#bc1f4f",
+        cyan: "#137c96",
+        white: "#17171b"
+    ),
+)
