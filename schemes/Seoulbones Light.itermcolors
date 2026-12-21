@@ -223,6 +223,19 @@
 		<key>Red Component</key>
 		<real>0.8863</real>
 	</dict>
+	<key>Badge Color</key>
+	<dict>
+		<key>Alpha Component</key>
+		<real>1</real>
+		<key>Blue Component</key>
+		<real>0.3843</real>
+		<key>Color Space</key>
+		<string>sRGB</string>
+		<key>Green Component</key>
+		<real>0.5216</real>
+		<key>Red Component</key>
+		<real>0.3843</real>
+	</dict>
 	<key>Bold Color</key>
 	<dict>
 		<key>Alpha Component</key>
@@ -288,6 +301,19 @@
 		<key>Red Component</key>
 		<real>0.3333</real>
 	</dict>
+	<key>Link Color</key>
+	<dict>
+		<key>Alpha Component</key>
+		<real>1</real>
+		<key>Blue Component</key>
+		<real>0.5373</real>
+		<key>Color Space</key>
+		<string>sRGB</string>
+		<key>Green Component</key>
+		<real>0.4353</real>
+		<key>Red Component</key>
+		<real>0.0</real>
+	</dict>
 	<key>Selected Text Color</key>
 	<dict>
 		<key>Alpha Component</key>
@@ -313,6 +339,19 @@
 		<real>0.8</real>
 		<key>Red Component</key>
 		<real>0.8</real>
+	</dict>
+	<key>Tab Color</key>
+	<dict>
+		<key>Alpha Component</key>
+		<real>1</real>
+		<key>Blue Component</key>
+		<real>0.8863</real>
+		<key>Color Space</key>
+		<string>sRGB</string>
+		<key>Green Component</key>
+		<real>0.8863</real>
+		<key>Red Component</key>
+		<real>0.8863</real>
 	</dict>
 </dict>
 </plist>
