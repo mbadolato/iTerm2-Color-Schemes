@@ -49,7 +49,7 @@ if [ -n "$ITERM_SESSION_ID" ]; then
   # iTerm2 proprietary escape codes
   put_template_custom Pg "ebefc0"
   put_template_custom Ph "0e101a"
-  put_template_custom Pi "2b2f46"
+  put_template_custom Pi "ebefc0"
   put_template_custom Pj "37382d"
   put_template_custom Pk "ebefc0"
   put_template_custom Pl "edf2c2"
