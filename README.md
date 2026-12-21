@@ -2574,6 +2574,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/nott-nott.png)
 
+### NOTT Rökkr
+
+![Screenshot](/screenshots/nott-rokkr.png)
+
 ### November Night
 
 ![Screenshot](/screenshots/november-night.png)

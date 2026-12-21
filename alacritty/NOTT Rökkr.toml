@@ -1,0 +1,33 @@
+# Colors (NOTT Rökkr)
+
+[colors.bright]
+black = '#8f9cae'
+blue = '#b6d3fe'
+cyan = '#7dfefe'
+green = '#7df9bc'
+magenta = '#fda5ba'
+red = '#fd9c7e'
+white = '#ffffff'
+yellow = '#feeba7'
+
+[colors.cursor]
+cursor = '#f43f5e'
+text = '#242424'
+
+[colors.normal]
+black = '#363636'
+blue = '#99c1fd'
+cyan = '#61eded'
+green = '#71e5ac'
+magenta = '#fd86a6'
+red = '#fd7d55'
+white = '#eeeeee'
+yellow = '#f6d768'
+
+[colors.primary]
+background = '#242424'
+foreground = '#eeeeee'
+
+[colors.selection]
+background = '#423c5d'
+text = '#eeeeee'

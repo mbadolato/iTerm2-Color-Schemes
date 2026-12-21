@@ -1,0 +1,41 @@
+(
+    name: "NOTT Rökkr",
+    foreground: "#eeeeee",
+    background: "#242424",
+    cursor: "#f43f5e",
+    bright_foreground: "#eeeeee",
+    dim_foreground: "#8f9cae",
+
+    normal: (
+        black: "#363636",
+        red: "#fd7d55",
+        green: "#71e5ac",
+        yellow: "#f6d768",
+        blue: "#99c1fd",
+        magenta: "#fd86a6",
+        cyan: "#61eded",
+        white: "#eeeeee"
+    ),
+
+    bright: (
+        black: "#8f9cae",
+        red: "#fd9c7e",
+        green: "#7df9bc",
+        yellow: "#feeba7",
+        blue: "#b6d3fe",
+        magenta: "#fda5ba",
+        cyan: "#7dfefe",
+        white: "#ffffff"
+    ),
+
+    dim: (
+        black: "#363636",
+        red: "#fd7d55",
+        green: "#71e5ac",
+        yellow: "#f6d768",
+        blue: "#99c1fd",
+        magenta: "#fd86a6",
+        cyan: "#61eded",
+        white: "#eeeeee"
+    ),
+)
