@@ -2658,6 +2658,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/one-dark-two.png)
 
+### OneDark-Pro
+
+![Screenshot](/screenshots/onedark-pro.png)
+
 ### One Double Dark
 
 ![Screenshot](/screenshots/one-double-dark.png)
