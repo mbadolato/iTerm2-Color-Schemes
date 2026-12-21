@@ -2662,10 +2662,6 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/one-dark-two.png)
 
-### OneDark-Pro
-
-![Screenshot](/screenshots/onedark-pro.png)
-
 ### One Double Dark
 
 ![Screenshot](/screenshots/one-double-dark.png)
@@ -2673,6 +2669,10 @@ The screenshots are categorized.
 ### One Half Dark
 
 ![Screenshot](/screenshots/one-half-dark.png)
+
+### OneDark-Pro
+
+![Screenshot](/screenshots/onedark-pro.png)
 
 ### Onenord
 

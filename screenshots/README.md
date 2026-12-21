@@ -2432,6 +2432,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/one-half-dark.png)
 
+### OneDark-Pro
+
+![Screenshot](/screenshots/onedark-pro.png)
+
 ### Onenord
 
 ![Screenshot](/screenshots/onenord.png)
