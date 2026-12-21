@@ -1,0 +1,18 @@
+[meta]
+name = "Knurl Brass Dark"
+mode = "dark"
+author = "Knurl (https://github.com/knurl-theme)"
+
+[terminal]
+foreground = "#d4d4d4"
+background = "#202020"
+palette = [
+    "#5b5b5b", "#ff5c59", "#64bd65", "#cca539",
+    "#6eacff", "#d5a901", "#37b9c6", "#d4d4d4",
+    "#8f8f8f", "#ff5c59", "#64bd65", "#cca539",
+    "#6eacff", "#d5a901", "#37b9c6", "#ffffff",
+]
+cursor = "#fd823d"
+cursor-text = "#202020"
+selection-background = "#413319"
+selection-foreground = "#d4d4d4"

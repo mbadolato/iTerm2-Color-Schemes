@@ -1,0 +1,18 @@
+[meta]
+name = "Knurl Poster Dark"
+mode = "dark"
+author = "Knurl (https://github.com/knurl-theme)"
+
+[terminal]
+foreground = "#d4d4d4"
+background = "#202020"
+palette = [
+    "#5b5b5b", "#ff5c59", "#64bd65", "#cca539",
+    "#6eacff", "#ff8f79", "#37b9c6", "#d4d4d4",
+    "#8f8f8f", "#ff5c59", "#64bd65", "#cca539",
+    "#6eacff", "#ff8f79", "#37b9c6", "#ffffff",
+]
+cursor = "#fb803b"
+cursor-text = "#202020"
+selection-background = "#492e23"
+selection-foreground = "#d4d4d4"

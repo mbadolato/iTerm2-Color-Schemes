@@ -1,0 +1,41 @@
+(
+    name: "Knurl Brass Light",
+    foreground: "#3d3d3d",
+    background: "#ffffff",
+    cursor: "#ca5801",
+    bright_foreground: "#3d3d3d",
+    dim_foreground: "#6f6f6f",
+
+    normal: (
+        black: "#272727",
+        red: "#cd1526",
+        green: "#15761f",
+        yellow: "#8c6c00",
+        blue: "#0063c9",
+        magenta: "#825901",
+        cyan: "#007d87",
+        white: "#636363"
+    ),
+
+    bright: (
+        black: "#6f6f6f",
+        red: "#cd1526",
+        green: "#15761f",
+        yellow: "#8c6c00",
+        blue: "#0063c9",
+        magenta: "#825901",
+        cyan: "#007d87",
+        white: "#747474"
+    ),
+
+    dim: (
+        black: "#272727",
+        red: "#cd1526",
+        green: "#15761f",
+        yellow: "#8c6c00",
+        blue: "#0063c9",
+        magenta: "#825901",
+        cyan: "#007d87",
+        white: "#636363"
+    ),
+)

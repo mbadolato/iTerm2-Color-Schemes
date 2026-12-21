@@ -1,0 +1,41 @@
+(
+    name: "Knurl Patina Dark",
+    foreground: "#d4d4d4",
+    background: "#202020",
+    cursor: "#fe833e",
+    bright_foreground: "#d4d4d4",
+    dim_foreground: "#8f8f8f",
+
+    normal: (
+        black: "#5b5b5b",
+        red: "#ff5c59",
+        green: "#64bd65",
+        yellow: "#cca539",
+        blue: "#6eacff",
+        magenta: "#5cc678",
+        cyan: "#37b9c6",
+        white: "#d4d4d4"
+    ),
+
+    bright: (
+        black: "#8f8f8f",
+        red: "#ff5c59",
+        green: "#64bd65",
+        yellow: "#cca539",
+        blue: "#6eacff",
+        magenta: "#5cc678",
+        cyan: "#37b9c6",
+        white: "#ffffff"
+    ),
+
+    dim: (
+        black: "#5b5b5b",
+        red: "#ff5c59",
+        green: "#64bd65",
+        yellow: "#cca539",
+        blue: "#6eacff",
+        magenta: "#5cc678",
+        cyan: "#37b9c6",
+        white: "#d4d4d4"
+    ),
+)
