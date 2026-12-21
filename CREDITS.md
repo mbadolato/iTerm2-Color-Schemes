@@ -408,6 +408,8 @@ The One Dark Classic themes (One Dark Classic - Dark, Darker, Cool, Deep, Warm a
 
 The One Dark Two theme was created by [beatreichenbach](https://github.com/beatreichenbach/one-dark-two), based on Atom's One Dark with brighter text.
 
+The OneDark-Pro theme was created by [VictorPL](https://github.com/VictorPLopes), based on [Binaryify's OneDark-Pro theme for Visual Studio Code](https://github.com/Binaryify/OneDark-Pro).
+
 The One Double Dark and One Double Light themes were created by [pamburus](https://github.com/pamburus/one-double), based on One Half and Atom's One, with a visibility fix for the bright black color in the dark variant and altered bright colors in both variants.
 
 The One Half themes were created by [sonph](https://github.com/sonph), based on Atom's One with some tweakings.
