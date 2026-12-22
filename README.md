@@ -40,8 +40,6 @@ There are 3 ways to install an iTerm theme:
 
 - Direct way via keyboard shortcut:
 
-
-
   - Launch iTerm 2. Get the latest version at <a href="http://www.iterm2.com">iterm2.com</a>
   - Type CMD+i (⌘+i)
   - Navigate to **Colors** tab
@@ -165,6 +163,7 @@ Quote names with spaces in shell commands: `python3 tools/gen.py -s "Your Theme 
 
    - `license` is an [SPDX identifier](https://spdx.org/licenses/) or an SPDX expression of them, such as `MIT OR Apache-2.0`. Use `unknown` if there is no licence and `nonfree` if the licence does not allow redistribution.
    - `source` links to where the theme or its licence comes from (use `''` if there is none). An optional `note` can explain anything unusual.
+
 2. Check the file with `python3 tools/check_licenses.py`. A pull request that adds a theme without an entry fails this check.
 
 Scripts that add, rename or remove themes (such as the daily sync) can keep `licenses.yml` in step with `tools/set_license.py`, which leaves every other entry untouched and keeps the alphabetical order:
@@ -249,6 +248,14 @@ The screenshots are categorized.
 ### 0x96f
 
 ![Screenshot](/screenshots/0x96f.png)
+
+### 0x96f Lighter
+
+![Screenshot](/screenshots/0x96f-lighter.png)
+
+### 0x96f Darker
+
+![Screenshot](/screenshots/0x96f-darker.png)
 
 ### 12-bit Rainbow
 
