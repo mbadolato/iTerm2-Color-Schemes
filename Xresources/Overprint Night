@@ -1,0 +1,43 @@
+!
+! Overprint Night
+!
+*.foreground:  #f4f0f5
+*.background:  #100d16
+*.cursorColor: #d3a4ff
+!
+! Black
+*.color0:      #5c5467
+*.color8:      #897e94
+!
+! Red
+*.color1:      #ffa4b2
+*.color9:      #fcb9c5
+!
+! Green
+*.color2:      #9ece6a
+*.color10:     #b6d891
+!
+! Yellow
+*.color3:      #e0af68
+*.color11:     #e6c18f
+!
+! Blue
+*.color4:      #7aa2f7
+*.color12:     #9cb8f6
+!
+! Magenta
+*.color5:      #bb9af7
+*.color13:     #dfbbfb
+!
+! Cyan
+*.color6:      #85cdc7
+*.color14:     #a4d7d4
+!
+! White
+*.color7:      #dfdae3
+*.color15:     #f4f0f5
+!
+! Bold, Italic, Underline
+*.colorBD:     #f4f0f5
+!*.colorIT:
+!*.colorUL:

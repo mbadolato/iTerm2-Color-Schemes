@@ -1,0 +1,41 @@
+(
+    name: "Overprint Night",
+    foreground: "#f4f0f5",
+    background: "#100d16",
+    cursor: "#d3a4ff",
+    bright_foreground: "#f4f0f5",
+    dim_foreground: "#897e94",
+
+    normal: (
+        black: "#5c5467",
+        red: "#ffa4b2",
+        green: "#9ece6a",
+        yellow: "#e0af68",
+        blue: "#7aa2f7",
+        magenta: "#bb9af7",
+        cyan: "#85cdc7",
+        white: "#dfdae3"
+    ),
+
+    bright: (
+        black: "#897e94",
+        red: "#fcb9c5",
+        green: "#b6d891",
+        yellow: "#e6c18f",
+        blue: "#9cb8f6",
+        magenta: "#dfbbfb",
+        cyan: "#a4d7d4",
+        white: "#f4f0f5"
+    ),
+
+    dim: (
+        black: "#5c5467",
+        red: "#ffa4b2",
+        green: "#9ece6a",
+        yellow: "#e0af68",
+        blue: "#7aa2f7",
+        magenta: "#bb9af7",
+        cyan: "#85cdc7",
+        white: "#dfdae3"
+    ),
+)

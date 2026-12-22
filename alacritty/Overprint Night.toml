@@ -1,0 +1,33 @@
+# Colors (Overprint Night)
+
+[colors.bright]
+black = '#897e94'
+blue = '#9cb8f6'
+cyan = '#a4d7d4'
+green = '#b6d891'
+magenta = '#dfbbfb'
+red = '#fcb9c5'
+white = '#f4f0f5'
+yellow = '#e6c18f'
+
+[colors.cursor]
+cursor = '#d3a4ff'
+text = '#1a0c26'
+
+[colors.normal]
+black = '#5c5467'
+blue = '#7aa2f7'
+cyan = '#85cdc7'
+green = '#9ece6a'
+magenta = '#bb9af7'
+red = '#ffa4b2'
+white = '#dfdae3'
+yellow = '#e0af68'
+
+[colors.primary]
+background = '#100d16'
+foreground = '#f4f0f5'
+
+[colors.selection]
+background = '#2c2036'
+text = '#f4f0f5'
