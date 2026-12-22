@@ -1,0 +1,33 @@
+# Colors (Knurl Patina Dark)
+
+[colors.bright]
+black = '#8f8f8f'
+blue = '#6eacff'
+cyan = '#37b9c6'
+green = '#64bd65'
+magenta = '#5cc678'
+red = '#ff5c59'
+white = '#ffffff'
+yellow = '#cca539'
+
+[colors.cursor]
+cursor = '#fe833e'
+text = '#202020'
+
+[colors.normal]
+black = '#5b5b5b'
+blue = '#6eacff'
+cyan = '#37b9c6'
+green = '#64bd65'
+magenta = '#5cc678'
+red = '#ff5c59'
+white = '#d4d4d4'
+yellow = '#cca539'
+
+[colors.primary]
+background = '#202020'
+foreground = '#d4d4d4'
+
+[colors.selection]
+background = '#223d27'
+text = '#d4d4d4'

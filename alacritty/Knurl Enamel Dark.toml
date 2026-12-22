@@ -1,0 +1,33 @@
+# Colors (Knurl Enamel Dark)
+
+[colors.bright]
+black = '#8f8f8f'
+blue = '#6eacff'
+cyan = '#37b9c6'
+green = '#64bd65'
+magenta = '#8aadfe'
+red = '#ff5c59'
+white = '#ffffff'
+yellow = '#cca539'
+
+[colors.cursor]
+cursor = '#fb803b'
+text = '#202020'
+
+[colors.normal]
+black = '#5b5b5b'
+blue = '#6eacff'
+cyan = '#37b9c6'
+green = '#64bd65'
+magenta = '#8aadfe'
+red = '#ff5c59'
+white = '#d4d4d4'
+yellow = '#cca539'
+
+[colors.primary]
+background = '#202020'
+foreground = '#d4d4d4'
+
+[colors.selection]
+background = '#28364d'
+text = '#d4d4d4'

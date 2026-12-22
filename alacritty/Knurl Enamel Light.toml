@@ -1,0 +1,33 @@
+# Colors (Knurl Enamel Light)
+
+[colors.bright]
+black = '#6f6f6f'
+blue = '#0063c9'
+cyan = '#007d87'
+green = '#15761f'
+magenta = '#294ecd'
+red = '#cd1526'
+white = '#747474'
+yellow = '#8c6c00'
+
+[colors.cursor]
+cursor = '#ce5900'
+text = '#ffffff'
+
+[colors.normal]
+black = '#272727'
+blue = '#0063c9'
+cyan = '#007d87'
+green = '#15761f'
+magenta = '#294ecd'
+red = '#cd1526'
+white = '#636363'
+yellow = '#8c6c00'
+
+[colors.primary]
+background = '#ffffff'
+foreground = '#3d3d3d'
+
+[colors.selection]
+background = '#d0ddf1'
+text = '#3d3d3d'

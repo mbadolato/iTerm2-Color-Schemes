@@ -1688,21 +1688,21 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/knafeh.png)
 
-### Knurl Cobalt Dark
+### Knurl Brass Dark
 
-![Screenshot](/screenshots/knurl-cobalt-dark.png)
+![Screenshot](/screenshots/knurl-brass-dark.png)
 
-### Knurl Copper Dark
+### Knurl Enamel Dark
 
-![Screenshot](/screenshots/knurl-copper-dark.png)
+![Screenshot](/screenshots/knurl-enamel-dark.png)
 
-### Knurl Garnet Dark
+### Knurl Patina Dark
 
-![Screenshot](/screenshots/knurl-garnet-dark.png)
+![Screenshot](/screenshots/knurl-patina-dark.png)
 
-### Knurl Malachite Dark
+### Knurl Poster Dark
 
-![Screenshot](/screenshots/knurl-malachite-dark.png)
+![Screenshot](/screenshots/knurl-poster-dark.png)
 
 ### Kolorit
 
@@ -4414,21 +4414,21 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/kerala-kasavu-light.png)
 
-### Knurl Cobalt Light
+### Knurl Brass Light
 
-![Screenshot](/screenshots/knurl-cobalt-light.png)
+![Screenshot](/screenshots/knurl-brass-light.png)
 
-### Knurl Copper Light
+### Knurl Enamel Light
 
-![Screenshot](/screenshots/knurl-copper-light.png)
+![Screenshot](/screenshots/knurl-enamel-light.png)
 
-### Knurl Garnet Light
+### Knurl Patina Light
 
-![Screenshot](/screenshots/knurl-garnet-light.png)
+![Screenshot](/screenshots/knurl-patina-light.png)
 
-### Knurl Malachite Light
+### Knurl Poster Light
 
-![Screenshot](/screenshots/knurl-malachite-light.png)
+![Screenshot](/screenshots/knurl-poster-light.png)
 
 ### Kuumba Canvas
 

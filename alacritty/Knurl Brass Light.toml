@@ -1,0 +1,33 @@
+# Colors (Knurl Brass Light)
+
+[colors.bright]
+black = '#6f6f6f'
+blue = '#0063c9'
+cyan = '#007d87'
+green = '#15761f'
+magenta = '#825901'
+red = '#cd1526'
+white = '#747474'
+yellow = '#8c6c00'
+
+[colors.cursor]
+cursor = '#ca5801'
+text = '#ffffff'
+
+[colors.normal]
+black = '#272727'
+blue = '#0063c9'
+cyan = '#007d87'
+green = '#15761f'
+magenta = '#825901'
+red = '#cd1526'
+white = '#636363'
+yellow = '#8c6c00'
+
+[colors.primary]
+background = '#ffffff'
+foreground = '#3d3d3d'
+
+[colors.selection]
+background = '#eddebf'
+text = '#3d3d3d'

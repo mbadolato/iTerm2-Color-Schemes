@@ -1,0 +1,33 @@
+# Colors (Knurl Patina Light)
+
+[colors.bright]
+black = '#6f6f6f'
+blue = '#0063c9'
+cyan = '#007d87'
+green = '#15761f'
+magenta = '#006a2e'
+red = '#cd1526'
+white = '#747474'
+yellow = '#8c6c00'
+
+[colors.cursor]
+cursor = '#cb5802'
+text = '#ffffff'
+
+[colors.normal]
+black = '#272727'
+blue = '#0063c9'
+cyan = '#007d87'
+green = '#15761f'
+magenta = '#006a2e'
+red = '#cd1526'
+white = '#636363'
+yellow = '#8c6c00'
+
+[colors.primary]
+background = '#ffffff'
+foreground = '#3d3d3d'
+
+[colors.selection]
+background = '#cde7d2'
+text = '#3d3d3d'
