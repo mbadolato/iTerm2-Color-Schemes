@@ -1,0 +1,33 @@
+# Colors (Pigment Ink)
+
+[colors.bright]
+black = '#8f887c'
+blue = '#7488bd'
+cyan = '#748d8e'
+green = '#73915f'
+magenta = '#ad7d6a'
+red = '#da6653'
+white = '#ece7da'
+yellow = '#bc8a2c'
+
+[colors.cursor]
+cursor = '#da6653'
+text = '#231a11'
+
+[colors.normal]
+black = '#3a362f'
+blue = '#7488bd'
+cyan = '#748d8e'
+green = '#73915f'
+magenta = '#ad7d6a'
+red = '#da6653'
+white = '#ece7da'
+yellow = '#bc8a2c'
+
+[colors.primary]
+background = '#231a11'
+foreground = '#ece7da'
+
+[colors.selection]
+background = '#3a362f'
+text = '#ece7da'

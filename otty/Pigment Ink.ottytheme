@@ -1,0 +1,17 @@
+[meta]
+name = "Pigment Ink"
+mode = "dark"
+
+[terminal]
+foreground = "#ece7da"
+background = "#231a11"
+palette = [
+    "#3a362f", "#da6653", "#73915f", "#bc8a2c",
+    "#7488bd", "#ad7d6a", "#748d8e", "#ece7da",
+    "#8f887c", "#da6653", "#73915f", "#bc8a2c",
+    "#7488bd", "#ad7d6a", "#748d8e", "#ece7da",
+]
+cursor = "#da6653"
+cursor-text = "#231a11"
+selection-background = "#3a362f"
+selection-foreground = "#ece7da"

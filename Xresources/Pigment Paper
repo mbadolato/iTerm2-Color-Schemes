@@ -1,0 +1,43 @@
+!
+! Pigment Paper
+!
+*.foreground:  #26221b
+*.background:  #f5f1e6
+*.cursorColor: #b93c27
+!
+! Black
+*.color0:      #26221b
+*.color8:      #6c675d
+!
+! Red
+*.color1:      #b93c27
+*.color9:      #b93c27
+!
+! Green
+*.color2:      #586f49
+*.color10:     #586f49
+!
+! Yellow
+*.color3:      #82601e
+*.color11:     #82601e
+!
+! Blue
+*.color4:      #34446e
+*.color12:     #34446e
+!
+! Magenta
+*.color5:      #5e4034
+*.color13:     #5e4034
+!
+! Cyan
+*.color6:      #465a5c
+*.color14:     #465a5c
+!
+! White
+*.color7:      #6c675d
+*.color15:     #26221b
+!
+! Bold, Italic, Underline
+*.colorBD:     #26221b
+!*.colorIT:
+*.colorUL:     #26221b

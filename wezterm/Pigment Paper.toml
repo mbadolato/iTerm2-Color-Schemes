@@ -1,0 +1,12 @@
+# Pigment Paper
+[colors]
+foreground = "#26221b"
+background = "#f5f1e6"
+cursor_bg = "#b93c27"
+cursor_border = "#b93c27"
+cursor_fg = "#f5f1e6"
+selection_bg = "#dad4c5"
+selection_fg = "#26221b"
+
+ansi = ["#26221b","#b93c27","#586f49","#82601e","#34446e","#5e4034","#465a5c","#6c675d"]
+brights = ["#6c675d","#b93c27","#586f49","#82601e","#34446e","#5e4034","#465a5c","#26221b"]

@@ -1,0 +1,41 @@
+(
+    name: "Pigment Ink",
+    foreground: "#ece7da",
+    background: "#231a11",
+    cursor: "#da6653",
+    bright_foreground: "#ece7da",
+    dim_foreground: "#8f887c",
+
+    normal: (
+        black: "#3a362f",
+        red: "#da6653",
+        green: "#73915f",
+        yellow: "#bc8a2c",
+        blue: "#7488bd",
+        magenta: "#ad7d6a",
+        cyan: "#748d8e",
+        white: "#ece7da"
+    ),
+
+    bright: (
+        black: "#8f887c",
+        red: "#da6653",
+        green: "#73915f",
+        yellow: "#bc8a2c",
+        blue: "#7488bd",
+        magenta: "#ad7d6a",
+        cyan: "#748d8e",
+        white: "#ece7da"
+    ),
+
+    dim: (
+        black: "#3a362f",
+        red: "#da6653",
+        green: "#73915f",
+        yellow: "#bc8a2c",
+        blue: "#7488bd",
+        magenta: "#ad7d6a",
+        cyan: "#748d8e",
+        white: "#ece7da"
+    ),
+)

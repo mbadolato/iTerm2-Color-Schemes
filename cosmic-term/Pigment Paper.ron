@@ -1,0 +1,41 @@
+(
+    name: "Pigment Paper",
+    foreground: "#26221b",
+    background: "#f5f1e6",
+    cursor: "#b93c27",
+    bright_foreground: "#26221b",
+    dim_foreground: "#6c675d",
+
+    normal: (
+        black: "#26221b",
+        red: "#b93c27",
+        green: "#586f49",
+        yellow: "#82601e",
+        blue: "#34446e",
+        magenta: "#5e4034",
+        cyan: "#465a5c",
+        white: "#6c675d"
+    ),
+
+    bright: (
+        black: "#6c675d",
+        red: "#b93c27",
+        green: "#586f49",
+        yellow: "#82601e",
+        blue: "#34446e",
+        magenta: "#5e4034",
+        cyan: "#465a5c",
+        white: "#26221b"
+    ),
+
+    dim: (
+        black: "#26221b",
+        red: "#b93c27",
+        green: "#586f49",
+        yellow: "#82601e",
+        blue: "#34446e",
+        magenta: "#5e4034",
+        cyan: "#465a5c",
+        white: "#6c675d"
+    ),
+)

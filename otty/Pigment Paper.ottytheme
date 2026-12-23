@@ -1,0 +1,17 @@
+[meta]
+name = "Pigment Paper"
+mode = "light"
+
+[terminal]
+foreground = "#26221b"
+background = "#f5f1e6"
+palette = [
+    "#26221b", "#b93c27", "#586f49", "#82601e",
+    "#34446e", "#5e4034", "#465a5c", "#6c675d",
+    "#6c675d", "#b93c27", "#586f49", "#82601e",
+    "#34446e", "#5e4034", "#465a5c", "#26221b",
+]
+cursor = "#b93c27"
+cursor-text = "#f5f1e6"
+selection-background = "#dad4c5"
+selection-foreground = "#26221b"

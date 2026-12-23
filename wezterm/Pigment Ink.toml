@@ -1,0 +1,12 @@
+# Pigment Ink
+[colors]
+foreground = "#ece7da"
+background = "#231a11"
+cursor_bg = "#da6653"
+cursor_border = "#da6653"
+cursor_fg = "#231a11"
+selection_bg = "#3a362f"
+selection_fg = "#ece7da"
+
+ansi = ["#3a362f","#da6653","#73915f","#bc8a2c","#7488bd","#ad7d6a","#748d8e","#ece7da"]
+brights = ["#8f887c","#da6653","#73915f","#bc8a2c","#7488bd","#ad7d6a","#748d8e","#ece7da"]

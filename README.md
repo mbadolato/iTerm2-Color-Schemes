@@ -2866,6 +2866,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/pierre-dark.png)
 
+### Pigment Ink
+
+![Screenshot](/screenshots/pigment-ink.png)
+
 ### Pilgrim Hat
 
 ![Screenshot](/screenshots/pilgrim-hat.png)
@@ -5063,6 +5067,10 @@ The screenshots are categorized.
 ### Pierre Light
 
 ![Screenshot](/screenshots/pierre-light.png)
+
+### Pigment Paper
+
+![Screenshot](/screenshots/pigment-paper.png)
 
 ### Pilgrim Linen
 
