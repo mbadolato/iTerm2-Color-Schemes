@@ -246,6 +246,14 @@ The screenshots are categorized.
 
 ### Dark Themes<a name="darkthemes"><a/>
 
+### 0x96f Darker
+
+![Screenshot](/screenshots/0x96f-darker.png)
+
+### 0x96f Lighter
+
+![Screenshot](/screenshots/0x96f-lighter.png)
+
 ### 0x96f
 
 ![Screenshot](/screenshots/0x96f.png)
