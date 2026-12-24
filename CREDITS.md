@@ -1,6 +1,6 @@
 # Credits
 
-The 0x96f theme is created by [Filip](https://github.com/filipjanevski)
+The 0x96f, 0x96f Darker, and 0x96f Lighter themes were created by [Filip](https://github.com/0x96f)
 
 The 12-bit Rainbow theme was adapted by [xxxserxxx](https://github.com/xxxserxxx) from Kate Morley's public-domain [12-bit Rainbow palette](https://iamkate.com/data/12-bit-rainbow/).
 
