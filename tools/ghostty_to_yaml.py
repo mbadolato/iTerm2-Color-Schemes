@@ -12,16 +12,25 @@ ghostty_to_yaml_map = {
     "selection-foreground": "selection_text",
 }
 
+
+def split_assignment(line: str) -> tuple[str, str]:
+    key, _, value = line.partition("=")
+    return key.strip(), value.strip()
+
+
 yaml_data = {}
 
 for line in sys.stdin:
     line = re.sub(r"#\s+.*", "", line).strip()  # Yeet comments
     if not line:
         continue
-    key, _, value = line.partition(" = ")
+    key, value = split_assignment(line)
     if key == "palette":
-        ansi, _, hex = value.partition("=")
-        yaml_data[f"color_{int(ansi) + 1:02d}"] = hex
+        ansi, color = split_assignment(value)
+        if not ansi.isdecimal() or not color:
+            print(f"Skipping malformed palette: {value!r}", file=sys.stderr)
+            continue
+        yaml_data[f"color_{int(ansi) + 1:02d}"] = color
     elif key in ghostty_to_yaml_map:
         yaml_data[ghostty_to_yaml_map[key]] = value
     else:
