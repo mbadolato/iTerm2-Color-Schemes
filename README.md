@@ -5758,6 +5758,8 @@ Copy theme files from `ghostty/` into `~/.config/ghostty/themes/` (or paste the 
 
 If Ghostty reports a theme not found after an upgrade, run `ghostty +list-themes` — Ghostty’s **bundled** theme names can change between releases (for example Ghostty 1.2.0). Themes from this repository keep stable file names under `ghostty/`.
 
+[Witty](https://github.com/witty-terminal/witty) also uses Ghostty-format theme files from `ghostty/` directly: copy them into `~/.config/witty/themes/` and set `theme = <file name>` in `~/.config/witty/config` (or `config.witty`).
+
 ### Otty color schemes
 
 Copy `.ottytheme` files from `otty/` into `~/.config/otty/themes/` (Windows: `%APPDATA%\otty\themes\`), then pick the theme in Settings → Appearance → Themes, or set `theme = <slug>` in Otty’s config.
