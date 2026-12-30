@@ -1575,3 +1575,5 @@ The Zenbones schemes ( duckbones, kanagawabones, neobones_dark, neobones_light, 
 The Zenbones schemes ( duckbones, kanagawabones, neobones_dark, neobones_light, seoulbones_dark, seoulbones_light, vimbones, zenbones, zenbones_dark, zenbones_light, zenburned, zenwritten_dark, zenwritten_light) were taken from [mcchrish/zenbones.nvim](https://github.com/mcchrish/zenbones.nvim)
 
 The Pigment Paper and Pigment Ink themes were created by [Zane Robinson](https://github.com/proseandpigment-app/pigment-themes) for [Prose & Pigment](https://proseandpigment.app)
+
+The Flynt Dark and Flynt Light themes were created by [Flynt Theme](https://github.com/flynt-theme/flynt-iterm2) ([flynt-theme.github.io/flynt](https://flynt-theme.github.io/flynt))
