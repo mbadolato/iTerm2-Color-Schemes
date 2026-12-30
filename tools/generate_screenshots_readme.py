@@ -57,13 +57,17 @@ The screenshots are categorized.
 - [Dark Themes](#darkthemes)
 - [Light Themes](#lightthemes)
 
-### Dark Themes<a name="darkthemes"><a/>
+### Dark Themes<a name="darkthemes"></a>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 """)
         outf.write("\n\n".join(f"### {f[0].name}\n\n![Screenshot](/screenshots/{f[1]})" for f in dark_themes))
         outf.write("""
 
-### Light Themes<a name="lightthemes"><a/>
+### Light Themes<a name="lightthemes"></a>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 """)
         outf.write("\n\n".join(f"### {f[0].name}\n\n![Screenshot](/screenshots/{f[1]})" for f in light_themes))
