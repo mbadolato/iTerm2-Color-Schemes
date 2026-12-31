@@ -1,0 +1,33 @@
+# Colors (Fig & Smoke)
+
+[colors.bright]
+black = '#969999'
+blue = '#b8cce0'
+cyan = '#aed5cb'
+green = '#c6d1b3'
+magenta = '#d5bcdc'
+red = '#e3b4bb'
+white = '#d3d6cf'
+yellow = '#e5d0a6'
+
+[colors.cursor]
+cursor = '#ddc18a'
+text = '#392a36'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#a1bcd6'
+cyan = '#94c8bb'
+green = '#b4c39b'
+magenta = '#c8a7d1'
+red = '#da9ca5'
+white = '#c5c9c0'
+yellow = '#ddc18a'
+
+[colors.primary]
+background = '#392a36'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#5a4e55'
+text = '#dedcd3'

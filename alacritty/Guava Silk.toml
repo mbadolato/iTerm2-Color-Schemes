@@ -1,0 +1,33 @@
+# Colors (Guava Silk)
+
+[colors.bright]
+black = '#313434'
+blue = '#254160'
+cyan = '#19464a'
+green = '#29442e'
+magenta = '#55325a'
+red = '#672436'
+white = '#403d3a'
+yellow = '#563b18'
+
+[colors.cursor]
+cursor = '#714d1f'
+text = '#eac2cc'
+
+[colors.normal]
+black = '#414444'
+blue = '#31567e'
+cyan = '#215c61'
+green = '#365a3c'
+magenta = '#704277'
+red = '#873047'
+white = '#54504c'
+yellow = '#714d1f'
+
+[colors.primary]
+background = '#eac2cc'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#31567e'
+text = '#ffffff'

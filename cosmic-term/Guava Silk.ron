@@ -1,0 +1,41 @@
+(
+    name: "Guava Silk",
+    foreground: "#34383a",
+    background: "#eac2cc",
+    cursor: "#714d1f",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#873047",
+        green: "#365a3c",
+        yellow: "#714d1f",
+        blue: "#31567e",
+        magenta: "#704277",
+        cyan: "#215c61",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#672436",
+        green: "#29442e",
+        yellow: "#563b18",
+        blue: "#254160",
+        magenta: "#55325a",
+        cyan: "#19464a",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#873047",
+        green: "#365a3c",
+        yellow: "#714d1f",
+        blue: "#31567e",
+        magenta: "#704277",
+        cyan: "#215c61",
+        white: "#54504c"
+    ),
+)

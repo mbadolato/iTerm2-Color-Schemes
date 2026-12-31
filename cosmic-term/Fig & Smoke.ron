@@ -1,0 +1,41 @@
+(
+    name: "Fig & Smoke",
+    foreground: "#dedcd3",
+    background: "#392a36",
+    cursor: "#ddc18a",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#969999",
+
+    normal: (
+        black: "#151b1b",
+        red: "#da9ca5",
+        green: "#b4c39b",
+        yellow: "#ddc18a",
+        blue: "#a1bcd6",
+        magenta: "#c8a7d1",
+        cyan: "#94c8bb",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#969999",
+        red: "#e3b4bb",
+        green: "#c6d1b3",
+        yellow: "#e5d0a6",
+        blue: "#b8cce0",
+        magenta: "#d5bcdc",
+        cyan: "#aed5cb",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#da9ca5",
+        green: "#b4c39b",
+        yellow: "#ddc18a",
+        blue: "#a1bcd6",
+        magenta: "#c8a7d1",
+        cyan: "#94c8bb",
+        white: "#c5c9c0"
+    ),
+)

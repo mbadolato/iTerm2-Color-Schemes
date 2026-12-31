@@ -1,0 +1,17 @@
+[meta]
+name = "Ultraviolet Hour"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#302351"
+palette = [
+    "#929b9c", "#eca5bb", "#bdd9a0", "#efd18e",
+    "#b0c9ef", "#d9aff0", "#99dbcf", "#c5c9c0",
+    "#acb3b4", "#f1bbcb", "#cde2b7", "#f3dca9",
+    "#c3d6f3", "#e2c2f4", "#b1e4db", "#d3d6cf",
+]
+cursor = "#efd18e"
+cursor-text = "#302351"
+selection-background = "#53486b"
+selection-foreground = "#dedcd3"

@@ -1,0 +1,33 @@
+# Colors (Cinnamon Cinema)
+
+[colors.bright]
+black = '#9b9e9e'
+blue = '#bacee2'
+cyan = '#afd6ca'
+green = '#c9d8b7'
+magenta = '#d5bedb'
+red = '#edb8a7'
+white = '#d3d6cf'
+yellow = '#eccea0'
+
+[colors.cursor]
+cursor = '#e6bf82'
+text = '#462d25'
+
+[colors.normal]
+black = '#151b1b'
+blue = '#a4bed9'
+cyan = '#96c9b9'
+green = '#b8cca0'
+magenta = '#c8a9cf'
+red = '#e7a28b'
+white = '#c5c9c0'
+yellow = '#e6bf82'
+
+[colors.primary]
+background = '#462d25'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#645048'
+text = '#dedcd3'

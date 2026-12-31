@@ -1,0 +1,33 @@
+# Colors (Thyme After Rain)
+
+[colors.bright]
+black = '#c3c8c9'
+blue = '#c9ddf1'
+cyan = '#c2e5dc'
+green = '#d4e3c4'
+magenta = '#e5d2ed'
+red = '#eec5bf'
+white = '#d3d6cf'
+yellow = '#f1dfb7'
+
+[colors.cursor]
+cursor = '#ecd5a0'
+text = '#3c493f'
+
+[colors.normal]
+black = '#b0b7b8'
+blue = '#b8d2ed'
+cyan = '#afddd1'
+green = '#c6dab2'
+magenta = '#ddc4e7'
+red = '#e9b3ab'
+white = '#c5c9c0'
+yellow = '#ecd5a0'
+
+[colors.primary]
+background = '#3c493f'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#5c665d'
+text = '#dedcd3'

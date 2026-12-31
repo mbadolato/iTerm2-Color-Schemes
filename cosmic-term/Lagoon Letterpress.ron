@@ -1,0 +1,41 @@
+(
+    name: "Lagoon Letterpress",
+    foreground: "#34383a",
+    background: "#d0e4da",
+    cursor: "#68471d",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#73313f",
+        green: "#3a5d42",
+        yellow: "#68471d",
+        blue: "#315178",
+        magenta: "#693f6b",
+        cyan: "#215e66",
+        white: "#54504c"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#572530",
+        green: "#2c4732",
+        yellow: "#4f3616",
+        blue: "#253e5b",
+        magenta: "#503051",
+        cyan: "#19474e",
+        white: "#403d3a"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#73313f",
+        green: "#3a5d42",
+        yellow: "#68471d",
+        blue: "#315178",
+        magenta: "#693f6b",
+        cyan: "#215e66",
+        white: "#54504c"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Basalt & Brass",
+    foreground: "#dedcd3",
+    background: "#1b2326",
+    cursor: "#e7c582",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#bdc2c3",
+
+    normal: (
+        black: "#a8afb0",
+        red: "#dfa7a1",
+        green: "#b8ceab",
+        yellow: "#e7c582",
+        blue: "#a8c5e4",
+        magenta: "#cdb6dd",
+        cyan: "#9ed4c6",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#bdc2c3",
+        red: "#e7bcb8",
+        green: "#c9dabf",
+        yellow: "#edd3a0",
+        blue: "#bdd3ea",
+        magenta: "#d9c8e5",
+        cyan: "#b5ded4",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#a8afb0",
+        red: "#dfa7a1",
+        green: "#b8ceab",
+        yellow: "#e7c582",
+        blue: "#a8c5e4",
+        magenta: "#cdb6dd",
+        cyan: "#9ed4c6",
+        white: "#c5c9c0"
+    ),
+)

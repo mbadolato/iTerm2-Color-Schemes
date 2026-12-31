@@ -1,0 +1,43 @@
+!
+! Fig & Smoke
+!
+*.foreground:  #dedcd3
+*.background:  #392a36
+*.cursorColor: #ddc18a
+!
+! Black
+*.color0:      #151b1b
+*.color8:      #969999
+!
+! Red
+*.color1:      #da9ca5
+*.color9:      #e3b4bb
+!
+! Green
+*.color2:      #b4c39b
+*.color10:     #c6d1b3
+!
+! Yellow
+*.color3:      #ddc18a
+*.color11:     #e5d0a6
+!
+! Blue
+*.color4:      #a1bcd6
+*.color12:     #b8cce0
+!
+! Magenta
+*.color5:      #c8a7d1
+*.color13:     #d5bcdc
+!
+! Cyan
+*.color6:      #94c8bb
+*.color14:     #aed5cb
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

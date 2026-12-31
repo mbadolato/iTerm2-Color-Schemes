@@ -1,0 +1,43 @@
+!
+! Thyme After Rain
+!
+*.foreground:  #dedcd3
+*.background:  #3c493f
+*.cursorColor: #ecd5a0
+!
+! Black
+*.color0:      #b0b7b8
+*.color8:      #c3c8c9
+!
+! Red
+*.color1:      #e9b3ab
+*.color9:      #eec5bf
+!
+! Green
+*.color2:      #c6dab2
+*.color10:     #d4e3c4
+!
+! Yellow
+*.color3:      #ecd5a0
+*.color11:     #f1dfb7
+!
+! Blue
+*.color4:      #b8d2ed
+*.color12:     #c9ddf1
+!
+! Magenta
+*.color5:      #ddc4e7
+*.color13:     #e5d2ed
+!
+! Cyan
+*.color6:      #afddd1
+*.color14:     #c2e5dc
+!
+! White
+*.color7:      #c5c9c0
+*.color15:     #d3d6cf
+!
+! Bold, Italic, Underline
+*.colorBD:     #d3d6cf
+!*.colorIT:
+!*.colorUL:

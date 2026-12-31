@@ -256,6 +256,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/barrel-cactus.png)
 
+### Basalt & Brass
+
+![Screenshot](/screenshots/basalt--brass.png)
+
 ### base16-icy
 
 ![Screenshot](/screenshots/base16-icy.png)
@@ -539,6 +543,10 @@ The screenshots are categorized.
 ### Cider Press
 
 ![Screenshot](/screenshots/cider-press.png)
+
+### Cinnamon Cinema
+
+![Screenshot](/screenshots/cinnamon-cinema.png)
 
 ### Citrus Ink
 
@@ -1108,6 +1116,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/fideloper.png)
 
+### Fig & Smoke
+
+![Screenshot](/screenshots/fig--smoke.png)
+
 ### Firefly Traditional
 
 ![Screenshot](/screenshots/firefly-traditional.png)
@@ -1347,6 +1359,10 @@ The screenshots are categorized.
 ### Happy New Year
 
 ![Screenshot](/screenshots/happy-new-year.png)
+
+### Harbor Velvet
+
+![Screenshot](/screenshots/harbor-velvet.png)
 
 ### Hardcore
 
@@ -2608,6 +2624,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/peru-puka-dark.png)
 
+### Petal & Flint
+
+![Screenshot](/screenshots/petal--flint.png)
+
 ### Petrified
 
 ![Screenshot](/screenshots/petrified.png)
@@ -3472,6 +3492,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/this-one-goes-to-11.png)
 
+### Thyme After Rain
+
+![Screenshot](/screenshots/thyme-after-rain.png)
+
 ### Tideglass
 
 ![Screenshot](/screenshots/tideglass.png)
@@ -3583,6 +3607,10 @@ The screenshots are categorized.
 ### Ultra Violent
 
 ![Screenshot](/screenshots/ultra-violent.png)
+
+### Ultraviolet Hour
+
+![Screenshot](/screenshots/ultraviolet-hour.png)
 
 ### Umoja Afterglow
 
@@ -4082,6 +4110,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/corn.png)
 
+### Cornflower Cloud
+
+![Screenshot](/screenshots/cornflower-cloud.png)
+
 ### Cursor Light
 
 ![Screenshot](/screenshots/cursor-light.png)
@@ -4294,6 +4326,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/gruvbox-material-light.png)
 
+### Guava Silk
+
+![Screenshot](/screenshots/guava-silk.png)
+
 ### Gujarat Rann (Light)
 
 ![Screenshot](/screenshots/gujarat-rann-light.png)
@@ -4445,6 +4481,10 @@ The screenshots are categorized.
 ### Kuumba Canvas
 
 ![Screenshot](/screenshots/kuumba-canvas.png)
+
+### Lagoon Letterpress
+
+![Screenshot](/screenshots/lagoon-letterpress.png)
 
 ### Latke Break
 
@@ -4802,6 +4842,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/peach-parasol.png)
 
+### Pearl Arcade
+
+![Screenshot](/screenshots/pearl-arcade.png)
+
 ### Pelton — The Fountains
 
 ![Screenshot](/screenshots/pelton----the-fountains.png)
@@ -4953,6 +4997,10 @@ The screenshots are categorized.
 ### Safety Glass
 
 ![Screenshot](/screenshots/safety-glass.png)
+
+### Saffron Sunday
+
+![Screenshot](/screenshots/saffron-sunday.png)
 
 ### Saint Lucia Morning
 

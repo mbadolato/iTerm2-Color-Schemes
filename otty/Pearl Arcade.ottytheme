@@ -1,0 +1,17 @@
+[meta]
+name = "Pearl Arcade"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#f0e7ec"
+palette = [
+    "#414444", "#7e3046", "#33523a", "#654519",
+    "#2d4d74", "#68396f", "#1d5259", "#4e4b47",
+    "#313434", "#602435", "#273e2c", "#4d3413",
+    "#223b58", "#4f2b54", "#163e44", "#3b3936",
+]
+cursor = "#654519"
+cursor-text = "#f0e7ec"
+selection-background = "#2d4d74"
+selection-foreground = "#ffffff"

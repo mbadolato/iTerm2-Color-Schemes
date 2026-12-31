@@ -1,0 +1,41 @@
+(
+    name: "Harbor Velvet",
+    foreground: "#dedcd3",
+    background: "#203b50",
+    cursor: "#e4cb94",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#bec3c4",
+
+    normal: (
+        black: "#a9b0b1",
+        red: "#e5aaa6",
+        green: "#b8d2ac",
+        yellow: "#e4cb94",
+        blue: "#abc8eb",
+        magenta: "#d5b6e1",
+        cyan: "#9fd6cf",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#bec3c4",
+        red: "#ebbebb",
+        green: "#c9ddc0",
+        yellow: "#ead7ae",
+        blue: "#bfd5f0",
+        magenta: "#dfc8e8",
+        cyan: "#b6e0db",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#a9b0b1",
+        red: "#e5aaa6",
+        green: "#b8d2ac",
+        yellow: "#e4cb94",
+        blue: "#abc8eb",
+        magenta: "#d5b6e1",
+        cyan: "#9fd6cf",
+        white: "#c5c9c0"
+    ),
+)

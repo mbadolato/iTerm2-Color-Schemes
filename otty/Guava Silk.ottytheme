@@ -1,0 +1,17 @@
+[meta]
+name = "Guava Silk"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#eac2cc"
+palette = [
+    "#414444", "#873047", "#365a3c", "#714d1f",
+    "#31567e", "#704277", "#215c61", "#54504c",
+    "#313434", "#672436", "#29442e", "#563b18",
+    "#254160", "#55325a", "#19464a", "#403d3a",
+]
+cursor = "#714d1f"
+cursor-text = "#eac2cc"
+selection-background = "#31567e"
+selection-foreground = "#ffffff"

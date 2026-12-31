@@ -1,0 +1,33 @@
+# Colors (Cornflower Cloud)
+
+[colors.bright]
+black = '#313434'
+blue = '#213554'
+cyan = '#153a40'
+green = '#253a27'
+magenta = '#472b4d'
+red = '#58242f'
+white = '#373432'
+yellow = '#473114'
+
+[colors.cursor]
+cursor = '#5d401a'
+text = '#d7e1f3'
+
+[colors.normal]
+black = '#414444'
+blue = '#2c466e'
+cyan = '#1c4c54'
+green = '#314c33'
+magenta = '#5e3865'
+red = '#742f3e'
+white = '#494542'
+yellow = '#5d401a'
+
+[colors.primary]
+background = '#d7e1f3'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2c466e'
+text = '#ffffff'

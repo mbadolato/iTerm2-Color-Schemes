@@ -1,0 +1,41 @@
+(
+    name: "Ultraviolet Hour",
+    foreground: "#dedcd3",
+    background: "#302351",
+    cursor: "#efd18e",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#acb3b4",
+
+    normal: (
+        black: "#929b9c",
+        red: "#eca5bb",
+        green: "#bdd9a0",
+        yellow: "#efd18e",
+        blue: "#b0c9ef",
+        magenta: "#d9aff0",
+        cyan: "#99dbcf",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#acb3b4",
+        red: "#f1bbcb",
+        green: "#cde2b7",
+        yellow: "#f3dca9",
+        blue: "#c3d6f3",
+        magenta: "#e2c2f4",
+        cyan: "#b1e4db",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#929b9c",
+        red: "#eca5bb",
+        green: "#bdd9a0",
+        yellow: "#efd18e",
+        blue: "#b0c9ef",
+        magenta: "#d9aff0",
+        cyan: "#99dbcf",
+        white: "#c5c9c0"
+    ),
+)

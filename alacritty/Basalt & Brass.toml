@@ -1,0 +1,33 @@
+# Colors (Basalt & Brass)
+
+[colors.bright]
+black = '#bdc2c3'
+blue = '#bdd3ea'
+cyan = '#b5ded4'
+green = '#c9dabf'
+magenta = '#d9c8e5'
+red = '#e7bcb8'
+white = '#d3d6cf'
+yellow = '#edd3a0'
+
+[colors.cursor]
+cursor = '#e7c582'
+text = '#1b2326'
+
+[colors.normal]
+black = '#a8afb0'
+blue = '#a8c5e4'
+cyan = '#9ed4c6'
+green = '#b8ceab'
+magenta = '#cdb6dd'
+red = '#dfa7a1'
+white = '#c5c9c0'
+yellow = '#e7c582'
+
+[colors.primary]
+background = '#1b2326'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#424849'
+text = '#dedcd3'

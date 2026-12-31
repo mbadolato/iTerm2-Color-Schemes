@@ -1,0 +1,33 @@
+# Colors (Harbor Velvet)
+
+[colors.bright]
+black = '#bec3c4'
+blue = '#bfd5f0'
+cyan = '#b6e0db'
+green = '#c9ddc0'
+magenta = '#dfc8e8'
+red = '#ebbebb'
+white = '#d3d6cf'
+yellow = '#ead7ae'
+
+[colors.cursor]
+cursor = '#e4cb94'
+text = '#203b50'
+
+[colors.normal]
+black = '#a9b0b1'
+blue = '#abc8eb'
+cyan = '#9fd6cf'
+green = '#b8d2ac'
+magenta = '#d5b6e1'
+red = '#e5aaa6'
+white = '#c5c9c0'
+yellow = '#e4cb94'
+
+[colors.primary]
+background = '#203b50'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#465b6a'
+text = '#dedcd3'

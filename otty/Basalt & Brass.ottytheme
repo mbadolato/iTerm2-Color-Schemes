@@ -1,0 +1,17 @@
+[meta]
+name = "Basalt & Brass"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#1b2326"
+palette = [
+    "#a8afb0", "#dfa7a1", "#b8ceab", "#e7c582",
+    "#a8c5e4", "#cdb6dd", "#9ed4c6", "#c5c9c0",
+    "#bdc2c3", "#e7bcb8", "#c9dabf", "#edd3a0",
+    "#bdd3ea", "#d9c8e5", "#b5ded4", "#d3d6cf",
+]
+cursor = "#e7c582"
+cursor-text = "#1b2326"
+selection-background = "#424849"
+selection-foreground = "#dedcd3"

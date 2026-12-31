@@ -1,0 +1,41 @@
+(
+    name: "Petal & Flint",
+    foreground: "#dedcd3",
+    background: "#322631",
+    cursor: "#e6cb94",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c4c9ca",
+
+    normal: (
+        black: "#b2b8b9",
+        red: "#e8a8ba",
+        green: "#bdd0ac",
+        yellow: "#e6cb94",
+        blue: "#acc5e7",
+        magenta: "#d4b5e3",
+        cyan: "#9ed6ca",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c4c9ca",
+        red: "#eebdcb",
+        green: "#cddbc0",
+        yellow: "#ecd7ae",
+        blue: "#c0d3ed",
+        magenta: "#dec7ea",
+        cyan: "#b5e0d7",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#b2b8b9",
+        red: "#e8a8ba",
+        green: "#bdd0ac",
+        yellow: "#e6cb94",
+        blue: "#acc5e7",
+        magenta: "#d4b5e3",
+        cyan: "#9ed6ca",
+        white: "#c5c9c0"
+    ),
+)

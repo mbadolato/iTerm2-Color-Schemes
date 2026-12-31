@@ -1,0 +1,33 @@
+# Colors (Pearl Arcade)
+
+[colors.bright]
+black = '#313434'
+blue = '#223b58'
+cyan = '#163e44'
+green = '#273e2c'
+magenta = '#4f2b54'
+red = '#602435'
+white = '#3b3936'
+yellow = '#4d3413'
+
+[colors.cursor]
+cursor = '#654519'
+text = '#f0e7ec'
+
+[colors.normal]
+black = '#414444'
+blue = '#2d4d74'
+cyan = '#1d5259'
+green = '#33523a'
+magenta = '#68396f'
+red = '#7e3046'
+white = '#4e4b47'
+yellow = '#654519'
+
+[colors.primary]
+background = '#f0e7ec'
+foreground = '#34383a'
+
+[colors.selection]
+background = '#2d4d74'
+text = '#ffffff'

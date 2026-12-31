@@ -1,0 +1,17 @@
+[meta]
+name = "Cinnamon Cinema"
+mode = "dark"
+
+[terminal]
+foreground = "#dedcd3"
+background = "#462d25"
+palette = [
+    "#151b1b", "#e7a28b", "#b8cca0", "#e6bf82",
+    "#a4bed9", "#c8a9cf", "#96c9b9", "#c5c9c0",
+    "#9b9e9e", "#edb8a7", "#c9d8b7", "#eccea0",
+    "#bacee2", "#d5bedb", "#afd6ca", "#d3d6cf",
+]
+cursor = "#e6bf82"
+cursor-text = "#462d25"
+selection-background = "#645048"
+selection-foreground = "#dedcd3"

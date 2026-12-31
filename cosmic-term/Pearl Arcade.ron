@@ -1,0 +1,41 @@
+(
+    name: "Pearl Arcade",
+    foreground: "#34383a",
+    background: "#f0e7ec",
+    cursor: "#654519",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#7e3046",
+        green: "#33523a",
+        yellow: "#654519",
+        blue: "#2d4d74",
+        magenta: "#68396f",
+        cyan: "#1d5259",
+        white: "#4e4b47"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#602435",
+        green: "#273e2c",
+        yellow: "#4d3413",
+        blue: "#223b58",
+        magenta: "#4f2b54",
+        cyan: "#163e44",
+        white: "#3b3936"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#7e3046",
+        green: "#33523a",
+        yellow: "#654519",
+        blue: "#2d4d74",
+        magenta: "#68396f",
+        cyan: "#1d5259",
+        white: "#4e4b47"
+    ),
+)

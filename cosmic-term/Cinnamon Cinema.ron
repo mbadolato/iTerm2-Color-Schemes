@@ -1,0 +1,41 @@
+(
+    name: "Cinnamon Cinema",
+    foreground: "#dedcd3",
+    background: "#462d25",
+    cursor: "#e6bf82",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#9b9e9e",
+
+    normal: (
+        black: "#151b1b",
+        red: "#e7a28b",
+        green: "#b8cca0",
+        yellow: "#e6bf82",
+        blue: "#a4bed9",
+        magenta: "#c8a9cf",
+        cyan: "#96c9b9",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#9b9e9e",
+        red: "#edb8a7",
+        green: "#c9d8b7",
+        yellow: "#eccea0",
+        blue: "#bacee2",
+        magenta: "#d5bedb",
+        cyan: "#afd6ca",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#151b1b",
+        red: "#e7a28b",
+        green: "#b8cca0",
+        yellow: "#e6bf82",
+        blue: "#a4bed9",
+        magenta: "#c8a9cf",
+        cyan: "#96c9b9",
+        white: "#c5c9c0"
+    ),
+)

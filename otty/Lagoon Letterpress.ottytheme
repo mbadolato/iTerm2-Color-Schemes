@@ -1,0 +1,17 @@
+[meta]
+name = "Lagoon Letterpress"
+mode = "light"
+
+[terminal]
+foreground = "#34383a"
+background = "#d0e4da"
+palette = [
+    "#414444", "#73313f", "#3a5d42", "#68471d",
+    "#315178", "#693f6b", "#215e66", "#54504c",
+    "#313434", "#572530", "#2c4732", "#4f3616",
+    "#253e5b", "#503051", "#19474e", "#403d3a",
+]
+cursor = "#68471d"
+cursor-text = "#d0e4da"
+selection-background = "#315178"
+selection-foreground = "#ffffff"

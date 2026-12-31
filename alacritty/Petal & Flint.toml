@@ -1,0 +1,33 @@
+# Colors (Petal & Flint)
+
+[colors.bright]
+black = '#c4c9ca'
+blue = '#c0d3ed'
+cyan = '#b5e0d7'
+green = '#cddbc0'
+magenta = '#dec7ea'
+red = '#eebdcb'
+white = '#d3d6cf'
+yellow = '#ecd7ae'
+
+[colors.cursor]
+cursor = '#e6cb94'
+text = '#322631'
+
+[colors.normal]
+black = '#b2b8b9'
+blue = '#acc5e7'
+cyan = '#9ed6ca'
+green = '#bdd0ac'
+magenta = '#d4b5e3'
+red = '#e8a8ba'
+white = '#c5c9c0'
+yellow = '#e6cb94'
+
+[colors.primary]
+background = '#322631'
+foreground = '#dedcd3'
+
+[colors.selection]
+background = '#544a51'
+text = '#dedcd3'

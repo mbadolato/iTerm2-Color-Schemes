@@ -1,0 +1,41 @@
+(
+    name: "Cornflower Cloud",
+    foreground: "#34383a",
+    background: "#d7e1f3",
+    cursor: "#5d401a",
+    bright_foreground: "#34383a",
+    dim_foreground: "#313434",
+
+    normal: (
+        black: "#414444",
+        red: "#742f3e",
+        green: "#314c33",
+        yellow: "#5d401a",
+        blue: "#2c466e",
+        magenta: "#5e3865",
+        cyan: "#1c4c54",
+        white: "#494542"
+    ),
+
+    bright: (
+        black: "#313434",
+        red: "#58242f",
+        green: "#253a27",
+        yellow: "#473114",
+        blue: "#213554",
+        magenta: "#472b4d",
+        cyan: "#153a40",
+        white: "#373432"
+    ),
+
+    dim: (
+        black: "#414444",
+        red: "#742f3e",
+        green: "#314c33",
+        yellow: "#5d401a",
+        blue: "#2c466e",
+        magenta: "#5e3865",
+        cyan: "#1c4c54",
+        white: "#494542"
+    ),
+)

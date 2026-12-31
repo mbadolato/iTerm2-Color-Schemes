@@ -1,0 +1,41 @@
+(
+    name: "Thyme After Rain",
+    foreground: "#dedcd3",
+    background: "#3c493f",
+    cursor: "#ecd5a0",
+    bright_foreground: "#dedcd3",
+    dim_foreground: "#c3c8c9",
+
+    normal: (
+        black: "#b0b7b8",
+        red: "#e9b3ab",
+        green: "#c6dab2",
+        yellow: "#ecd5a0",
+        blue: "#b8d2ed",
+        magenta: "#ddc4e7",
+        cyan: "#afddd1",
+        white: "#c5c9c0"
+    ),
+
+    bright: (
+        black: "#c3c8c9",
+        red: "#eec5bf",
+        green: "#d4e3c4",
+        yellow: "#f1dfb7",
+        blue: "#c9ddf1",
+        magenta: "#e5d2ed",
+        cyan: "#c2e5dc",
+        white: "#d3d6cf"
+    ),
+
+    dim: (
+        black: "#b0b7b8",
+        red: "#e9b3ab",
+        green: "#c6dab2",
+        yellow: "#ecd5a0",
+        blue: "#b8d2ed",
+        magenta: "#ddc4e7",
+        cyan: "#afddd1",
+        white: "#c5c9c0"
+    ),
+)
