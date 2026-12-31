@@ -1575,3 +1575,27 @@ The Zenbones schemes ( duckbones, kanagawabones, neobones_dark, neobones_light, 
 The Zenbones schemes ( duckbones, kanagawabones, neobones_dark, neobones_light, seoulbones_dark, seoulbones_light, vimbones, zenbones, zenbones_dark, zenbones_light, zenburned, zenwritten_dark, zenwritten_light) were taken from [mcchrish/zenbones.nvim](https://github.com/mcchrish/zenbones.nvim)
 
 The Pigment Paper and Pigment Ink themes were created by [Zane Robinson](https://github.com/proseandpigment-app/pigment-themes) for [Prose & Pigment](https://proseandpigment.app)
+
+The Basalt & Brass theme was created by Mark Badolato.
+
+The Cinnamon Cinema theme was created by Mark Badolato.
+
+The Cornflower Cloud theme was created by Mark Badolato.
+
+The Fig & Smoke theme was created by Mark Badolato.
+
+The Guava Silk theme was created by Mark Badolato.
+
+The Harbor Velvet theme was created by Mark Badolato.
+
+The Lagoon Letterpress theme was created by Mark Badolato.
+
+The Pearl Arcade theme was created by Mark Badolato.
+
+The Petal & Flint theme was created by Mark Badolato.
+
+The Saffron Sunday theme was created by Mark Badolato.
+
+The Thyme After Rain theme was created by Mark Badolato.
+
+The Ultraviolet Hour theme was created by Mark Badolato.
