@@ -26,6 +26,8 @@ kitty_to_yaml_map = {
     "selection_background": "selection",
     "cursor": "cursor",
     "cursor_text_color": "cursor_text",
+    "underline_color": "underline",
+    "url_color": "link",
 }
 
 conf = {}
