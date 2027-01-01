@@ -1599,3 +1599,5 @@ The Saffron Sunday theme was created by Mark Badolato.
 The Thyme After Rain theme was created by Mark Badolato.
 
 The Ultraviolet Hour theme was created by Mark Badolato.
+
+The Flynt Dark and Flynt Light themes were created by [Flynt Theme](https://github.com/flynt-theme/flynt-iterm2) ([flynt-theme.github.io/flynt](https://flynt-theme.github.io/flynt))
