@@ -1,0 +1,41 @@
+(
+    name: "Blood Dark",
+    foreground: "#f2f2f2",
+    background: "#0a0a0a",
+    cursor: "#ff4258",
+    bright_foreground: "#f2f2f2",
+    dim_foreground: "#686868",
+
+    normal: (
+        black: "#262626",
+        red: "#dc1f3a",
+        green: "#9ccb7e",
+        yellow: "#d1bc8c",
+        blue: "#a8a195",
+        magenta: "#ff4258",
+        cyan: "#a2a2a2",
+        white: "#e3e1dd"
+    ),
+
+    bright: (
+        black: "#686868",
+        red: "#ff4258",
+        green: "#9ccb7e",
+        yellow: "#d1bc8c",
+        blue: "#a8a195",
+        magenta: "#ff4258",
+        cyan: "#a2a2a2",
+        white: "#ffffff"
+    ),
+
+    dim: (
+        black: "#262626",
+        red: "#dc1f3a",
+        green: "#9ccb7e",
+        yellow: "#d1bc8c",
+        blue: "#a8a195",
+        magenta: "#ff4258",
+        cyan: "#a2a2a2",
+        white: "#e3e1dd"
+    ),
+)

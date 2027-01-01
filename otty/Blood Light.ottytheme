@@ -1,0 +1,18 @@
+[meta]
+name = "Blood Light"
+mode = "light"
+author = "orls0xF (https://github.com/orls0xF/blood-theme)"
+
+[terminal]
+foreground = "#0a0a0a"
+background = "#ffffff"
+palette = [
+    "#0a0a0a", "#dc1f3a", "#244700", "#4e3b0a",
+    "#585248", "#c0182f", "#5a5650", "#898989",
+    "#686868", "#c0182f", "#244700", "#4e3b0a",
+    "#585248", "#c0182f", "#5a5650", "#a2a2a2",
+]
+cursor = "#c0182f"
+cursor-text = "#ffffff"
+selection-background = "#dc1f3a"
+selection-foreground = "#ffffff"

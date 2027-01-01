@@ -1,0 +1,41 @@
+(
+    name: "Blood Soft",
+    foreground: "#f2f2f2",
+    background: "#131211",
+    cursor: "#ff4258",
+    bright_foreground: "#f2f2f2",
+    dim_foreground: "#7d7d7c",
+
+    normal: (
+        black: "#262626",
+        red: "#dc1f3a",
+        green: "#b8e99a",
+        yellow: "#efd9a9",
+        blue: "#c2bbaf",
+        magenta: "#ff4258",
+        cyan: "#bcbcbc",
+        white: "#e3e1dd"
+    ),
+
+    bright: (
+        black: "#7d7d7c",
+        red: "#ff4258",
+        green: "#b8e99a",
+        yellow: "#efd9a9",
+        blue: "#c2bbaf",
+        magenta: "#ff4258",
+        cyan: "#bcbcbc",
+        white: "#ffffff"
+    ),
+
+    dim: (
+        black: "#262626",
+        red: "#dc1f3a",
+        green: "#b8e99a",
+        yellow: "#efd9a9",
+        blue: "#c2bbaf",
+        magenta: "#ff4258",
+        cyan: "#bcbcbc",
+        white: "#e3e1dd"
+    ),
+)

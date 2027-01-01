@@ -1,0 +1,33 @@
+# Colors (Blood Light)
+
+[colors.bright]
+black = '#686868'
+blue = '#585248'
+cyan = '#5a5650'
+green = '#244700'
+magenta = '#c0182f'
+red = '#c0182f'
+white = '#a2a2a2'
+yellow = '#4e3b0a'
+
+[colors.cursor]
+cursor = '#c0182f'
+text = '#ffffff'
+
+[colors.normal]
+black = '#0a0a0a'
+blue = '#585248'
+cyan = '#5a5650'
+green = '#244700'
+magenta = '#c0182f'
+red = '#dc1f3a'
+white = '#898989'
+yellow = '#4e3b0a'
+
+[colors.primary]
+background = '#ffffff'
+foreground = '#0a0a0a'
+
+[colors.selection]
+background = '#dc1f3a'
+text = '#ffffff'

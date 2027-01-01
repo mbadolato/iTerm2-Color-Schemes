@@ -1,0 +1,33 @@
+# Colors (Blood Black)
+
+[colors.bright]
+black = '#686868'
+blue = '#a8a195'
+cyan = '#a2a2a2'
+green = '#9ccb7e'
+magenta = '#ff4258'
+red = '#ff4258'
+white = '#ffffff'
+yellow = '#d1bc8c'
+
+[colors.cursor]
+cursor = '#ff4258'
+text = '#000000'
+
+[colors.normal]
+black = '#262626'
+blue = '#a8a195'
+cyan = '#a2a2a2'
+green = '#9ccb7e'
+magenta = '#ff4258'
+red = '#dc1f3a'
+white = '#e3e1dd'
+yellow = '#d1bc8c'
+
+[colors.primary]
+background = '#000000'
+foreground = '#f2f2f2'
+
+[colors.selection]
+background = '#dc1f3a'
+text = '#ffffff'

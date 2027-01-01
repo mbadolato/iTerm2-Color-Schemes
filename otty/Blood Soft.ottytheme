@@ -1,0 +1,18 @@
+[meta]
+name = "Blood Soft"
+mode = "dark"
+author = "orls0xF (https://github.com/orls0xF/blood-theme)"
+
+[terminal]
+foreground = "#f2f2f2"
+background = "#131211"
+palette = [
+    "#262626", "#dc1f3a", "#b8e99a", "#efd9a9",
+    "#c2bbaf", "#ff4258", "#bcbcbc", "#e3e1dd",
+    "#7d7d7c", "#ff4258", "#b8e99a", "#efd9a9",
+    "#c2bbaf", "#ff4258", "#bcbcbc", "#ffffff",
+]
+cursor = "#ff4258"
+cursor-text = "#131211"
+selection-background = "#dc1f3a"
+selection-foreground = "#ffffff"

@@ -1,0 +1,41 @@
+(
+    name: "Blood Light",
+    foreground: "#0a0a0a",
+    background: "#ffffff",
+    cursor: "#c0182f",
+    bright_foreground: "#0a0a0a",
+    dim_foreground: "#686868",
+
+    normal: (
+        black: "#0a0a0a",
+        red: "#dc1f3a",
+        green: "#244700",
+        yellow: "#4e3b0a",
+        blue: "#585248",
+        magenta: "#c0182f",
+        cyan: "#5a5650",
+        white: "#898989"
+    ),
+
+    bright: (
+        black: "#686868",
+        red: "#c0182f",
+        green: "#244700",
+        yellow: "#4e3b0a",
+        blue: "#585248",
+        magenta: "#c0182f",
+        cyan: "#5a5650",
+        white: "#a2a2a2"
+    ),
+
+    dim: (
+        black: "#0a0a0a",
+        red: "#dc1f3a",
+        green: "#244700",
+        yellow: "#4e3b0a",
+        blue: "#585248",
+        magenta: "#c0182f",
+        cyan: "#5a5650",
+        white: "#898989"
+    ),
+)

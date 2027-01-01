@@ -1,0 +1,33 @@
+# Colors (Blood Soft)
+
+[colors.bright]
+black = '#7d7d7c'
+blue = '#c2bbaf'
+cyan = '#bcbcbc'
+green = '#b8e99a'
+magenta = '#ff4258'
+red = '#ff4258'
+white = '#ffffff'
+yellow = '#efd9a9'
+
+[colors.cursor]
+cursor = '#ff4258'
+text = '#131211'
+
+[colors.normal]
+black = '#262626'
+blue = '#c2bbaf'
+cyan = '#bcbcbc'
+green = '#b8e99a'
+magenta = '#ff4258'
+red = '#dc1f3a'
+white = '#e3e1dd'
+yellow = '#efd9a9'
+
+[colors.primary]
+background = '#131211'
+foreground = '#f2f2f2'
+
+[colors.selection]
+background = '#dc1f3a'
+text = '#ffffff'

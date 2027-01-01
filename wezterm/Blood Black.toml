@@ -1,0 +1,12 @@
+# Blood Black
+[colors]
+foreground = "#f2f2f2"
+background = "#000000"
+cursor_bg = "#ff4258"
+cursor_border = "#ff4258"
+cursor_fg = "#000000"
+selection_bg = "#dc1f3a"
+selection_fg = "#ffffff"
+
+ansi = ["#262626","#dc1f3a","#9ccb7e","#d1bc8c","#a8a195","#ff4258","#a2a2a2","#e3e1dd"]
+brights = ["#686868","#ff4258","#9ccb7e","#d1bc8c","#a8a195","#ff4258","#a2a2a2","#ffffff"]
