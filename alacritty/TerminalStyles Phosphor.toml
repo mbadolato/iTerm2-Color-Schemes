@@ -1,0 +1,33 @@
+# Colors (TerminalStyles Phosphor)
+
+[colors.bright]
+black = '#2f6b3a'
+blue = '#5fd98f'
+cyan = '#4ce6a0'
+green = '#33ff5e'
+magenta = '#72e0a2'
+red = '#ffb000'
+white = '#d6ffe0'
+yellow = '#ffc733'
+
+[colors.cursor]
+cursor = '#ffb000'
+text = '#020d02'
+
+[colors.normal]
+black = '#020d02'
+blue = '#2f9e5f'
+cyan = '#24b06a'
+green = '#1faa3f'
+magenta = '#3aa86f'
+red = '#b37400'
+white = '#8fdc9b'
+yellow = '#c28f00'
+
+[colors.primary]
+background = '#020d02'
+foreground = '#33ff5e'
+
+[colors.selection]
+background = '#14401f'
+text = '#33ff5e'

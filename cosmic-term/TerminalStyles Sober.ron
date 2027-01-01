@@ -1,0 +1,41 @@
+(
+    name: "TerminalStyles Sober",
+    foreground: "#d5d5d5",
+    background: "#0a0a0a",
+    cursor: "#d5d5d5",
+    bright_foreground: "#d5d5d5",
+    dim_foreground: "#4a4a4a",
+
+    normal: (
+        black: "#0a0a0a",
+        red: "#a85050",
+        green: "#6e8e6e",
+        yellow: "#a89878",
+        blue: "#7a9999",
+        magenta: "#8a7a8a",
+        cyan: "#8a9b9b",
+        white: "#d5d5d5"
+    ),
+
+    bright: (
+        black: "#4a4a4a",
+        red: "#c87878",
+        green: "#8eae8e",
+        yellow: "#c8b898",
+        blue: "#9ab8b8",
+        magenta: "#aa9aaa",
+        cyan: "#a8b9b9",
+        white: "#f0f0f0"
+    ),
+
+    dim: (
+        black: "#0a0a0a",
+        red: "#a85050",
+        green: "#6e8e6e",
+        yellow: "#a89878",
+        blue: "#7a9999",
+        magenta: "#8a7a8a",
+        cyan: "#8a9b9b",
+        white: "#d5d5d5"
+    ),
+)

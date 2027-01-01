@@ -1,0 +1,43 @@
+!
+! TerminalStyles Christmas
+!
+*.foreground:  #e6edf3
+*.background:  #050a16
+*.cursorColor: #ffd23a
+!
+! Black
+*.color0:      #0c1a36
+*.color8:      #2c4a80
+!
+! Red
+*.color1:      #ff3b3b
+*.color9:      #ff7a7a
+!
+! Green
+*.color2:      #4ae06a
+*.color10:     #8cf0a0
+!
+! Yellow
+*.color3:      #ffd23a
+*.color11:     #fff4b0
+!
+! Blue
+*.color4:      #3ba0ff
+*.color12:     #80c4ff
+!
+! Magenta
+*.color5:      #ff6fd0
+*.color13:     #ffa8e6
+!
+! Cyan
+*.color6:      #9db2d4
+*.color14:     #d8e4f4
+!
+! White
+*.color7:      #e6edf3
+*.color15:     #ffffff
+!
+! Bold, Italic, Underline
+*.colorBD:     #e6edf3
+!*.colorIT:
+!*.colorUL:

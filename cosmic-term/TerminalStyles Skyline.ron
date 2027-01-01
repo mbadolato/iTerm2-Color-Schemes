@@ -1,0 +1,41 @@
+(
+    name: "TerminalStyles Skyline",
+    foreground: "#e8ecff",
+    background: "#130047",
+    cursor: "#42ff8e",
+    bright_foreground: "#e8ecff",
+    dim_foreground: "#5f6bb0",
+
+    normal: (
+        black: "#0c0030",
+        red: "#d02a63",
+        green: "#2fbd6b",
+        yellow: "#b89a84",
+        blue: "#0071ff",
+        magenta: "#9440ab",
+        cyan: "#0095c8",
+        white: "#b8c8f8"
+    ),
+
+    bright: (
+        black: "#5f6bb0",
+        red: "#ff2e7a",
+        green: "#42ff8e",
+        yellow: "#d7b7a1",
+        blue: "#0095ff",
+        magenta: "#bd57d7",
+        cyan: "#00bcff",
+        white: "#e8ecff"
+    ),
+
+    dim: (
+        black: "#0c0030",
+        red: "#d02a63",
+        green: "#2fbd6b",
+        yellow: "#b89a84",
+        blue: "#0071ff",
+        magenta: "#9440ab",
+        cyan: "#0095c8",
+        white: "#b8c8f8"
+    ),
+)

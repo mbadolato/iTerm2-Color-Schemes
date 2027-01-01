@@ -1,0 +1,12 @@
+# TerminalStyles Christmas
+[colors]
+foreground = "#e6edf3"
+background = "#050a16"
+cursor_bg = "#ffd23a"
+cursor_border = "#ffd23a"
+cursor_fg = "#050a16"
+selection_bg = "#1a2f5a"
+selection_fg = "#e6edf3"
+
+ansi = ["#0c1a36","#ff3b3b","#4ae06a","#ffd23a","#3ba0ff","#ff6fd0","#9db2d4","#e6edf3"]
+brights = ["#2c4a80","#ff7a7a","#8cf0a0","#fff4b0","#80c4ff","#ffa8e6","#d8e4f4","#ffffff"]

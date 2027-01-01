@@ -1,0 +1,33 @@
+# Colors (TerminalStyles Sober)
+
+[colors.bright]
+black = '#4a4a4a'
+blue = '#9ab8b8'
+cyan = '#a8b9b9'
+green = '#8eae8e'
+magenta = '#aa9aaa'
+red = '#c87878'
+white = '#f0f0f0'
+yellow = '#c8b898'
+
+[colors.cursor]
+cursor = '#d5d5d5'
+text = '#0a0a0a'
+
+[colors.normal]
+black = '#0a0a0a'
+blue = '#7a9999'
+cyan = '#8a9b9b'
+green = '#6e8e6e'
+magenta = '#8a7a8a'
+red = '#a85050'
+white = '#d5d5d5'
+yellow = '#a89878'
+
+[colors.primary]
+background = '#0a0a0a'
+foreground = '#d5d5d5'
+
+[colors.selection]
+background = '#2e2e2e'
+text = '#d5d5d5'

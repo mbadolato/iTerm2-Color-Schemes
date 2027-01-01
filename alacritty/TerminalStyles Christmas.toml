@@ -1,0 +1,33 @@
+# Colors (TerminalStyles Christmas)
+
+[colors.bright]
+black = '#2c4a80'
+blue = '#80c4ff'
+cyan = '#d8e4f4'
+green = '#8cf0a0'
+magenta = '#ffa8e6'
+red = '#ff7a7a'
+white = '#ffffff'
+yellow = '#fff4b0'
+
+[colors.cursor]
+cursor = '#ffd23a'
+text = '#050a16'
+
+[colors.normal]
+black = '#0c1a36'
+blue = '#3ba0ff'
+cyan = '#9db2d4'
+green = '#4ae06a'
+magenta = '#ff6fd0'
+red = '#ff3b3b'
+white = '#e6edf3'
+yellow = '#ffd23a'
+
+[colors.primary]
+background = '#050a16'
+foreground = '#e6edf3'
+
+[colors.selection]
+background = '#1a2f5a'
+text = '#e6edf3'

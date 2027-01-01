@@ -1,0 +1,43 @@
+!
+! TerminalStyles Skyline
+!
+*.foreground:  #e8ecff
+*.background:  #130047
+*.cursorColor: #42ff8e
+!
+! Black
+*.color0:      #0c0030
+*.color8:      #5f6bb0
+!
+! Red
+*.color1:      #d02a63
+*.color9:      #ff2e7a
+!
+! Green
+*.color2:      #2fbd6b
+*.color10:     #42ff8e
+!
+! Yellow
+*.color3:      #b89a84
+*.color11:     #d7b7a1
+!
+! Blue
+*.color4:      #0071ff
+*.color12:     #0095ff
+!
+! Magenta
+*.color5:      #9440ab
+*.color13:     #bd57d7
+!
+! Cyan
+*.color6:      #0095c8
+*.color14:     #00bcff
+!
+! White
+*.color7:      #b8c8f8
+*.color15:     #e8ecff
+!
+! Bold, Italic, Underline
+*.colorBD:     #e8ecff
+!*.colorIT:
+!*.colorUL:

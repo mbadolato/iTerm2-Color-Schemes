@@ -1,0 +1,18 @@
+[meta]
+name = "TerminalStyles Golden Forest"
+mode = "dark"
+author = "fcreme (https://github.com/fcreme/TerminalStyles)"
+
+[terminal]
+foreground = "#e8c873"
+background = "#0d1108"
+palette = [
+    "#1a1f0d", "#a85a2a", "#7a8f3e", "#d4a017",
+    "#566743", "#8b6f3a", "#a9b87c", "#e8d68a",
+    "#3d4429", "#d4825c", "#a8bf66", "#f4c948",
+    "#7a8a5e", "#b8966a", "#c8d4a0", "#f5e8b8",
+]
+cursor = "#ffb938"
+cursor-text = "#0d1108"
+selection-background = "#5a4a1a"
+selection-foreground = "#e8c873"

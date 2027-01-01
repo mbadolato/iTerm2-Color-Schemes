@@ -1,0 +1,43 @@
+!
+! TerminalStyles Sober
+!
+*.foreground:  #d5d5d5
+*.background:  #0a0a0a
+*.cursorColor: #d5d5d5
+!
+! Black
+*.color0:      #0a0a0a
+*.color8:      #4a4a4a
+!
+! Red
+*.color1:      #a85050
+*.color9:      #c87878
+!
+! Green
+*.color2:      #6e8e6e
+*.color10:     #8eae8e
+!
+! Yellow
+*.color3:      #a89878
+*.color11:     #c8b898
+!
+! Blue
+*.color4:      #7a9999
+*.color12:     #9ab8b8
+!
+! Magenta
+*.color5:      #8a7a8a
+*.color13:     #aa9aaa
+!
+! Cyan
+*.color6:      #8a9b9b
+*.color14:     #a8b9b9
+!
+! White
+*.color7:      #d5d5d5
+*.color15:     #f0f0f0
+!
+! Bold, Italic, Underline
+*.colorBD:     #d5d5d5
+!*.colorIT:
+!*.colorUL:

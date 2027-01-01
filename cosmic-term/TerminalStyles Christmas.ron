@@ -1,0 +1,41 @@
+(
+    name: "TerminalStyles Christmas",
+    foreground: "#e6edf3",
+    background: "#050a16",
+    cursor: "#ffd23a",
+    bright_foreground: "#e6edf3",
+    dim_foreground: "#2c4a80",
+
+    normal: (
+        black: "#0c1a36",
+        red: "#ff3b3b",
+        green: "#4ae06a",
+        yellow: "#ffd23a",
+        blue: "#3ba0ff",
+        magenta: "#ff6fd0",
+        cyan: "#9db2d4",
+        white: "#e6edf3"
+    ),
+
+    bright: (
+        black: "#2c4a80",
+        red: "#ff7a7a",
+        green: "#8cf0a0",
+        yellow: "#fff4b0",
+        blue: "#80c4ff",
+        magenta: "#ffa8e6",
+        cyan: "#d8e4f4",
+        white: "#ffffff"
+    ),
+
+    dim: (
+        black: "#0c1a36",
+        red: "#ff3b3b",
+        green: "#4ae06a",
+        yellow: "#ffd23a",
+        blue: "#3ba0ff",
+        magenta: "#ff6fd0",
+        cyan: "#9db2d4",
+        white: "#e6edf3"
+    ),
+)

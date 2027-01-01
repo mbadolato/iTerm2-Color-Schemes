@@ -1,0 +1,41 @@
+(
+    name: "TerminalStyles Phosphor",
+    foreground: "#33ff5e",
+    background: "#020d02",
+    cursor: "#ffb000",
+    bright_foreground: "#33ff5e",
+    dim_foreground: "#2f6b3a",
+
+    normal: (
+        black: "#020d02",
+        red: "#b37400",
+        green: "#1faa3f",
+        yellow: "#c28f00",
+        blue: "#2f9e5f",
+        magenta: "#3aa86f",
+        cyan: "#24b06a",
+        white: "#8fdc9b"
+    ),
+
+    bright: (
+        black: "#2f6b3a",
+        red: "#ffb000",
+        green: "#33ff5e",
+        yellow: "#ffc733",
+        blue: "#5fd98f",
+        magenta: "#72e0a2",
+        cyan: "#4ce6a0",
+        white: "#d6ffe0"
+    ),
+
+    dim: (
+        black: "#020d02",
+        red: "#b37400",
+        green: "#1faa3f",
+        yellow: "#c28f00",
+        blue: "#2f9e5f",
+        magenta: "#3aa86f",
+        cyan: "#24b06a",
+        white: "#8fdc9b"
+    ),
+)

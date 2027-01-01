@@ -1,0 +1,33 @@
+# Colors (TerminalStyles Skyline)
+
+[colors.bright]
+black = '#5f6bb0'
+blue = '#0095ff'
+cyan = '#00bcff'
+green = '#42ff8e'
+magenta = '#bd57d7'
+red = '#ff2e7a'
+white = '#e8ecff'
+yellow = '#d7b7a1'
+
+[colors.cursor]
+cursor = '#42ff8e'
+text = '#130047'
+
+[colors.normal]
+black = '#0c0030'
+blue = '#0071ff'
+cyan = '#0095c8'
+green = '#2fbd6b'
+magenta = '#9440ab'
+red = '#d02a63'
+white = '#b8c8f8'
+yellow = '#b89a84'
+
+[colors.primary]
+background = '#130047'
+foreground = '#e8ecff'
+
+[colors.selection]
+background = '#003ddf'
+text = '#e8ecff'

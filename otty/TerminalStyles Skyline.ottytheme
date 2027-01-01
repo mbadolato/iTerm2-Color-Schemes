@@ -1,0 +1,18 @@
+[meta]
+name = "TerminalStyles Skyline"
+mode = "dark"
+author = "fcreme (https://github.com/fcreme/TerminalStyles)"
+
+[terminal]
+foreground = "#e8ecff"
+background = "#130047"
+palette = [
+    "#0c0030", "#d02a63", "#2fbd6b", "#b89a84",
+    "#0071ff", "#9440ab", "#0095c8", "#b8c8f8",
+    "#5f6bb0", "#ff2e7a", "#42ff8e", "#d7b7a1",
+    "#0095ff", "#bd57d7", "#00bcff", "#e8ecff",
+]
+cursor = "#42ff8e"
+cursor-text = "#130047"
+selection-background = "#003ddf"
+selection-foreground = "#e8ecff"

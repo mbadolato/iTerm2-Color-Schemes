@@ -1,0 +1,43 @@
+!
+! TerminalStyles Octopus
+!
+*.foreground:  #ffe0cc
+*.background:  #030c18
+*.cursorColor: #f8a060
+!
+! Black
+*.color0:      #06223e
+*.color8:      #4a7894
+!
+! Red
+*.color1:      #e8503a
+*.color9:      #ff7a5a
+!
+! Green
+*.color2:      #5aa84e
+*.color10:     #8ad07a
+!
+! Yellow
+*.color3:      #f8a060
+*.color11:     #ffc890
+!
+! Blue
+*.color4:      #2a90c0
+*.color12:     #6ab8e0
+!
+! Magenta
+*.color5:      #c84aa0
+*.color13:     #e05a7a
+!
+! Cyan
+*.color6:      #8ad0e4
+*.color14:     #e0f8ff
+!
+! White
+*.color7:      #ffe0cc
+*.color15:     #fff4dc
+!
+! Bold, Italic, Underline
+*.colorBD:     #ffe0cc
+!*.colorIT:
+!*.colorUL:

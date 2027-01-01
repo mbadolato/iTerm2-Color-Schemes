@@ -3450,6 +3450,30 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/terminal-green-1999.png)
 
+### TerminalStyles Christmas
+
+![Screenshot](/screenshots/terminalstyles-christmas.png)
+
+### TerminalStyles Golden Forest
+
+![Screenshot](/screenshots/terminalstyles-golden-forest.png)
+
+### TerminalStyles Octopus
+
+![Screenshot](/screenshots/terminalstyles-octopus.png)
+
+### TerminalStyles Phosphor
+
+![Screenshot](/screenshots/terminalstyles-phosphor.png)
+
+### TerminalStyles Skyline
+
+![Screenshot](/screenshots/terminalstyles-skyline.png)
+
+### TerminalStyles Sober
+
+![Screenshot](/screenshots/terminalstyles-sober.png)
+
 ### Termius Dark
 
 ![Screenshot](/screenshots/termius-dark.png)

@@ -1,0 +1,41 @@
+(
+    name: "TerminalStyles Golden Forest",
+    foreground: "#e8c873",
+    background: "#0d1108",
+    cursor: "#ffb938",
+    bright_foreground: "#e8c873",
+    dim_foreground: "#3d4429",
+
+    normal: (
+        black: "#1a1f0d",
+        red: "#a85a2a",
+        green: "#7a8f3e",
+        yellow: "#d4a017",
+        blue: "#566743",
+        magenta: "#8b6f3a",
+        cyan: "#a9b87c",
+        white: "#e8d68a"
+    ),
+
+    bright: (
+        black: "#3d4429",
+        red: "#d4825c",
+        green: "#a8bf66",
+        yellow: "#f4c948",
+        blue: "#7a8a5e",
+        magenta: "#b8966a",
+        cyan: "#c8d4a0",
+        white: "#f5e8b8"
+    ),
+
+    dim: (
+        black: "#1a1f0d",
+        red: "#a85a2a",
+        green: "#7a8f3e",
+        yellow: "#d4a017",
+        blue: "#566743",
+        magenta: "#8b6f3a",
+        cyan: "#a9b87c",
+        white: "#e8d68a"
+    ),
+)

@@ -1,0 +1,33 @@
+# Colors (TerminalStyles Octopus)
+
+[colors.bright]
+black = '#4a7894'
+blue = '#6ab8e0'
+cyan = '#e0f8ff'
+green = '#8ad07a'
+magenta = '#e05a7a'
+red = '#ff7a5a'
+white = '#fff4dc'
+yellow = '#ffc890'
+
+[colors.cursor]
+cursor = '#f8a060'
+text = '#030c18'
+
+[colors.normal]
+black = '#06223e'
+blue = '#2a90c0'
+cyan = '#8ad0e4'
+green = '#5aa84e'
+magenta = '#c84aa0'
+red = '#e8503a'
+white = '#ffe0cc'
+yellow = '#f8a060'
+
+[colors.primary]
+background = '#030c18'
+foreground = '#ffe0cc'
+
+[colors.selection]
+background = '#104a70'
+text = '#ffe0cc'

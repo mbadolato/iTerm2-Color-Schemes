@@ -1,0 +1,12 @@
+# TerminalStyles Octopus
+[colors]
+foreground = "#ffe0cc"
+background = "#030c18"
+cursor_bg = "#f8a060"
+cursor_border = "#f8a060"
+cursor_fg = "#030c18"
+selection_bg = "#104a70"
+selection_fg = "#ffe0cc"
+
+ansi = ["#06223e","#e8503a","#5aa84e","#f8a060","#2a90c0","#c84aa0","#8ad0e4","#ffe0cc"]
+brights = ["#4a7894","#ff7a5a","#8ad07a","#ffc890","#6ab8e0","#e05a7a","#e0f8ff","#fff4dc"]

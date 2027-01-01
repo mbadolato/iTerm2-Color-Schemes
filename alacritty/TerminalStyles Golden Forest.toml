@@ -1,0 +1,33 @@
+# Colors (TerminalStyles Golden Forest)
+
+[colors.bright]
+black = '#3d4429'
+blue = '#7a8a5e'
+cyan = '#c8d4a0'
+green = '#a8bf66'
+magenta = '#b8966a'
+red = '#d4825c'
+white = '#f5e8b8'
+yellow = '#f4c948'
+
+[colors.cursor]
+cursor = '#ffb938'
+text = '#0d1108'
+
+[colors.normal]
+black = '#1a1f0d'
+blue = '#566743'
+cyan = '#a9b87c'
+green = '#7a8f3e'
+magenta = '#8b6f3a'
+red = '#a85a2a'
+white = '#e8d68a'
+yellow = '#d4a017'
+
+[colors.primary]
+background = '#0d1108'
+foreground = '#e8c873'
+
+[colors.selection]
+background = '#5a4a1a'
+text = '#e8c873'

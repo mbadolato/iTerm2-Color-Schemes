@@ -1,0 +1,43 @@
+!
+! TerminalStyles Phosphor
+!
+*.foreground:  #33ff5e
+*.background:  #020d02
+*.cursorColor: #ffb000
+!
+! Black
+*.color0:      #020d02
+*.color8:      #2f6b3a
+!
+! Red
+*.color1:      #b37400
+*.color9:      #ffb000
+!
+! Green
+*.color2:      #1faa3f
+*.color10:     #33ff5e
+!
+! Yellow
+*.color3:      #c28f00
+*.color11:     #ffc733
+!
+! Blue
+*.color4:      #2f9e5f
+*.color12:     #5fd98f
+!
+! Magenta
+*.color5:      #3aa86f
+*.color13:     #72e0a2
+!
+! Cyan
+*.color6:      #24b06a
+*.color14:     #4ce6a0
+!
+! White
+*.color7:      #8fdc9b
+*.color15:     #d6ffe0
+!
+! Bold, Italic, Underline
+*.colorBD:     #33ff5e
+!*.colorIT:
+!*.colorUL:

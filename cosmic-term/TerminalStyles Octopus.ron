@@ -1,0 +1,41 @@
+(
+    name: "TerminalStyles Octopus",
+    foreground: "#ffe0cc",
+    background: "#030c18",
+    cursor: "#f8a060",
+    bright_foreground: "#ffe0cc",
+    dim_foreground: "#4a7894",
+
+    normal: (
+        black: "#06223e",
+        red: "#e8503a",
+        green: "#5aa84e",
+        yellow: "#f8a060",
+        blue: "#2a90c0",
+        magenta: "#c84aa0",
+        cyan: "#8ad0e4",
+        white: "#ffe0cc"
+    ),
+
+    bright: (
+        black: "#4a7894",
+        red: "#ff7a5a",
+        green: "#8ad07a",
+        yellow: "#ffc890",
+        blue: "#6ab8e0",
+        magenta: "#e05a7a",
+        cyan: "#e0f8ff",
+        white: "#fff4dc"
+    ),
+
+    dim: (
+        black: "#06223e",
+        red: "#e8503a",
+        green: "#5aa84e",
+        yellow: "#f8a060",
+        blue: "#2a90c0",
+        magenta: "#c84aa0",
+        cyan: "#8ad0e4",
+        white: "#ffe0cc"
+    ),
+)
