@@ -600,9 +600,21 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/blazer.png)
 
+### Blood Black
+
+![Screenshot](/screenshots/blood-black.png)
+
+### Blood Dark
+
+![Screenshot](/screenshots/blood-dark.png)
+
 ### Blood Moon
 
 ![Screenshot](/screenshots/blood-moon.png)
+
+### Blood Soft
+
+![Screenshot](/screenshots/blood-soft.png)
 
 ### Blue Berry Pie
 
@@ -4247,6 +4259,10 @@ The screenshots are categorized.
 ### Bingo
 
 ![Screenshot](/screenshots/bingo.png)
+
+### Blood Light
+
+![Screenshot](/screenshots/blood-light.png)
 
 ### Blue on Blue Hour
 
