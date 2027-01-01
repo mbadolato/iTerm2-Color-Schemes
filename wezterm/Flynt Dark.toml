@@ -1,0 +1,12 @@
+# Flynt Dark
+[colors]
+foreground = "#d8cebc"
+background = "#100e0c"
+cursor_bg = "#d59c3a"
+cursor_border = "#d59c3a"
+cursor_fg = "#100e0c"
+selection_bg = "#322f2b"
+selection_fg = "#f5edd8"
+
+ansi = ["#1c1916","#db5a49","#9ea651","#d59c3a","#5b9ac2","#b874ab","#50a69d","#d8cebc"]
+brights = ["#403c38","#ed7a69","#b1ba70","#e3b060","#79b0d4","#cc8ebf","#71bbb2","#f5edd8"]

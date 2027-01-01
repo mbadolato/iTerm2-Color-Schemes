@@ -1,0 +1,17 @@
+[meta]
+name = "Flynt Dark"
+mode = "dark"
+
+[terminal]
+foreground = "#d8cebc"
+background = "#100e0c"
+palette = [
+    "#1c1916", "#db5a49", "#9ea651", "#d59c3a",
+    "#5b9ac2", "#b874ab", "#50a69d", "#d8cebc",
+    "#403c38", "#ed7a69", "#b1ba70", "#e3b060",
+    "#79b0d4", "#cc8ebf", "#71bbb2", "#f5edd8",
+]
+cursor = "#d59c3a"
+cursor-text = "#100e0c"
+selection-background = "#322f2b"
+selection-foreground = "#f5edd8"

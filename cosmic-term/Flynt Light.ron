@@ -1,0 +1,41 @@
+(
+    name: "Flynt Light",
+    foreground: "#3d3228",
+    background: "#faf6e9",
+    cursor: "#8b5f05",
+    bright_foreground: "#3d3228",
+    dim_foreground: "#beb7a7",
+
+    normal: (
+        black: "#efead9",
+        red: "#a7281b",
+        green: "#636912",
+        yellow: "#8b5f05",
+        blue: "#236489",
+        magenta: "#803f75",
+        cyan: "#056c65",
+        white: "#3d3228"
+    ),
+
+    bright: (
+        black: "#beb7a7",
+        red: "#86160b",
+        green: "#4c5203",
+        yellow: "#6c4903",
+        blue: "#134e6e",
+        magenta: "#662d5d",
+        cyan: "#00544e",
+        white: "#1a1512"
+    ),
+
+    dim: (
+        black: "#efead9",
+        red: "#a7281b",
+        green: "#636912",
+        yellow: "#8b5f05",
+        blue: "#236489",
+        magenta: "#803f75",
+        cyan: "#056c65",
+        white: "#3d3228"
+    ),
+)

@@ -1,0 +1,41 @@
+(
+    name: "Flynt Dark",
+    foreground: "#d8cebc",
+    background: "#100e0c",
+    cursor: "#d59c3a",
+    bright_foreground: "#d8cebc",
+    dim_foreground: "#403c38",
+
+    normal: (
+        black: "#1c1916",
+        red: "#db5a49",
+        green: "#9ea651",
+        yellow: "#d59c3a",
+        blue: "#5b9ac2",
+        magenta: "#b874ab",
+        cyan: "#50a69d",
+        white: "#d8cebc"
+    ),
+
+    bright: (
+        black: "#403c38",
+        red: "#ed7a69",
+        green: "#b1ba70",
+        yellow: "#e3b060",
+        blue: "#79b0d4",
+        magenta: "#cc8ebf",
+        cyan: "#71bbb2",
+        white: "#f5edd8"
+    ),
+
+    dim: (
+        black: "#1c1916",
+        red: "#db5a49",
+        green: "#9ea651",
+        yellow: "#d59c3a",
+        blue: "#5b9ac2",
+        magenta: "#b874ab",
+        cyan: "#50a69d",
+        white: "#d8cebc"
+    ),
+)

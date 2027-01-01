@@ -244,7 +244,9 @@ The screenshots are categorized.
 - [Dark Themes](#darkthemes)
 - [Light Themes](#lightthemes)
 
-### Dark Themes<a name="darkthemes"><a/>
+### Dark Themes<a name="darkthemes"></a>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ### 0x96f Darker
 
@@ -1393,6 +1395,10 @@ The screenshots are categorized.
 ### Floraverse
 
 ![Screenshot](/screenshots/floraverse.png)
+
+### Flynt Dark
+
+![Screenshot](/screenshots/flynt-dark.png)
 
 ### Forest Blue
 
@@ -4118,7 +4124,9 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/-us-space-force.png)
 
-### Light Themes<a name="lightthemes"><a/>
+### Light Themes<a name="lightthemes"></a>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ### 3024 Day
 
@@ -4463,6 +4471,10 @@ The screenshots are categorized.
 ### Flexoki Light
 
 ![Screenshot](/screenshots/flexoki-light.png)
+
+### Flynt Light
+
+![Screenshot](/screenshots/flynt-light.png)
 
 ### Fresh Page Pending
 

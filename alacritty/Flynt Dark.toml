@@ -1,0 +1,33 @@
+# Colors (Flynt Dark)
+
+[colors.bright]
+black = '#403c38'
+blue = '#79b0d4'
+cyan = '#71bbb2'
+green = '#b1ba70'
+magenta = '#cc8ebf'
+red = '#ed7a69'
+white = '#f5edd8'
+yellow = '#e3b060'
+
+[colors.cursor]
+cursor = '#d59c3a'
+text = '#100e0c'
+
+[colors.normal]
+black = '#1c1916'
+blue = '#5b9ac2'
+cyan = '#50a69d'
+green = '#9ea651'
+magenta = '#b874ab'
+red = '#db5a49'
+white = '#d8cebc'
+yellow = '#d59c3a'
+
+[colors.primary]
+background = '#100e0c'
+foreground = '#d8cebc'
+
+[colors.selection]
+background = '#322f2b'
+text = '#f5edd8'
