@@ -1606,4 +1606,4 @@ The TerminalStyles themes (Christmas, Golden Forest, Octopus, Phosphor, Skyline 
 
 The Blood Dark, Blood Black, Blood Soft, and Blood Light themes were created by [orls0xF](https://github.com/orls0xF/blood-theme), with colors from [blood-lang.org](https://blood-lang.org)
 
-The Atthis Dark and Atthis Light themes were created by [kayki](https://github.com/kay-ki/atthis-vscode), ported from the Atthis theme for VS Code.
+The Atthis Dark and Atthis Light themes were created by [kayki](https://github.com/kay-ki/atthis), ported from the Atthis theme for VS Code.
